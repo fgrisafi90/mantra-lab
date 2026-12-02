@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T23:57:40.159Z",
+  "generatedAt": "2026-12-02T13:01:19.544Z",
   "season": "2026/2027",
   "matchday": 14,
   "fixtures": [
@@ -1844,13 +1844,13 @@
       "sampleGames": 13,
       "signals": {
         "availability": 72,
-        "expectedMinutes": 87.86324786324786,
+        "expectedMinutes": 87.94871794871796,
         "recentForm": 50,
         "opponentContext": 80.4,
         "bonusPotential": 35,
         "setPieces": 50,
         "homeAwayContext": 50,
-        "tacticalOpportunity": 35.735408560311285,
+        "tacticalOpportunity": 35.734693877551024,
         "unavailable": false,
         "majorDoubt": false
       }
@@ -1864,13 +1864,13 @@
       "sampleGames": 9,
       "signals": {
         "availability": 72,
-        "expectedMinutes": 57.654320987654316,
+        "expectedMinutes": 57.77777777777777,
         "recentForm": 50,
         "opponentContext": 80.4,
-        "bonusPotential": 41.070663811563165,
+        "bonusPotential": 41.05769230769231,
         "setPieces": 50,
         "homeAwayContext": 50,
-        "tacticalOpportunity": 36.61884368308351,
+        "tacticalOpportunity": 36.61538461538461,
         "unavailable": false,
         "majorDoubt": false
       }
@@ -1987,10 +1987,10 @@
         "expectedMinutes": 100,
         "recentForm": 50,
         "opponentContext": 80.4,
-        "bonusPotential": 37.513297872340424,
+        "bonusPotential": 37.511071744907,
         "setPieces": 50,
         "homeAwayContext": 50,
-        "tacticalOpportunity": 36.340425531914896,
+        "tacticalOpportunity": 36.3392382639504,
         "unavailable": false,
         "majorDoubt": false
       }
@@ -2164,13 +2164,13 @@
       "sampleGames": 13,
       "signals": {
         "availability": 72,
-        "expectedMinutes": 92.64957264957265,
+        "expectedMinutes": 92.73504273504274,
         "recentForm": 50,
         "opponentContext": 80.4,
         "bonusPotential": 35,
         "setPieces": 50,
         "homeAwayContext": 50,
-        "tacticalOpportunity": 35.69741697416974,
+        "tacticalOpportunity": 35.696774193548386,
         "unavailable": false,
         "majorDoubt": false
       }
@@ -2184,13 +2184,13 @@
       "sampleGames": 9,
       "signals": {
         "availability": 72,
-        "expectedMinutes": 94.56790123456791,
+        "expectedMinutes": 94.69135802469137,
         "recentForm": 50,
         "opponentContext": 80.4,
         "bonusPotential": 35,
         "setPieces": 50,
         "homeAwayContext": 50,
-        "tacticalOpportunity": 37.96083550913838,
+        "tacticalOpportunity": 37.95697522816167,
         "unavailable": false,
         "majorDoubt": false
       }
@@ -2204,13 +2204,13 @@
       "sampleGames": 13,
       "signals": {
         "availability": 72,
-        "expectedMinutes": 78.54700854700855,
+        "expectedMinutes": 78.63247863247864,
         "recentForm": 50,
         "opponentContext": 80.4,
-        "bonusPotential": 45.57671381936888,
+        "bonusPotential": 45.565217391304344,
         "setPieces": 50,
         "homeAwayContext": 50,
-        "tacticalOpportunity": 41.581066376496196,
+        "tacticalOpportunity": 41.573913043478264,
         "unavailable": false,
         "majorDoubt": false
       }
@@ -2284,7 +2284,7 @@
       "sampleGames": 13,
       "signals": {
         "availability": 72,
-        "expectedMinutes": 94.01709401709401,
+        "expectedMinutes": 93.93162393162393,
         "recentForm": 50,
         "opponentContext": 80.4,
         "bonusPotential": 35,
@@ -3344,13 +3344,13 @@
       "sampleGames": 13,
       "signals": {
         "availability": 72,
-        "expectedMinutes": 83.41880341880342,
+        "expectedMinutes": 83.50427350427351,
         "recentForm": 50,
         "opponentContext": 61.2,
-        "bonusPotential": 39.14959016393443,
+        "bonusPotential": 39.1453428863869,
         "setPieces": 50,
         "homeAwayContext": 50,
-        "tacticalOpportunity": 36.549180327868854,
+        "tacticalOpportunity": 36.54759467758444,
         "unavailable": false,
         "majorDoubt": false
       }
@@ -3367,10 +3367,10 @@
         "expectedMinutes": 100,
         "recentForm": 50,
         "opponentContext": 61.2,
-        "bonusPotential": 37.53804834377797,
+        "bonusPotential": 37.535778175313055,
         "setPieces": 50,
         "homeAwayContext": 50,
-        "tacticalOpportunity": 35.676812891674125,
+        "tacticalOpportunity": 35.67620751341681,
         "unavailable": false,
         "majorDoubt": false
       }
@@ -3387,10 +3387,10 @@
         "expectedMinutes": 100,
         "recentForm": 50,
         "opponentContext": 61.2,
-        "bonusPotential": 40.42168674698795,
+        "bonusPotential": 40.4144385026738,
         "setPieces": 50,
         "homeAwayContext": 50,
-        "tacticalOpportunity": 40.06024096385542,
+        "tacticalOpportunity": 40.05347593582888,
         "unavailable": false,
         "majorDoubt": false
       }
@@ -3547,7 +3547,7 @@
         "expectedMinutes": 100,
         "recentForm": 50,
         "opponentContext": 61.2,
-        "bonusPotential": 41.728639240506325,
+        "bonusPotential": 41.723320158102766,
         "setPieces": 50,
         "homeAwayContext": 50,
         "tacticalOpportunity": 35,
@@ -3564,13 +3564,13 @@
       "sampleGames": 8,
       "signals": {
         "availability": 72,
-        "expectedMinutes": 68.88888888888889,
+        "expectedMinutes": 69.02777777777777,
         "recentForm": 50,
         "opponentContext": 61.2,
         "bonusPotential": 35,
         "setPieces": 50,
         "homeAwayContext": 50,
-        "tacticalOpportunity": 41.096774193548384,
+        "tacticalOpportunity": 41.08450704225352,
         "unavailable": false,
         "majorDoubt": false
       }
@@ -3644,13 +3644,13 @@
       "sampleGames": 13,
       "signals": {
         "availability": 72,
-        "expectedMinutes": 74.61538461538463,
+        "expectedMinutes": 74.70085470085469,
         "recentForm": 50,
         "opponentContext": 61.2,
-        "bonusPotential": 39.63917525773196,
+        "bonusPotential": 39.63386727688787,
         "setPieces": 50,
         "homeAwayContext": 50,
-        "tacticalOpportunity": 36.7319587628866,
+        "tacticalOpportunity": 36.7299771167048,
         "unavailable": false,
         "majorDoubt": false
       }
@@ -3804,13 +3804,13 @@
       "sampleGames": 11,
       "signals": {
         "availability": 72,
-        "expectedMinutes": 52.72727272727272,
+        "expectedMinutes": 52.82828282828282,
         "recentForm": 50,
         "opponentContext": 61.2,
         "bonusPotential": 35,
         "setPieces": 50,
         "homeAwayContext": 50,
-        "tacticalOpportunity": 40.793103448275865,
+        "tacticalOpportunity": 40.782026768642446,
         "unavailable": false,
         "majorDoubt": false
       }
@@ -3964,13 +3964,13 @@
       "sampleGames": 9,
       "signals": {
         "availability": 72,
-        "expectedMinutes": 63.33333333333333,
+        "expectedMinutes": 63.4567901234568,
         "recentForm": 50,
         "opponentContext": 44.4,
-        "bonusPotential": 48.421052631578945,
+        "bonusPotential": 48.39494163424125,
         "setPieces": 50,
         "homeAwayContext": 50,
-        "tacticalOpportunity": 37.94736842105263,
+        "tacticalOpportunity": 37.94163424124513,
         "unavailable": false,
         "majorDoubt": false
       }
@@ -3996,26 +3996,6 @@
       }
     },
     {
-      "id": "serie-a::Football_Player::3c5522df52c945a19b271eb0aeb3d56b",
-      "name": "Bernasconi",
-      "club": "Atalanta",
-      "teamId": "serie-a::Football_Team::b5846a2413804c2e8cab8b773b18370a",
-      "fixtureId": "serie-a::Football_Match::8e16c76eb89e4f1a99345df4f3dcf075",
-      "sampleGames": 10,
-      "signals": {
-        "availability": 72,
-        "expectedMinutes": 73.66666666666666,
-        "recentForm": 50,
-        "opponentContext": 44.4,
-        "bonusPotential": 35,
-        "setPieces": 50,
-        "homeAwayContext": 50,
-        "tacticalOpportunity": 37.28054298642534,
-        "unavailable": false,
-        "majorDoubt": false
-      }
-    },
-    {
       "id": "serie-a::Football_Player::adfb707431614df5aeec9b486a888815",
       "name": "Carnesecchi",
       "club": "Atalanta",
@@ -4031,6 +4011,26 @@
         "setPieces": 50,
         "homeAwayContext": 50,
         "tacticalOpportunity": 35,
+        "unavailable": false,
+        "majorDoubt": false
+      }
+    },
+    {
+      "id": "serie-a::Football_Player::3c5522df52c945a19b271eb0aeb3d56b",
+      "name": "Bernasconi",
+      "club": "Atalanta",
+      "teamId": "serie-a::Football_Team::b5846a2413804c2e8cab8b773b18370a",
+      "fixtureId": "serie-a::Football_Match::8e16c76eb89e4f1a99345df4f3dcf075",
+      "sampleGames": 10,
+      "signals": {
+        "availability": 72,
+        "expectedMinutes": 73.66666666666666,
+        "recentForm": 50,
+        "opponentContext": 44.4,
+        "bonusPotential": 35,
+        "setPieces": 50,
+        "homeAwayContext": 50,
+        "tacticalOpportunity": 37.28054298642534,
         "unavailable": false,
         "majorDoubt": false
       }
@@ -4064,13 +4064,13 @@
       "sampleGames": 11,
       "signals": {
         "availability": 72,
-        "expectedMinutes": 91.11111111111111,
+        "expectedMinutes": 91.21212121212122,
         "recentForm": 50,
         "opponentContext": 44.4,
-        "bonusPotential": 38.1430155210643,
+        "bonusPotential": 38.13953488372093,
         "setPieces": 50,
         "homeAwayContext": 50,
-        "tacticalOpportunity": 37.51441241685144,
+        "tacticalOpportunity": 37.51162790697674,
         "unavailable": false,
         "majorDoubt": false
       }
@@ -4084,13 +4084,13 @@
       "sampleGames": 11,
       "signals": {
         "availability": 72,
-        "expectedMinutes": 65.95959595959596,
+        "expectedMinutes": 66.06060606060606,
         "recentForm": 50,
         "opponentContext": 44.4,
         "bonusPotential": 35,
         "setPieces": 50,
         "homeAwayContext": 50,
-        "tacticalOpportunity": 38.47320061255743,
+        "tacticalOpportunity": 38.46788990825688,
         "unavailable": false,
         "majorDoubt": false
       }
@@ -4504,7 +4504,7 @@
       "sampleGames": 11,
       "signals": {
         "availability": 72,
-        "expectedMinutes": 46.666666666666664,
+        "expectedMinutes": 46.76767676767677,
         "recentForm": 50,
         "opponentContext": 87.6,
         "bonusPotential": 35,
@@ -4524,7 +4524,7 @@
       "sampleGames": 13,
       "signals": {
         "availability": 72,
-        "expectedMinutes": 83.16239316239316,
+        "expectedMinutes": 83.24786324786324,
         "recentForm": 50,
         "opponentContext": 87.6,
         "bonusPotential": 35,
@@ -4564,13 +4564,13 @@
       "sampleGames": 11,
       "signals": {
         "availability": 72,
-        "expectedMinutes": 50.60606060606061,
+        "expectedMinutes": 50.7070707070707,
         "recentForm": 50,
         "opponentContext": 87.6,
-        "bonusPotential": 83.50299401197606,
+        "bonusPotential": 83.40637450199205,
         "setPieces": 50,
         "homeAwayContext": 60,
-        "tacticalOpportunity": 48.58083832335329,
+        "tacticalOpportunity": 48.55378486055777,
         "unavailable": false,
         "majorDoubt": false
       }
@@ -4584,13 +4584,13 @@
       "sampleGames": 11,
       "signals": {
         "availability": 72,
-        "expectedMinutes": 49.59595959595959,
+        "expectedMinutes": 49.696969696969695,
         "recentForm": 50,
         "opponentContext": 87.6,
-        "bonusPotential": 43.24847250509165,
+        "bonusPotential": 43.23170731707317,
         "setPieces": 50,
         "homeAwayContext": 60,
-        "tacticalOpportunity": 42.698574338085535,
+        "tacticalOpportunity": 42.6829268292683,
         "unavailable": false,
         "majorDoubt": false
       }
@@ -4687,10 +4687,10 @@
         "expectedMinutes": 100,
         "recentForm": 50,
         "opponentContext": 87.6,
-        "bonusPotential": 50.037974683544306,
+        "bonusPotential": 50.05067567567568,
         "setPieces": 50,
         "homeAwayContext": 60,
-        "tacticalOpportunity": 42.655696202531644,
+        "tacticalOpportunity": 42.66216216216216,
         "unavailable": false,
         "majorDoubt": false
       }
@@ -4864,13 +4864,13 @@
       "sampleGames": 11,
       "signals": {
         "availability": 72,
-        "expectedMinutes": 91.91919191919192,
+        "expectedMinutes": 92.020202020202,
         "recentForm": 50,
         "opponentContext": 87.6,
-        "bonusPotential": 80.3956043956044,
+        "bonusPotential": 80.34577387486279,
         "setPieces": 50,
         "homeAwayContext": 60,
-        "tacticalOpportunity": 40.815384615384616,
+        "tacticalOpportunity": 40.80900109769484,
         "unavailable": false,
         "majorDoubt": false
       }
@@ -4924,13 +4924,13 @@
       "sampleGames": 13,
       "signals": {
         "availability": 72,
-        "expectedMinutes": 81.88034188034187,
+        "expectedMinutes": 81.96581196581198,
         "recentForm": 50,
         "opponentContext": 44.4,
-        "bonusPotential": 74.73903966597078,
+        "bonusPotential": 74.69760166840459,
         "setPieces": 50,
         "homeAwayContext": 50,
-        "tacticalOpportunity": 49.9937369519833,
+        "tacticalOpportunity": 49.978102189781026,
         "unavailable": false,
         "majorDoubt": false
       }
@@ -5144,13 +5144,13 @@
       "sampleGames": 11,
       "signals": {
         "availability": 72,
-        "expectedMinutes": 66.56565656565657,
+        "expectedMinutes": 66.66666666666666,
         "recentForm": 50,
         "opponentContext": 44.4,
-        "bonusPotential": 57.73899848254932,
+        "bonusPotential": 57.70454545454545,
         "setPieces": 50,
         "homeAwayContext": 50,
-        "tacticalOpportunity": 40.73596358118361,
+        "tacticalOpportunity": 40.72727272727273,
         "unavailable": false,
         "majorDoubt": false
       }
@@ -5276,26 +5276,6 @@
       }
     },
     {
-      "id": "serie-a::Football_Player::d3dc2a33059d45cf93bf965b8610b46b",
-      "name": "Bernardeschi",
-      "club": "Bologna",
-      "teamId": "serie-a::Football_Team::4af71b35aab34ad5a7d06148abe66ad6",
-      "fixtureId": "serie-a::Football_Match::839fd8be82ae470d8d25b46a98ccdd22",
-      "sampleGames": 13,
-      "signals": {
-        "availability": 72,
-        "expectedMinutes": 83.07692307692308,
-        "recentForm": 50,
-        "opponentContext": 46.8,
-        "bonusPotential": 47.5,
-        "setPieces": 50,
-        "homeAwayContext": 60,
-        "tacticalOpportunity": 45.111111111111114,
-        "unavailable": false,
-        "majorDoubt": false
-      }
-    },
-    {
       "id": "serie-a::Football_Player::d9a23c8a0b9c4865b2397dc66bca78ff",
       "name": "Piccoli",
       "club": "Bologna",
@@ -5311,6 +5291,26 @@
         "setPieces": 50,
         "homeAwayContext": 60,
         "tacticalOpportunity": 39.108695652173914,
+        "unavailable": false,
+        "majorDoubt": false
+      }
+    },
+    {
+      "id": "serie-a::Football_Player::d3dc2a33059d45cf93bf965b8610b46b",
+      "name": "Bernardeschi",
+      "club": "Bologna",
+      "teamId": "serie-a::Football_Team::4af71b35aab34ad5a7d06148abe66ad6",
+      "fixtureId": "serie-a::Football_Match::839fd8be82ae470d8d25b46a98ccdd22",
+      "sampleGames": 13,
+      "signals": {
+        "availability": 72,
+        "expectedMinutes": 83.07692307692308,
+        "recentForm": 50,
+        "opponentContext": 46.8,
+        "bonusPotential": 47.5,
+        "setPieces": 50,
+        "homeAwayContext": 60,
+        "tacticalOpportunity": 45.111111111111114,
         "unavailable": false,
         "majorDoubt": false
       }
@@ -5784,13 +5784,13 @@
       "sampleGames": 10,
       "signals": {
         "availability": 72,
-        "expectedMinutes": 64.33333333333333,
+        "expectedMinutes": 64.44444444444444,
         "recentForm": 50,
         "opponentContext": 44.4,
-        "bonusPotential": 39.89637305699482,
+        "bonusPotential": 39.88793103448276,
         "setPieces": 50,
         "homeAwayContext": 50,
-        "tacticalOpportunity": 40.22279792746114,
+        "tacticalOpportunity": 40.213793103448275,
         "unavailable": false,
         "majorDoubt": false
       }
@@ -7224,7 +7224,7 @@
       "sampleGames": 7,
       "signals": {
         "availability": 72,
-        "expectedMinutes": 60.7936507936508,
+        "expectedMinutes": 60.63492063492063,
         "recentForm": 50,
         "opponentContext": 80.4,
         "bonusPotential": 35,
@@ -8164,13 +8164,13 @@
       "sampleGames": 9,
       "signals": {
         "availability": 72,
-        "expectedMinutes": 88.0246913580247,
+        "expectedMinutes": 88.14814814814814,
         "recentForm": 50,
         "opponentContext": 87.6,
-        "bonusPotential": 73.62552594670407,
+        "bonusPotential": 73.57142857142857,
         "setPieces": 50,
         "homeAwayContext": 60,
-        "tacticalOpportunity": 42.42215988779804,
+        "tacticalOpportunity": 42.411764705882355,
         "unavailable": false,
         "majorDoubt": false
       }
@@ -8204,7 +8204,7 @@
       "sampleGames": 4,
       "signals": {
         "availability": 72,
-        "expectedMinutes": 15.277777777777779,
+        "expectedMinutes": 15.555555555555555,
         "recentForm": 50,
         "opponentContext": 87.6,
         "bonusPotential": 35,
@@ -9084,13 +9084,13 @@
       "sampleGames": 6,
       "signals": {
         "availability": 72,
-        "expectedMinutes": 91.2962962962963,
+        "expectedMinutes": 91.48148148148148,
         "recentForm": 50,
         "opponentContext": 44.4,
         "bonusPotential": 35,
         "setPieces": 50,
         "homeAwayContext": 50,
-        "tacticalOpportunity": 36.53346855983773,
+        "tacticalOpportunity": 36.530364372469634,
         "unavailable": false,
         "majorDoubt": false
       }
@@ -9364,13 +9364,13 @@
       "sampleGames": 6,
       "signals": {
         "availability": 72,
-        "expectedMinutes": 47.77777777777778,
+        "expectedMinutes": 47.96296296296296,
         "recentForm": 50,
         "opponentContext": 80.4,
-        "bonusPotential": 66.3953488372093,
+        "bonusPotential": 66.27413127413128,
         "setPieces": 50,
         "homeAwayContext": 50,
-        "tacticalOpportunity": 43.7906976744186,
+        "tacticalOpportunity": 43.75675675675676,
         "unavailable": false,
         "majorDoubt": false
       }
@@ -9564,10 +9564,10 @@
       "sampleGames": 4,
       "signals": {
         "availability": 72,
-        "expectedMinutes": 46.38888888888889,
+        "expectedMinutes": 46.94444444444444,
         "recentForm": 50,
         "opponentContext": 87.6,
-        "bonusPotential": 51.97604790419162,
+        "bonusPotential": 51.77514792899408,
         "setPieces": 50,
         "homeAwayContext": 60,
         "tacticalOpportunity": 35,
@@ -9784,13 +9784,13 @@
       "sampleGames": 6,
       "signals": {
         "availability": 72,
-        "expectedMinutes": 75.55555555555556,
+        "expectedMinutes": 75.37037037037037,
         "recentForm": 50,
         "opponentContext": 87.6,
         "bonusPotential": 35,
         "setPieces": 50,
         "homeAwayContext": 60,
-        "tacticalOpportunity": 36.85294117647059,
+        "tacticalOpportunity": 36.85749385749386,
         "unavailable": false,
         "majorDoubt": false
       }
@@ -9824,7 +9824,7 @@
       "sampleGames": 3,
       "signals": {
         "availability": 72,
-        "expectedMinutes": 4.444444444444445,
+        "expectedMinutes": 4.814814814814815,
         "recentForm": 50,
         "opponentContext": 87.6,
         "bonusPotential": 35,
@@ -9864,13 +9864,13 @@
       "sampleGames": 5,
       "signals": {
         "availability": 72,
-        "expectedMinutes": 29.11111111111111,
+        "expectedMinutes": 29.333333333333332,
         "recentForm": 50,
         "opponentContext": 80.4,
         "bonusPotential": 35,
         "setPieces": 50,
         "homeAwayContext": 50,
-        "tacticalOpportunity": 52.31297709923664,
+        "tacticalOpportunity": 52.18181818181819,
         "unavailable": false,
         "majorDoubt": false
       }
@@ -10064,7 +10064,7 @@
       "sampleGames": 3,
       "signals": {
         "availability": 72,
-        "expectedMinutes": 67.03703703703704,
+        "expectedMinutes": 67.4074074074074,
         "recentForm": 50,
         "opponentContext": 80.4,
         "bonusPotential": 35,
@@ -10340,13 +10340,13 @@
     {
       "name": "Lega Serie A SDP",
       "url": "https://api-sdp.legaseriea.it/v1/serie-a/football",
-      "retrievedAt": "2026-11-30T23:57:40.159Z",
+      "retrievedAt": "2026-12-02T13:01:19.544Z",
       "status": "ok"
     },
     {
       "name": "Lega Serie A lineups",
       "url": "https://api-sdp.legaseriea.it/v1/serie-a/football",
-      "retrievedAt": "2026-11-30T23:57:40.159Z",
+      "retrievedAt": "2026-12-02T13:01:19.544Z",
       "status": "not-yet-available"
     }
   ]
