@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T13:01:19.544Z",
+  "generatedAt": "2026-12-03T15:59:00.457Z",
   "season": "2026/2027",
   "matchday": 14,
   "fixtures": [
@@ -3996,26 +3996,6 @@
       }
     },
     {
-      "id": "serie-a::Football_Player::adfb707431614df5aeec9b486a888815",
-      "name": "Carnesecchi",
-      "club": "Atalanta",
-      "teamId": "serie-a::Football_Team::b5846a2413804c2e8cab8b773b18370a",
-      "fixtureId": "serie-a::Football_Match::8e16c76eb89e4f1a99345df4f3dcf075",
-      "sampleGames": 11,
-      "signals": {
-        "availability": 72,
-        "expectedMinutes": 100,
-        "recentForm": 50,
-        "opponentContext": 44.4,
-        "bonusPotential": 37.67200754005655,
-        "setPieces": 50,
-        "homeAwayContext": 50,
-        "tacticalOpportunity": 35,
-        "unavailable": false,
-        "majorDoubt": false
-      }
-    },
-    {
       "id": "serie-a::Football_Player::3c5522df52c945a19b271eb0aeb3d56b",
       "name": "Bernasconi",
       "club": "Atalanta",
@@ -4031,6 +4011,26 @@
         "setPieces": 50,
         "homeAwayContext": 50,
         "tacticalOpportunity": 37.28054298642534,
+        "unavailable": false,
+        "majorDoubt": false
+      }
+    },
+    {
+      "id": "serie-a::Football_Player::adfb707431614df5aeec9b486a888815",
+      "name": "Carnesecchi",
+      "club": "Atalanta",
+      "teamId": "serie-a::Football_Team::b5846a2413804c2e8cab8b773b18370a",
+      "fixtureId": "serie-a::Football_Match::8e16c76eb89e4f1a99345df4f3dcf075",
+      "sampleGames": 11,
+      "signals": {
+        "availability": 72,
+        "expectedMinutes": 100,
+        "recentForm": 50,
+        "opponentContext": 44.4,
+        "bonusPotential": 37.67200754005655,
+        "setPieces": 50,
+        "homeAwayContext": 50,
+        "tacticalOpportunity": 35,
         "unavailable": false,
         "majorDoubt": false
       }
@@ -5276,26 +5276,6 @@
       }
     },
     {
-      "id": "serie-a::Football_Player::d9a23c8a0b9c4865b2397dc66bca78ff",
-      "name": "Piccoli",
-      "club": "Bologna",
-      "teamId": "serie-a::Football_Team::4af71b35aab34ad5a7d06148abe66ad6",
-      "fixtureId": "serie-a::Football_Match::839fd8be82ae470d8d25b46a98ccdd22",
-      "sampleGames": 10,
-      "signals": {
-        "availability": 72,
-        "expectedMinutes": 61.33333333333334,
-        "recentForm": 50,
-        "opponentContext": 46.8,
-        "bonusPotential": 42.33695652173913,
-        "setPieces": 50,
-        "homeAwayContext": 60,
-        "tacticalOpportunity": 39.108695652173914,
-        "unavailable": false,
-        "majorDoubt": false
-      }
-    },
-    {
       "id": "serie-a::Football_Player::d3dc2a33059d45cf93bf965b8610b46b",
       "name": "Bernardeschi",
       "club": "Bologna",
@@ -5311,6 +5291,26 @@
         "setPieces": 50,
         "homeAwayContext": 60,
         "tacticalOpportunity": 45.111111111111114,
+        "unavailable": false,
+        "majorDoubt": false
+      }
+    },
+    {
+      "id": "serie-a::Football_Player::d9a23c8a0b9c4865b2397dc66bca78ff",
+      "name": "Piccoli",
+      "club": "Bologna",
+      "teamId": "serie-a::Football_Team::4af71b35aab34ad5a7d06148abe66ad6",
+      "fixtureId": "serie-a::Football_Match::839fd8be82ae470d8d25b46a98ccdd22",
+      "sampleGames": 10,
+      "signals": {
+        "availability": 72,
+        "expectedMinutes": 61.33333333333334,
+        "recentForm": 50,
+        "opponentContext": 46.8,
+        "bonusPotential": 42.33695652173913,
+        "setPieces": 50,
+        "homeAwayContext": 60,
+        "tacticalOpportunity": 39.108695652173914,
         "unavailable": false,
         "majorDoubt": false
       }
@@ -8737,7 +8737,7 @@
     },
     {
       "id": "serie-a::Football_Player::6b59cf5b501c4194ac40c1d9a68eb971",
-      "name": "Oboavwodou",
+      "name": "Oboavwoduo",
       "club": "Juventus",
       "teamId": "serie-a::Football_Team::0ae9210dce6f4f9b9d50aeeb19b0d371",
       "fixtureId": "serie-a::Football_Match::1ac681b148d6444aaeb0d62affd952be",
@@ -10340,13 +10340,13 @@
     {
       "name": "Lega Serie A SDP",
       "url": "https://api-sdp.legaseriea.it/v1/serie-a/football",
-      "retrievedAt": "2026-12-02T13:01:19.544Z",
+      "retrievedAt": "2026-12-03T15:59:00.457Z",
       "status": "ok"
     },
     {
       "name": "Lega Serie A lineups",
       "url": "https://api-sdp.legaseriea.it/v1/serie-a/football",
-      "retrievedAt": "2026-12-02T13:01:19.544Z",
+      "retrievedAt": "2026-12-03T15:59:00.457Z",
       "status": "not-yet-available"
     }
   ]
