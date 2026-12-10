@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T11:30:41.487Z",
+  "generatedAt": "2026-12-10T03:09:31.519Z",
   "season": "2026/2027",
   "players": [
     {
@@ -3826,27 +3826,6 @@
     },
     {
       "sourceId": null,
-      "name": "Berardi",
-      "club": "SAS",
-      "profileUrl": null,
-      "avatarUrl": null,
-      "seasonStats": {
-        "appearances": 12,
-        "ratedMatches": 12,
-        "averageRating": 5.71,
-        "fantasyAverage": 6.17,
-        "goals": 2,
-        "assists": 1,
-        "yellowCards": 3,
-        "redCards": 0,
-        "ownGoals": null,
-        "penaltiesScored": 0,
-        "penaltiesTotal": 0
-      },
-      "matchdays": []
-    },
-    {
-      "sourceId": null,
       "name": "Cacciamani",
       "club": "TOR",
       "profileUrl": null,
@@ -4048,6 +4027,27 @@
         "goals": 0,
         "assists": 0,
         "yellowCards": 0,
+        "redCards": 0,
+        "ownGoals": null,
+        "penaltiesScored": 0,
+        "penaltiesTotal": 0
+      },
+      "matchdays": []
+    },
+    {
+      "sourceId": null,
+      "name": "Berardi",
+      "club": "SAS",
+      "profileUrl": null,
+      "avatarUrl": null,
+      "seasonStats": {
+        "appearances": 12,
+        "ratedMatches": 12,
+        "averageRating": 5.71,
+        "fantasyAverage": 6.12,
+        "goals": 2,
+        "assists": 1,
+        "yellowCards": 4,
         "redCards": 0,
         "ownGoals": null,
         "penaltiesScored": 0,
