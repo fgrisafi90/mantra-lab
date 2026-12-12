@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T10:04:09.530Z",
+  "generatedAt": "2026-12-12T03:34:43.726Z",
   "season": "2026/2027",
   "matchday": 15,
   "fixtures": [
@@ -11,10 +11,10 @@
       "away": "Frosinone",
       "homeId": "serie-a::Football_Team::630b1e3631db42498d1b7bc94595c5e0",
       "awayId": "serie-a::Football_Team::b283fcc0aeda401bb081fcd764e290db",
-      "played": false,
-      "status": "UPCOMING",
-      "homeScore": 0,
-      "awayScore": 0
+      "played": true,
+      "status": "FINISHED",
+      "homeScore": 2,
+      "awayScore": 3
     },
     {
       "id": "serie-a::Football_Match::895901f93a8746ecbd13b62b718e2974",
@@ -401,16 +401,16 @@
       "club": "Udinese",
       "teamId": "serie-a::Football_Team::630b1e3631db42498d1b7bc94595c5e0",
       "fixtureId": "serie-a::Football_Match::61cd4b4738294b18b749b602dd730730",
-      "sampleGames": 13,
+      "sampleGames": 14,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 99.82905982905982,
+        "availability": 100,
+        "expectedMinutes": 95,
         "recentForm": 50,
         "opponentContext": 56.4,
-        "bonusPotential": 38.467465753424655,
+        "bonusPotential": 41.47482014388489,
         "setPieces": 50,
         "homeAwayContext": 60,
-        "tacticalOpportunity": 35.647260273972606,
+        "tacticalOpportunity": 36.20863309352518,
         "unavailable": false,
         "majorDoubt": false
       }
@@ -421,10 +421,10 @@
       "club": "Udinese",
       "teamId": "serie-a::Football_Team::630b1e3631db42498d1b7bc94595c5e0",
       "fixtureId": "serie-a::Football_Match::61cd4b4738294b18b749b602dd730730",
-      "sampleGames": 14,
+      "sampleGames": 15,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 100,
+        "availability": 100,
+        "expectedMinutes": 95,
         "recentForm": 50,
         "opponentContext": 56.4,
         "bonusPotential": 35,
@@ -663,8 +663,8 @@
       "fixtureId": "serie-a::Football_Match::61cd4b4738294b18b749b602dd730730",
       "sampleGames": 8,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 75,
+        "availability": 70,
+        "expectedMinutes": 35,
         "recentForm": 50,
         "opponentContext": 56.4,
         "bonusPotential": 42.5,
@@ -672,7 +672,7 @@
         "homeAwayContext": 60,
         "tacticalOpportunity": 39.2,
         "unavailable": false,
-        "majorDoubt": false
+        "majorDoubt": true
       }
     },
     {
@@ -681,16 +681,16 @@
       "club": "Udinese",
       "teamId": "serie-a::Football_Team::630b1e3631db42498d1b7bc94595c5e0",
       "fixtureId": "serie-a::Football_Match::61cd4b4738294b18b749b602dd730730",
-      "sampleGames": 9,
+      "sampleGames": 10,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 80.98765432098764,
+        "availability": 100,
+        "expectedMinutes": 95,
         "recentForm": 50,
         "opponentContext": 56.4,
-        "bonusPotential": 51.66920731707317,
+        "bonusPotential": 55.141129032258064,
         "setPieces": 50,
         "homeAwayContext": 60,
-        "tacticalOpportunity": 39.609756097560975,
+        "tacticalOpportunity": 40.08064516129032,
         "unavailable": false,
         "majorDoubt": false
       }
@@ -701,16 +701,16 @@
       "club": "Udinese",
       "teamId": "serie-a::Football_Team::630b1e3631db42498d1b7bc94595c5e0",
       "fixtureId": "serie-a::Football_Match::61cd4b4738294b18b749b602dd730730",
-      "sampleGames": 14,
+      "sampleGames": 15,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 84.92063492063492,
+        "availability": 100,
+        "expectedMinutes": 95,
         "recentForm": 50,
         "opponentContext": 56.4,
-        "bonusPotential": 35,
+        "bonusPotential": 37.42307692307692,
         "setPieces": 50,
         "homeAwayContext": 60,
-        "tacticalOpportunity": 36.413084112149534,
+        "tacticalOpportunity": 36.292307692307695,
         "unavailable": false,
         "majorDoubt": false
       }
@@ -801,16 +801,16 @@
       "club": "Udinese",
       "teamId": "serie-a::Football_Team::630b1e3631db42498d1b7bc94595c5e0",
       "fixtureId": "serie-a::Football_Match::61cd4b4738294b18b749b602dd730730",
-      "sampleGames": 9,
+      "sampleGames": 10,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 98.27160493827161,
+        "availability": 100,
+        "expectedMinutes": 95,
         "recentForm": 50,
         "opponentContext": 56.4,
         "bonusPotential": 35,
         "setPieces": 50,
         "homeAwayContext": 60,
-        "tacticalOpportunity": 35.949748743718594,
+        "tacticalOpportunity": 35.844692737430165,
         "unavailable": false,
         "majorDoubt": false
       }
@@ -881,16 +881,16 @@
       "club": "Udinese",
       "teamId": "serie-a::Football_Team::630b1e3631db42498d1b7bc94595c5e0",
       "fixtureId": "serie-a::Football_Match::61cd4b4738294b18b749b602dd730730",
-      "sampleGames": 14,
+      "sampleGames": 15,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 91.9047619047619,
+        "availability": 100,
+        "expectedMinutes": 95,
         "recentForm": 50,
         "opponentContext": 56.4,
-        "bonusPotential": 46.89119170984456,
+        "bonusPotential": 46.268412438625205,
         "setPieces": 50,
         "homeAwayContext": 60,
-        "tacticalOpportunity": 39.5699481865285,
+        "tacticalOpportunity": 39.33060556464812,
         "unavailable": false,
         "majorDoubt": false
       }
@@ -921,16 +921,16 @@
       "club": "Udinese",
       "teamId": "serie-a::Football_Team::630b1e3631db42498d1b7bc94595c5e0",
       "fixtureId": "serie-a::Football_Match::61cd4b4738294b18b749b602dd730730",
-      "sampleGames": 14,
+      "sampleGames": 15,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 100,
+        "availability": 100,
+        "expectedMinutes": 95,
         "recentForm": 50,
         "opponentContext": 56.4,
-        "bonusPotential": 46.808510638297875,
+        "bonusPotential": 45.953947368421055,
         "setPieces": 50,
         "homeAwayContext": 60,
-        "tacticalOpportunity": 42.148936170212764,
+        "tacticalOpportunity": 42.18421052631579,
         "unavailable": false,
         "majorDoubt": false
       }
@@ -941,16 +941,16 @@
       "club": "Udinese",
       "teamId": "serie-a::Football_Team::630b1e3631db42498d1b7bc94595c5e0",
       "fixtureId": "serie-a::Football_Match::61cd4b4738294b18b749b602dd730730",
-      "sampleGames": 14,
+      "sampleGames": 15,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 100,
+        "availability": 100,
+        "expectedMinutes": 95,
         "recentForm": 50,
         "opponentContext": 56.4,
-        "bonusPotential": 38.20665083135392,
+        "bonusPotential": 37.97356828193833,
         "setPieces": 50,
         "homeAwayContext": 60,
-        "tacticalOpportunity": 37.394299287410924,
+        "tacticalOpportunity": 37.220264317180614,
         "unavailable": false,
         "majorDoubt": false
       }
@@ -1023,8 +1023,8 @@
       "fixtureId": "serie-a::Football_Match::61cd4b4738294b18b749b602dd730730",
       "sampleGames": 8,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 82.77777777777777,
+        "availability": 70,
+        "expectedMinutes": 35,
         "recentForm": 50,
         "opponentContext": 56.4,
         "bonusPotential": 35,
@@ -1032,7 +1032,7 @@
         "homeAwayContext": 60,
         "tacticalOpportunity": 35,
         "unavailable": false,
-        "majorDoubt": false
+        "majorDoubt": true
       }
     },
     {
@@ -1181,18 +1181,18 @@
       "club": "Udinese",
       "teamId": "serie-a::Football_Team::630b1e3631db42498d1b7bc94595c5e0",
       "fixtureId": "serie-a::Football_Match::61cd4b4738294b18b749b602dd730730",
-      "sampleGames": 10,
+      "sampleGames": 11,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 49.33333333333333,
+        "availability": 70,
+        "expectedMinutes": 35,
         "recentForm": 50,
         "opponentContext": 56.4,
         "bonusPotential": 35,
         "setPieces": 50,
         "homeAwayContext": 60,
-        "tacticalOpportunity": 40.108108108108105,
+        "tacticalOpportunity": 39.973684210526315,
         "unavailable": false,
-        "majorDoubt": false
+        "majorDoubt": true
       }
     },
     {
@@ -1221,16 +1221,16 @@
       "club": "Udinese",
       "teamId": "serie-a::Football_Team::630b1e3631db42498d1b7bc94595c5e0",
       "fixtureId": "serie-a::Football_Match::61cd4b4738294b18b749b602dd730730",
-      "sampleGames": 8,
+      "sampleGames": 9,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 31.666666666666664,
+        "availability": 100,
+        "expectedMinutes": 95,
         "recentForm": 50,
         "opponentContext": 56.4,
         "bonusPotential": 35,
         "setPieces": 50,
         "homeAwayContext": 60,
-        "tacticalOpportunity": 38.31578947368421,
+        "tacticalOpportunity": 39.62385321100918,
         "unavailable": false,
         "majorDoubt": false
       }
@@ -1343,8 +1343,8 @@
       "fixtureId": "serie-a::Football_Match::61cd4b4738294b18b749b602dd730730",
       "sampleGames": 11,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 41.717171717171716,
+        "availability": 70,
+        "expectedMinutes": 35,
         "recentForm": 50,
         "opponentContext": 56.4,
         "bonusPotential": 41.86440677966102,
@@ -1352,7 +1352,7 @@
         "homeAwayContext": 60,
         "tacticalOpportunity": 38.66101694915254,
         "unavailable": false,
-        "majorDoubt": false
+        "majorDoubt": true
       }
     },
     {
@@ -1403,8 +1403,8 @@
       "fixtureId": "serie-a::Football_Match::61cd4b4738294b18b749b602dd730730",
       "sampleGames": 8,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 42.5,
+        "availability": 70,
+        "expectedMinutes": 35,
         "recentForm": 50,
         "opponentContext": 56.4,
         "bonusPotential": 35,
@@ -1412,7 +1412,7 @@
         "homeAwayContext": 60,
         "tacticalOpportunity": 35,
         "unavailable": false,
-        "majorDoubt": false
+        "majorDoubt": true
       }
     },
     {
@@ -2701,56 +2701,16 @@
       "club": "Frosinone",
       "teamId": "serie-a::Football_Team::b283fcc0aeda401bb081fcd764e290db",
       "fixtureId": "serie-a::Football_Match::61cd4b4738294b18b749b602dd730730",
-      "sampleGames": 11,
+      "sampleGames": 12,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 76.76767676767678,
+        "availability": 100,
+        "expectedMinutes": 95,
         "recentForm": 50,
         "opponentContext": 87.6,
         "bonusPotential": 35,
         "setPieces": 50,
         "homeAwayContext": 50,
-        "tacticalOpportunity": 35.99473684210526,
-        "unavailable": false,
-        "majorDoubt": false
-      }
-    },
-    {
-      "id": "serie-a::Football_Player::b629fb0c40f34d83864423c077fc8e9a",
-      "name": "Calvani",
-      "club": "Frosinone",
-      "teamId": "serie-a::Football_Team::b283fcc0aeda401bb081fcd764e290db",
-      "fixtureId": "serie-a::Football_Match::61cd4b4738294b18b749b602dd730730",
-      "sampleGames": 13,
-      "signals": {
-        "availability": 72,
-        "expectedMinutes": 99.23076923076923,
-        "recentForm": 50,
-        "opponentContext": 87.6,
-        "bonusPotential": 35,
-        "setPieces": 50,
-        "homeAwayContext": 50,
-        "tacticalOpportunity": 35,
-        "unavailable": false,
-        "majorDoubt": false
-      }
-    },
-    {
-      "id": "serie-a::Football_Player::43815bb11f2e40c2ba31811279a1aa4d",
-      "name": "Palmisani",
-      "club": "Frosinone",
-      "teamId": "serie-a::Football_Team::b283fcc0aeda401bb081fcd764e290db",
-      "fixtureId": "serie-a::Football_Match::61cd4b4738294b18b749b602dd730730",
-      "sampleGames": 14,
-      "signals": {
-        "availability": 72,
-        "expectedMinutes": 100,
-        "recentForm": 50,
-        "opponentContext": 87.6,
-        "bonusPotential": 35,
-        "setPieces": 50,
-        "homeAwayContext": 50,
-        "tacticalOpportunity": 35,
+        "tacticalOpportunity": 35.92082825822168,
         "unavailable": false,
         "majorDoubt": false
       }
@@ -2761,16 +2721,56 @@
       "club": "Frosinone",
       "teamId": "serie-a::Football_Team::b283fcc0aeda401bb081fcd764e290db",
       "fixtureId": "serie-a::Football_Match::61cd4b4738294b18b749b602dd730730",
-      "sampleGames": 11,
+      "sampleGames": 12,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 84.04040404040404,
+        "availability": 70,
+        "expectedMinutes": 35,
         "recentForm": 50,
         "opponentContext": 87.6,
-        "bonusPotential": 73.9423076923077,
+        "bonusPotential": 72.76223776223776,
         "setPieces": 50,
         "homeAwayContext": 50,
-        "tacticalOpportunity": 44.99519230769231,
+        "tacticalOpportunity": 44.69230769230769,
+        "unavailable": false,
+        "majorDoubt": true
+      }
+    },
+    {
+      "id": "serie-a::Football_Player::b629fb0c40f34d83864423c077fc8e9a",
+      "name": "Calvani",
+      "club": "Frosinone",
+      "teamId": "serie-a::Football_Team::b283fcc0aeda401bb081fcd764e290db",
+      "fixtureId": "serie-a::Football_Match::61cd4b4738294b18b749b602dd730730",
+      "sampleGames": 14,
+      "signals": {
+        "availability": 70,
+        "expectedMinutes": 35,
+        "recentForm": 50,
+        "opponentContext": 87.6,
+        "bonusPotential": 35,
+        "setPieces": 50,
+        "homeAwayContext": 50,
+        "tacticalOpportunity": 35,
+        "unavailable": false,
+        "majorDoubt": true
+      }
+    },
+    {
+      "id": "serie-a::Football_Player::43815bb11f2e40c2ba31811279a1aa4d",
+      "name": "Palmisani",
+      "club": "Frosinone",
+      "teamId": "serie-a::Football_Team::b283fcc0aeda401bb081fcd764e290db",
+      "fixtureId": "serie-a::Football_Match::61cd4b4738294b18b749b602dd730730",
+      "sampleGames": 15,
+      "signals": {
+        "availability": 100,
+        "expectedMinutes": 95,
+        "recentForm": 50,
+        "opponentContext": 87.6,
+        "bonusPotential": 35,
+        "setPieces": 50,
+        "homeAwayContext": 50,
+        "tacticalOpportunity": 35,
         "unavailable": false,
         "majorDoubt": false
       }
@@ -2781,16 +2781,16 @@
       "club": "Frosinone",
       "teamId": "serie-a::Football_Team::b283fcc0aeda401bb081fcd764e290db",
       "fixtureId": "serie-a::Football_Match::61cd4b4738294b18b749b602dd730730",
-      "sampleGames": 14,
+      "sampleGames": 15,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 99.84126984126985,
+        "availability": 100,
+        "expectedMinutes": 95,
         "recentForm": 50,
         "opponentContext": 87.6,
-        "bonusPotential": 55.60413354531002,
+        "bonusPotential": 56.17452135493373,
         "setPieces": 50,
         "homeAwayContext": 50,
-        "tacticalOpportunity": 43.41335453100159,
+        "tacticalOpportunity": 43.350515463917525,
         "unavailable": false,
         "majorDoubt": false
       }
@@ -2803,8 +2803,8 @@
       "fixtureId": "serie-a::Football_Match::61cd4b4738294b18b749b602dd730730",
       "sampleGames": 11,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 42.62626262626263,
+        "availability": 70,
+        "expectedMinutes": 35,
         "recentForm": 50,
         "opponentContext": 87.6,
         "bonusPotential": 44.59715639810426,
@@ -2812,7 +2812,7 @@
         "homeAwayContext": 50,
         "tacticalOpportunity": 42.165876777251185,
         "unavailable": false,
-        "majorDoubt": false
+        "majorDoubt": true
       }
     },
     {
@@ -2821,16 +2821,16 @@
       "club": "Frosinone",
       "teamId": "serie-a::Football_Team::b283fcc0aeda401bb081fcd764e290db",
       "fixtureId": "serie-a::Football_Match::61cd4b4738294b18b749b602dd730730",
-      "sampleGames": 13,
+      "sampleGames": 14,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 75.8974358974359,
+        "availability": 100,
+        "expectedMinutes": 95,
         "recentForm": 50,
         "opponentContext": 87.6,
-        "bonusPotential": 35,
+        "bonusPotential": 39.10334346504559,
         "setPieces": 50,
         "homeAwayContext": 50,
-        "tacticalOpportunity": 35.851351351351354,
+        "tacticalOpportunity": 37.297872340425535,
         "unavailable": false,
         "majorDoubt": false
       }
@@ -2921,16 +2921,16 @@
       "club": "Frosinone",
       "teamId": "serie-a::Football_Team::b283fcc0aeda401bb081fcd764e290db",
       "fixtureId": "serie-a::Football_Match::61cd4b4738294b18b749b602dd730730",
-      "sampleGames": 14,
+      "sampleGames": 15,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 89.52380952380952,
+        "availability": 100,
+        "expectedMinutes": 95,
         "recentForm": 50,
         "opponentContext": 87.6,
-        "bonusPotential": 52.234042553191486,
+        "bonusPotential": 54.159869494290376,
         "setPieces": 50,
         "homeAwayContext": 50,
-        "tacticalOpportunity": 39.691489361702125,
+        "tacticalOpportunity": 39.93311582381729,
         "unavailable": false,
         "majorDoubt": false
       }
@@ -2983,8 +2983,8 @@
       "fixtureId": "serie-a::Football_Match::61cd4b4738294b18b749b602dd730730",
       "sampleGames": 13,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 93.84615384615385,
+        "availability": 70,
+        "expectedMinutes": 35,
         "recentForm": 50,
         "opponentContext": 87.6,
         "bonusPotential": 56.39344262295082,
@@ -2992,7 +2992,7 @@
         "homeAwayContext": 50,
         "tacticalOpportunity": 42.57377049180328,
         "unavailable": false,
-        "majorDoubt": false
+        "majorDoubt": true
       }
     },
     {
@@ -3061,18 +3061,18 @@
       "club": "Frosinone",
       "teamId": "serie-a::Football_Team::b283fcc0aeda401bb081fcd764e290db",
       "fixtureId": "serie-a::Football_Match::61cd4b4738294b18b749b602dd730730",
-      "sampleGames": 8,
+      "sampleGames": 9,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 38.47222222222222,
+        "availability": 70,
+        "expectedMinutes": 35,
         "recentForm": 50,
         "opponentContext": 87.6,
         "bonusPotential": 35,
         "setPieces": 50,
         "homeAwayContext": 50,
-        "tacticalOpportunity": 37.729241877256314,
+        "tacticalOpportunity": 37.495049504950494,
         "unavailable": false,
-        "majorDoubt": false
+        "majorDoubt": true
       }
     },
     {
@@ -3081,16 +3081,16 @@
       "club": "Frosinone",
       "teamId": "serie-a::Football_Team::b283fcc0aeda401bb081fcd764e290db",
       "fixtureId": "serie-a::Football_Match::61cd4b4738294b18b749b602dd730730",
-      "sampleGames": 12,
+      "sampleGames": 13,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 90.74074074074075,
+        "availability": 100,
+        "expectedMinutes": 95,
         "recentForm": 50,
         "opponentContext": 87.6,
-        "bonusPotential": 42.025510204081634,
+        "bonusPotential": 41.38090824837813,
         "setPieces": 50,
         "homeAwayContext": 50,
-        "tacticalOpportunity": 38.857142857142854,
+        "tacticalOpportunity": 39.20389249304912,
         "unavailable": false,
         "majorDoubt": false
       }
@@ -3601,16 +3601,16 @@
       "club": "Frosinone",
       "teamId": "serie-a::Football_Team::b283fcc0aeda401bb081fcd764e290db",
       "fixtureId": "serie-a::Football_Match::61cd4b4738294b18b749b602dd730730",
-      "sampleGames": 12,
+      "sampleGames": 13,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 33.05555555555556,
+        "availability": 100,
+        "expectedMinutes": 95,
         "recentForm": 50,
         "opponentContext": 87.6,
-        "bonusPotential": 62.226890756302524,
+        "bonusPotential": 57.604651162790695,
         "setPieces": 50,
         "homeAwayContext": 50,
-        "tacticalOpportunity": 45.588235294117645,
+        "tacticalOpportunity": 45.54883720930233,
         "unavailable": false,
         "majorDoubt": false
       }
@@ -3621,16 +3621,16 @@
       "club": "Frosinone",
       "teamId": "serie-a::Football_Team::b283fcc0aeda401bb081fcd764e290db",
       "fixtureId": "serie-a::Football_Match::61cd4b4738294b18b749b602dd730730",
-      "sampleGames": 12,
+      "sampleGames": 13,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 92.12962962962963,
+        "availability": 100,
+        "expectedMinutes": 95,
         "recentForm": 50,
         "opponentContext": 87.6,
-        "bonusPotential": 44.768844221105525,
+        "bonusPotential": 43.87671232876713,
         "setPieces": 50,
         "homeAwayContext": 50,
-        "tacticalOpportunity": 36.51959798994975,
+        "tacticalOpportunity": 36.38082191780822,
         "unavailable": false,
         "majorDoubt": false
       }
@@ -3683,8 +3683,8 @@
       "fixtureId": "serie-a::Football_Match::61cd4b4738294b18b749b602dd730730",
       "sampleGames": 6,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 27.59259259259259,
+        "availability": 70,
+        "expectedMinutes": 35,
         "recentForm": 50,
         "opponentContext": 87.6,
         "bonusPotential": 35,
@@ -3692,7 +3692,7 @@
         "homeAwayContext": 50,
         "tacticalOpportunity": 45.14765100671141,
         "unavailable": false,
-        "majorDoubt": false
+        "majorDoubt": true
       }
     },
     {
@@ -3701,16 +3701,16 @@
       "club": "Frosinone",
       "teamId": "serie-a::Football_Team::b283fcc0aeda401bb081fcd764e290db",
       "fixtureId": "serie-a::Football_Match::61cd4b4738294b18b749b602dd730730",
-      "sampleGames": 13,
+      "sampleGames": 14,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 98.63247863247864,
+        "availability": 100,
+        "expectedMinutes": 95,
         "recentForm": 50,
         "opponentContext": 87.6,
-        "bonusPotential": 40.96620450606586,
+        "bonusPotential": 40.49481245011971,
         "setPieces": 50,
         "homeAwayContext": 50,
-        "tacticalOpportunity": 37.62045060658579,
+        "tacticalOpportunity": 38.01675977653631,
         "unavailable": false,
         "majorDoubt": false
       }
@@ -3843,8 +3843,8 @@
       "fixtureId": "serie-a::Football_Match::61cd4b4738294b18b749b602dd730730",
       "sampleGames": 8,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 42.22222222222222,
+        "availability": 70,
+        "expectedMinutes": 35,
         "recentForm": 50,
         "opponentContext": 87.6,
         "bonusPotential": 48.32236842105263,
@@ -3852,7 +3852,7 @@
         "homeAwayContext": 50,
         "tacticalOpportunity": 37.48684210526316,
         "unavailable": false,
-        "majorDoubt": false
+        "majorDoubt": true
       }
     },
     {
@@ -3996,26 +3996,6 @@
       }
     },
     {
-      "id": "serie-a::Football_Player::adfb707431614df5aeec9b486a888815",
-      "name": "Carnesecchi",
-      "club": "Atalanta",
-      "teamId": "serie-a::Football_Team::b5846a2413804c2e8cab8b773b18370a",
-      "fixtureId": "serie-a::Football_Match::ab256e92f98544a79557875871a1fc16",
-      "sampleGames": 11,
-      "signals": {
-        "availability": 72,
-        "expectedMinutes": 100,
-        "recentForm": 50,
-        "opponentContext": 68.4,
-        "bonusPotential": 37.67200754005655,
-        "setPieces": 50,
-        "homeAwayContext": 60,
-        "tacticalOpportunity": 35,
-        "unavailable": false,
-        "majorDoubt": false
-      }
-    },
-    {
       "id": "serie-a::Football_Player::3c5522df52c945a19b271eb0aeb3d56b",
       "name": "Bernasconi",
       "club": "Atalanta",
@@ -4031,6 +4011,26 @@
         "setPieces": 50,
         "homeAwayContext": 60,
         "tacticalOpportunity": 37.28054298642534,
+        "unavailable": false,
+        "majorDoubt": false
+      }
+    },
+    {
+      "id": "serie-a::Football_Player::adfb707431614df5aeec9b486a888815",
+      "name": "Carnesecchi",
+      "club": "Atalanta",
+      "teamId": "serie-a::Football_Team::b5846a2413804c2e8cab8b773b18370a",
+      "fixtureId": "serie-a::Football_Match::ab256e92f98544a79557875871a1fc16",
+      "sampleGames": 11,
+      "signals": {
+        "availability": 72,
+        "expectedMinutes": 100,
+        "recentForm": 50,
+        "opponentContext": 68.4,
+        "bonusPotential": 37.67200754005655,
+        "setPieces": 50,
+        "homeAwayContext": 60,
+        "tacticalOpportunity": 35,
         "unavailable": false,
         "majorDoubt": false
       }
@@ -6881,10 +6881,10 @@
       "club": "Frosinone",
       "teamId": "serie-a::Football_Team::b283fcc0aeda401bb081fcd764e290db",
       "fixtureId": "serie-a::Football_Match::61cd4b4738294b18b749b602dd730730",
-      "sampleGames": 1,
+      "sampleGames": 2,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 15.555555555555555,
+        "availability": 70,
+        "expectedMinutes": 35,
         "recentForm": 50,
         "opponentContext": 87.6,
         "bonusPotential": 35,
@@ -6892,7 +6892,7 @@
         "homeAwayContext": 50,
         "tacticalOpportunity": 35,
         "unavailable": false,
-        "majorDoubt": false
+        "majorDoubt": true
       }
     },
     {
@@ -6901,18 +6901,18 @@
       "club": "Udinese",
       "teamId": "serie-a::Football_Team::630b1e3631db42498d1b7bc94595c5e0",
       "fixtureId": "serie-a::Football_Match::61cd4b4738294b18b749b602dd730730",
-      "sampleGames": 7,
+      "sampleGames": 8,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 24.285714285714285,
+        "availability": 70,
+        "expectedMinutes": 35,
         "recentForm": 50,
         "opponentContext": 56.4,
         "bonusPotential": 35,
         "setPieces": 50,
         "homeAwayContext": 60,
-        "tacticalOpportunity": 35,
+        "tacticalOpportunity": 39.5,
         "unavailable": false,
-        "majorDoubt": false
+        "majorDoubt": true
       }
     },
     {
@@ -7961,16 +7961,16 @@
       "club": "Frosinone",
       "teamId": "serie-a::Football_Team::b283fcc0aeda401bb081fcd764e290db",
       "fixtureId": "serie-a::Football_Match::61cd4b4738294b18b749b602dd730730",
-      "sampleGames": 12,
+      "sampleGames": 13,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 94.07407407407408,
+        "availability": 100,
+        "expectedMinutes": 95,
         "recentForm": 50,
         "opponentContext": 87.6,
-        "bonusPotential": 54.13385826771653,
+        "bonusPotential": 58.65229110512129,
         "setPieces": 50,
         "homeAwayContext": 50,
-        "tacticalOpportunity": 49.13779527559055,
+        "tacticalOpportunity": 50.62264150943396,
         "unavailable": false,
         "majorDoubt": false
       }
@@ -8043,8 +8043,8 @@
       "fixtureId": "serie-a::Football_Match::61cd4b4738294b18b749b602dd730730",
       "sampleGames": 5,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 21.11111111111111,
+        "availability": 70,
+        "expectedMinutes": 35,
         "recentForm": 50,
         "opponentContext": 87.6,
         "bonusPotential": 64.84210526315789,
@@ -8052,7 +8052,7 @@
         "homeAwayContext": 50,
         "tacticalOpportunity": 35,
         "unavailable": false,
-        "majorDoubt": false
+        "majorDoubt": true
       }
     },
     {
@@ -8323,8 +8323,8 @@
       "fixtureId": "serie-a::Football_Match::61cd4b4738294b18b749b602dd730730",
       "sampleGames": 10,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 90.11111111111111,
+        "availability": 70,
+        "expectedMinutes": 35,
         "recentForm": 50,
         "opponentContext": 56.4,
         "bonusPotential": 35,
@@ -8332,7 +8332,7 @@
         "homeAwayContext": 60,
         "tacticalOpportunity": 35.932182490752155,
         "unavailable": false,
-        "majorDoubt": false
+        "majorDoubt": true
       }
     },
     {
@@ -8401,16 +8401,16 @@
       "club": "Frosinone",
       "teamId": "serie-a::Football_Team::b283fcc0aeda401bb081fcd764e290db",
       "fixtureId": "serie-a::Football_Match::61cd4b4738294b18b749b602dd730730",
-      "sampleGames": 5,
+      "sampleGames": 6,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 51.55555555555556,
+        "availability": 100,
+        "expectedMinutes": 95,
         "recentForm": 50,
         "opponentContext": 87.6,
-        "bonusPotential": 100,
+        "bonusPotential": 97.20588235294119,
         "setPieces": 50,
         "homeAwayContext": 50,
-        "tacticalOpportunity": 54.55172413793103,
+        "tacticalOpportunity": 49.82352941176471,
         "unavailable": false,
         "majorDoubt": false
       }
@@ -8843,8 +8843,8 @@
       "fixtureId": "serie-a::Football_Match::61cd4b4738294b18b749b602dd730730",
       "sampleGames": 8,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 66.94444444444444,
+        "availability": 70,
+        "expectedMinutes": 35,
         "recentForm": 50,
         "opponentContext": 56.4,
         "bonusPotential": 35,
@@ -8852,7 +8852,7 @@
         "homeAwayContext": 60,
         "tacticalOpportunity": 38.136929460580916,
         "unavailable": false,
-        "majorDoubt": false
+        "majorDoubt": true
       }
     },
     {
@@ -8861,16 +8861,16 @@
       "club": "Udinese",
       "teamId": "serie-a::Football_Team::630b1e3631db42498d1b7bc94595c5e0",
       "fixtureId": "serie-a::Football_Match::61cd4b4738294b18b749b602dd730730",
-      "sampleGames": 5,
+      "sampleGames": 6,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 54.66666666666667,
+        "availability": 100,
+        "expectedMinutes": 95,
         "recentForm": 50,
         "opponentContext": 56.4,
-        "bonusPotential": 51.463414634146346,
+        "bonusPotential": 47.125748502994014,
         "setPieces": 50,
         "homeAwayContext": 60,
-        "tacticalOpportunity": 41.146341463414636,
+        "tacticalOpportunity": 39.52694610778443,
         "unavailable": false,
         "majorDoubt": false
       }
@@ -9063,8 +9063,8 @@
       "fixtureId": "serie-a::Football_Match::61cd4b4738294b18b749b602dd730730",
       "sampleGames": 3,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 15.925925925925927,
+        "availability": 70,
+        "expectedMinutes": 35,
         "recentForm": 50,
         "opponentContext": 87.6,
         "bonusPotential": 35,
@@ -9072,7 +9072,7 @@
         "homeAwayContext": 50,
         "tacticalOpportunity": 35,
         "unavailable": false,
-        "majorDoubt": false
+        "majorDoubt": true
       }
     },
     {
@@ -9381,10 +9381,10 @@
       "club": "Udinese",
       "teamId": "serie-a::Football_Team::630b1e3631db42498d1b7bc94595c5e0",
       "fixtureId": "serie-a::Football_Match::61cd4b4738294b18b749b602dd730730",
-      "sampleGames": 2,
+      "sampleGames": 3,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 20.555555555555554,
+        "availability": 70,
+        "expectedMinutes": 35,
         "recentForm": 50,
         "opponentContext": 56.4,
         "bonusPotential": 35,
@@ -9392,7 +9392,7 @@
         "homeAwayContext": 60,
         "tacticalOpportunity": 35,
         "unavailable": false,
-        "majorDoubt": false
+        "majorDoubt": true
       }
     },
     {
@@ -9401,10 +9401,10 @@
       "club": "Udinese",
       "teamId": "serie-a::Football_Team::630b1e3631db42498d1b7bc94595c5e0",
       "fixtureId": "serie-a::Football_Match::61cd4b4738294b18b749b602dd730730",
-      "sampleGames": 4,
+      "sampleGames": 5,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 29.72222222222222,
+        "availability": 100,
+        "expectedMinutes": 95,
         "recentForm": 50,
         "opponentContext": 56.4,
         "bonusPotential": 35,
@@ -9421,10 +9421,10 @@
       "club": "Frosinone",
       "teamId": "serie-a::Football_Team::b283fcc0aeda401bb081fcd764e290db",
       "fixtureId": "serie-a::Football_Match::61cd4b4738294b18b749b602dd730730",
-      "sampleGames": 2,
+      "sampleGames": 3,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 20,
+        "availability": 70,
+        "expectedMinutes": 35,
         "recentForm": 50,
         "opponentContext": 87.6,
         "bonusPotential": 35,
@@ -9432,7 +9432,7 @@
         "homeAwayContext": 50,
         "tacticalOpportunity": 35,
         "unavailable": false,
-        "majorDoubt": false
+        "majorDoubt": true
       }
     },
     {
@@ -9743,8 +9743,8 @@
       "fixtureId": "serie-a::Football_Match::61cd4b4738294b18b749b602dd730730",
       "sampleGames": 4,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 55.55555555555556,
+        "availability": 70,
+        "expectedMinutes": 35,
         "recentForm": 50,
         "opponentContext": 87.6,
         "bonusPotential": 35,
@@ -9752,7 +9752,7 @@
         "homeAwayContext": 50,
         "tacticalOpportunity": 38.78,
         "unavailable": false,
-        "majorDoubt": false
+        "majorDoubt": true
       }
     },
     {
@@ -9801,10 +9801,10 @@
       "club": "Udinese",
       "teamId": "serie-a::Football_Team::630b1e3631db42498d1b7bc94595c5e0",
       "fixtureId": "serie-a::Football_Match::61cd4b4738294b18b749b602dd730730",
-      "sampleGames": 1,
+      "sampleGames": 2,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 13.333333333333334,
+        "availability": 70,
+        "expectedMinutes": 35,
         "recentForm": 50,
         "opponentContext": 56.4,
         "bonusPotential": 35,
@@ -9812,7 +9812,7 @@
         "homeAwayContext": 60,
         "tacticalOpportunity": 35,
         "unavailable": false,
-        "majorDoubt": false
+        "majorDoubt": true
       }
     },
     {
@@ -10400,14 +10400,14 @@
     {
       "name": "Lega Serie A SDP",
       "url": "https://api-sdp.legaseriea.it/v1/serie-a/football",
-      "retrievedAt": "2026-12-11T10:04:09.530Z",
+      "retrievedAt": "2026-12-12T03:34:43.726Z",
       "status": "ok"
     },
     {
       "name": "Lega Serie A lineups",
       "url": "https://api-sdp.legaseriea.it/v1/serie-a/football",
-      "retrievedAt": "2026-12-11T10:04:09.530Z",
-      "status": "not-yet-available"
+      "retrievedAt": "2026-12-12T03:34:43.726Z",
+      "status": "ok"
     }
   ]
 }
