@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T03:34:43.726Z",
+  "generatedAt": "2026-12-13T08:04:08.554Z",
   "season": "2026/2027",
   "matchday": 15,
   "fixtures": [
@@ -24,8 +24,8 @@
       "away": "Venezia",
       "homeId": "serie-a::Football_Team::25aecd0eda3e4453aabd9a9d5e7fba0d",
       "awayId": "serie-a::Football_Team::a28236708d214df3a2e2e04ceb7e5c54",
-      "played": false,
-      "status": "UPCOMING",
+      "played": true,
+      "status": "FINISHED",
       "homeScore": 0,
       "awayScore": 0
     },
@@ -37,10 +37,10 @@
       "away": "Sassuolo",
       "homeId": "serie-a::Football_Team::ced7bf0df3a140dfa48138311122133b",
       "awayId": "serie-a::Football_Team::b70390ba4e3c4bc2947a37617d53e8a3",
-      "played": false,
-      "status": "UPCOMING",
+      "played": true,
+      "status": "FINISHED",
       "homeScore": 0,
-      "awayScore": 0
+      "awayScore": 1
     },
     {
       "id": "serie-a::Football_Match::b163589825fa4344940bd2c74e7eee29",
@@ -50,10 +50,10 @@
       "away": "Bologna",
       "homeId": "serie-a::Football_Team::367e70bf50b346209f8a0f16429850cb",
       "awayId": "serie-a::Football_Team::4af71b35aab34ad5a7d06148abe66ad6",
-      "played": false,
-      "status": "UPCOMING",
-      "homeScore": 0,
-      "awayScore": 0
+      "played": true,
+      "status": "FINISHED",
+      "homeScore": 2,
+      "awayScore": 1
     },
     {
       "id": "serie-a::Football_Match::b757c329a6bb47319de857d568dcc2d3",
@@ -481,18 +481,18 @@
       "club": "Como",
       "teamId": "serie-a::Football_Team::367e70bf50b346209f8a0f16429850cb",
       "fixtureId": "serie-a::Football_Match::b163589825fa4344940bd2c74e7eee29",
-      "sampleGames": 11,
+      "sampleGames": 12,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 70.5050505050505,
+        "availability": 70,
+        "expectedMinutes": 35,
         "recentForm": 50,
         "opponentContext": 61.2,
-        "bonusPotential": 43.12320916905444,
+        "bonusPotential": 48.04697986577181,
         "setPieces": 50,
         "homeAwayContext": 60,
-        "tacticalOpportunity": 36.08309455587393,
+        "tacticalOpportunity": 37.02953020134228,
         "unavailable": false,
-        "majorDoubt": false
+        "majorDoubt": true
       }
     },
     {
@@ -541,16 +541,16 @@
       "club": "Como",
       "teamId": "serie-a::Football_Team::367e70bf50b346209f8a0f16429850cb",
       "fixtureId": "serie-a::Football_Match::b163589825fa4344940bd2c74e7eee29",
-      "sampleGames": 13,
+      "sampleGames": 14,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 94.1025641025641,
+        "availability": 100,
+        "expectedMinutes": 95,
         "recentForm": 50,
         "opponentContext": 61.2,
-        "bonusPotential": 60.013623978201636,
+        "bonusPotential": 60.52521008403362,
         "setPieces": 50,
         "homeAwayContext": 60,
-        "tacticalOpportunity": 47.35967302452316,
+        "tacticalOpportunity": 46.43529411764706,
         "unavailable": false,
         "majorDoubt": false
       }
@@ -581,10 +581,10 @@
       "club": "Como",
       "teamId": "serie-a::Football_Team::367e70bf50b346209f8a0f16429850cb",
       "fixtureId": "serie-a::Football_Match::b163589825fa4344940bd2c74e7eee29",
-      "sampleGames": 14,
+      "sampleGames": 15,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 65.71428571428571,
+        "availability": 70,
+        "expectedMinutes": 35,
         "recentForm": 50,
         "opponentContext": 61.2,
         "bonusPotential": 35,
@@ -592,7 +592,7 @@
         "homeAwayContext": 60,
         "tacticalOpportunity": 35,
         "unavailable": false,
-        "majorDoubt": false
+        "majorDoubt": true
       }
     },
     {
@@ -641,16 +641,16 @@
       "club": "Como",
       "teamId": "serie-a::Football_Team::367e70bf50b346209f8a0f16429850cb",
       "fixtureId": "serie-a::Football_Match::b163589825fa4344940bd2c74e7eee29",
-      "sampleGames": 14,
+      "sampleGames": 15,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 95.87301587301587,
+        "availability": 100,
+        "expectedMinutes": 95,
         "recentForm": 50,
         "opponentContext": 61.2,
-        "bonusPotential": 58.46854304635761,
+        "bonusPotential": 58.95161290322581,
         "setPieces": 50,
         "homeAwayContext": 60,
-        "tacticalOpportunity": 46.264900662251655,
+        "tacticalOpportunity": 46.03225806451613,
         "unavailable": false,
         "majorDoubt": false
       }
@@ -707,10 +707,10 @@
         "expectedMinutes": 95,
         "recentForm": 50,
         "opponentContext": 56.4,
-        "bonusPotential": 37.42307692307692,
+        "bonusPotential": 37.42100768573869,
         "setPieces": 50,
         "homeAwayContext": 60,
-        "tacticalOpportunity": 36.292307692307695,
+        "tacticalOpportunity": 36.29120409906063,
         "unavailable": false,
         "majorDoubt": false
       }
@@ -721,16 +721,16 @@
       "club": "Como",
       "teamId": "serie-a::Football_Team::367e70bf50b346209f8a0f16429850cb",
       "fixtureId": "serie-a::Football_Match::b163589825fa4344940bd2c74e7eee29",
-      "sampleGames": 13,
+      "sampleGames": 14,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 62.99145299145299,
+        "availability": 100,
+        "expectedMinutes": 95,
         "recentForm": 50,
         "opponentContext": 61.2,
-        "bonusPotential": 51.48575305291723,
+        "bonusPotential": 50.51724137931035,
         "setPieces": 50,
         "homeAwayContext": 60,
-        "tacticalOpportunity": 42.180461329715065,
+        "tacticalOpportunity": 41.758620689655174,
         "unavailable": false,
         "majorDoubt": false
       }
@@ -810,7 +810,7 @@
         "bonusPotential": 35,
         "setPieces": 50,
         "homeAwayContext": 60,
-        "tacticalOpportunity": 35.844692737430165,
+        "tacticalOpportunity": 35.84280936454849,
         "unavailable": false,
         "majorDoubt": false
       }
@@ -841,16 +841,16 @@
       "club": "Como",
       "teamId": "serie-a::Football_Team::367e70bf50b346209f8a0f16429850cb",
       "fixtureId": "serie-a::Football_Match::b163589825fa4344940bd2c74e7eee29",
-      "sampleGames": 8,
+      "sampleGames": 9,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 93.47222222222223,
+        "availability": 100,
+        "expectedMinutes": 95,
         "recentForm": 50,
         "opponentContext": 61.2,
         "bonusPotential": 35,
         "setPieces": 50,
         "homeAwayContext": 60,
-        "tacticalOpportunity": 37.24665676077266,
+        "tacticalOpportunity": 36.97131681877445,
         "unavailable": false,
         "majorDoubt": false
       }
@@ -927,10 +927,10 @@
         "expectedMinutes": 95,
         "recentForm": 50,
         "opponentContext": 56.4,
-        "bonusPotential": 45.953947368421055,
+        "bonusPotential": 45.94594594594595,
         "setPieces": 50,
         "homeAwayContext": 60,
-        "tacticalOpportunity": 42.18421052631579,
+        "tacticalOpportunity": 42.17896274653032,
         "unavailable": false,
         "majorDoubt": false
       }
@@ -947,10 +947,10 @@
         "expectedMinutes": 95,
         "recentForm": 50,
         "opponentContext": 56.4,
-        "bonusPotential": 37.97356828193833,
+        "bonusPotential": 37.969208211143695,
         "setPieces": 50,
         "homeAwayContext": 60,
-        "tacticalOpportunity": 37.220264317180614,
+        "tacticalOpportunity": 37.21700879765396,
         "unavailable": false,
         "majorDoubt": false
       }
@@ -961,16 +961,16 @@
       "club": "Como",
       "teamId": "serie-a::Football_Team::367e70bf50b346209f8a0f16429850cb",
       "fixtureId": "serie-a::Football_Match::b163589825fa4344940bd2c74e7eee29",
-      "sampleGames": 14,
+      "sampleGames": 15,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 100,
+        "availability": 100,
+        "expectedMinutes": 95,
         "recentForm": 50,
         "opponentContext": 61.2,
-        "bonusPotential": 44.34615384615385,
+        "bonusPotential": 46.629576453697055,
         "setPieces": 50,
         "homeAwayContext": 60,
-        "tacticalOpportunity": 38.48923076923077,
+        "tacticalOpportunity": 38.798994974874375,
         "unavailable": false,
         "majorDoubt": false
       }
@@ -981,18 +981,18 @@
       "club": "Como",
       "teamId": "serie-a::Football_Team::367e70bf50b346209f8a0f16429850cb",
       "fixtureId": "serie-a::Football_Match::b163589825fa4344940bd2c74e7eee29",
-      "sampleGames": 13,
+      "sampleGames": 14,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 97.17948717948718,
+        "availability": 70,
+        "expectedMinutes": 35,
         "recentForm": 50,
         "opponentContext": 61.2,
-        "bonusPotential": 44.97361477572559,
+        "bonusPotential": 44.5777027027027,
         "setPieces": 50,
         "homeAwayContext": 60,
-        "tacticalOpportunity": 37.659630606860155,
+        "tacticalOpportunity": 37.554054054054056,
         "unavailable": false,
-        "majorDoubt": false
+        "majorDoubt": true
       }
     },
     {
@@ -1001,10 +1001,10 @@
       "club": "Como",
       "teamId": "serie-a::Football_Team::367e70bf50b346209f8a0f16429850cb",
       "fixtureId": "serie-a::Football_Match::b163589825fa4344940bd2c74e7eee29",
-      "sampleGames": 11,
+      "sampleGames": 12,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 100,
+        "availability": 100,
+        "expectedMinutes": 95,
         "recentForm": 50,
         "opponentContext": 61.2,
         "bonusPotential": 35,
@@ -1041,16 +1041,16 @@
       "club": "Como",
       "teamId": "serie-a::Football_Team::367e70bf50b346209f8a0f16429850cb",
       "fixtureId": "serie-a::Football_Match::b163589825fa4344940bd2c74e7eee29",
-      "sampleGames": 14,
+      "sampleGames": 15,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 85.55555555555556,
+        "availability": 100,
+        "expectedMinutes": 95,
         "recentForm": 50,
         "opponentContext": 61.2,
-        "bonusPotential": 42.5139146567718,
+        "bonusPotential": 41.91126279863481,
         "setPieces": 50,
         "homeAwayContext": 60,
-        "tacticalOpportunity": 38.506493506493506,
+        "tacticalOpportunity": 38.870307167235495,
         "unavailable": false,
         "majorDoubt": false
       }
@@ -1061,18 +1061,18 @@
       "club": "Como",
       "teamId": "serie-a::Football_Team::367e70bf50b346209f8a0f16429850cb",
       "fixtureId": "serie-a::Football_Match::b163589825fa4344940bd2c74e7eee29",
-      "sampleGames": 7,
+      "sampleGames": 8,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 77.46031746031746,
+        "availability": 70,
+        "expectedMinutes": 35,
         "recentForm": 50,
         "opponentContext": 61.2,
-        "bonusPotential": 57.4077868852459,
+        "bonusPotential": 55.71022727272727,
         "setPieces": 50,
         "homeAwayContext": 60,
-        "tacticalOpportunity": 41.19672131147541,
+        "tacticalOpportunity": 40.72727272727273,
         "unavailable": false,
-        "majorDoubt": false
+        "majorDoubt": true
       }
     },
     {
@@ -1190,7 +1190,7 @@
         "bonusPotential": 35,
         "setPieces": 50,
         "homeAwayContext": 60,
-        "tacticalOpportunity": 39.973684210526315,
+        "tacticalOpportunity": 39.96280087527352,
         "unavailable": false,
         "majorDoubt": true
       }
@@ -1230,7 +1230,7 @@
         "bonusPotential": 35,
         "setPieces": 50,
         "homeAwayContext": 60,
-        "tacticalOpportunity": 39.62385321100918,
+        "tacticalOpportunity": 39.59574468085106,
         "unavailable": false,
         "majorDoubt": false
       }
@@ -1263,8 +1263,8 @@
       "fixtureId": "serie-a::Football_Match::b163589825fa4344940bd2c74e7eee29",
       "sampleGames": 7,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 39.20634920634921,
+        "availability": 70,
+        "expectedMinutes": 35,
         "recentForm": 50,
         "opponentContext": 61.2,
         "bonusPotential": 51.396761133603235,
@@ -1272,7 +1272,7 @@
         "homeAwayContext": 60,
         "tacticalOpportunity": 41.121457489878544,
         "unavailable": false,
-        "majorDoubt": false
+        "majorDoubt": true
       }
     },
     {
@@ -1361,10 +1361,10 @@
       "club": "Como",
       "teamId": "serie-a::Football_Team::367e70bf50b346209f8a0f16429850cb",
       "fixtureId": "serie-a::Football_Match::b163589825fa4344940bd2c74e7eee29",
-      "sampleGames": 9,
+      "sampleGames": 10,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 34.5679012345679,
+        "availability": 70,
+        "expectedMinutes": 35,
         "recentForm": 50,
         "opponentContext": 61.2,
         "bonusPotential": 35,
@@ -1372,7 +1372,7 @@
         "homeAwayContext": 60,
         "tacticalOpportunity": 35,
         "unavailable": false,
-        "majorDoubt": false
+        "majorDoubt": true
       }
     },
     {
@@ -1383,8 +1383,8 @@
       "fixtureId": "serie-a::Football_Match::b163589825fa4344940bd2c74e7eee29",
       "sampleGames": 11,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 54.34343434343434,
+        "availability": 70,
+        "expectedMinutes": 35,
         "recentForm": 50,
         "opponentContext": 61.2,
         "bonusPotential": 45.53903345724907,
@@ -1392,7 +1392,7 @@
         "homeAwayContext": 60,
         "tacticalOpportunity": 39.215613382899626,
         "unavailable": false,
-        "majorDoubt": false
+        "majorDoubt": true
       }
     },
     {
@@ -1821,12 +1821,12 @@
       "club": "Cagliari",
       "teamId": "serie-a::Football_Team::25aecd0eda3e4453aabd9a9d5e7fba0d",
       "fixtureId": "serie-a::Football_Match::895901f93a8746ecbd13b62b718e2974",
-      "sampleGames": 14,
+      "sampleGames": 15,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 100,
+        "availability": 100,
+        "expectedMinutes": 95,
         "recentForm": 50,
-        "opponentContext": 82.8,
+        "opponentContext": 85.19999999999999,
         "bonusPotential": 35,
         "setPieces": 50,
         "homeAwayContext": 60,
@@ -1846,7 +1846,7 @@
         "availability": 72,
         "expectedMinutes": 88.80952380952381,
         "recentForm": 50,
-        "opponentContext": 82.8,
+        "opponentContext": 85.19999999999999,
         "bonusPotential": 35,
         "setPieces": 50,
         "homeAwayContext": 60,
@@ -1861,18 +1861,18 @@
       "club": "Cagliari",
       "teamId": "serie-a::Football_Team::25aecd0eda3e4453aabd9a9d5e7fba0d",
       "fixtureId": "serie-a::Football_Match::895901f93a8746ecbd13b62b718e2974",
-      "sampleGames": 10,
+      "sampleGames": 11,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 59.22222222222222,
+        "availability": 70,
+        "expectedMinutes": 35,
         "recentForm": 50,
-        "opponentContext": 82.8,
-        "bonusPotential": 40.31894934333959,
+        "opponentContext": 85.19999999999999,
+        "bonusPotential": 40.1173285198556,
         "setPieces": 50,
         "homeAwayContext": 60,
-        "tacticalOpportunity": 36.41838649155722,
+        "tacticalOpportunity": 36.36462093862816,
         "unavailable": false,
-        "majorDoubt": false
+        "majorDoubt": true
       }
     },
     {
@@ -1981,16 +1981,16 @@
       "club": "Cagliari",
       "teamId": "serie-a::Football_Team::25aecd0eda3e4453aabd9a9d5e7fba0d",
       "fixtureId": "serie-a::Football_Match::895901f93a8746ecbd13b62b718e2974",
-      "sampleGames": 13,
+      "sampleGames": 14,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 100,
+        "availability": 100,
+        "expectedMinutes": 95,
         "recentForm": 50,
-        "opponentContext": 82.8,
-        "bonusPotential": 37.31239804241436,
+        "opponentContext": 85.19999999999999,
+        "bonusPotential": 37.15098634294385,
         "setPieces": 50,
         "homeAwayContext": 60,
-        "tacticalOpportunity": 36.233278955954326,
+        "tacticalOpportunity": 36.147192716236724,
         "unavailable": false,
         "majorDoubt": false
       }
@@ -2001,16 +2001,16 @@
       "club": "Cagliari",
       "teamId": "serie-a::Football_Team::25aecd0eda3e4453aabd9a9d5e7fba0d",
       "fixtureId": "serie-a::Football_Match::895901f93a8746ecbd13b62b718e2974",
-      "sampleGames": 14,
+      "sampleGames": 15,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 76.74603174603175,
+        "availability": 100,
+        "expectedMinutes": 95,
         "recentForm": 50,
-        "opponentContext": 82.8,
-        "bonusPotential": 58.872802481902795,
+        "opponentContext": 85.19999999999999,
+        "bonusPotential": 57.04871060171919,
         "setPieces": 50,
         "homeAwayContext": 60,
-        "tacticalOpportunity": 40.472595656670116,
+        "tacticalOpportunity": 40.05444126074499,
         "unavailable": false,
         "majorDoubt": false
       }
@@ -2141,16 +2141,16 @@
       "club": "Cagliari",
       "teamId": "serie-a::Football_Team::25aecd0eda3e4453aabd9a9d5e7fba0d",
       "fixtureId": "serie-a::Football_Match::895901f93a8746ecbd13b62b718e2974",
-      "sampleGames": 14,
+      "sampleGames": 15,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 99.84126984126985,
+        "availability": 100,
+        "expectedMinutes": 95,
         "recentForm": 50,
-        "opponentContext": 82.8,
-        "bonusPotential": 38.21939586645469,
+        "opponentContext": 85.19999999999999,
+        "bonusPotential": 38.04740406320542,
         "setPieces": 50,
         "homeAwayContext": 60,
-        "tacticalOpportunity": 39.807631160572335,
+        "tacticalOpportunity": 39.55079006772009,
         "unavailable": false,
         "majorDoubt": false
       }
@@ -2161,16 +2161,16 @@
       "club": "Cagliari",
       "teamId": "serie-a::Football_Team::25aecd0eda3e4453aabd9a9d5e7fba0d",
       "fixtureId": "serie-a::Football_Match::895901f93a8746ecbd13b62b718e2974",
-      "sampleGames": 14,
+      "sampleGames": 15,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 89.84126984126985,
+        "availability": 100,
+        "expectedMinutes": 95,
         "recentForm": 50,
-        "opponentContext": 82.8,
+        "opponentContext": 85.19999999999999,
         "bonusPotential": 35,
         "setPieces": 50,
         "homeAwayContext": 60,
-        "tacticalOpportunity": 35.667844522968196,
+        "tacticalOpportunity": 35.61764705882353,
         "unavailable": false,
         "majorDoubt": false
       }
@@ -2181,16 +2181,16 @@
       "club": "Cagliari",
       "teamId": "serie-a::Football_Team::25aecd0eda3e4453aabd9a9d5e7fba0d",
       "fixtureId": "serie-a::Football_Match::895901f93a8746ecbd13b62b718e2974",
-      "sampleGames": 10,
+      "sampleGames": 11,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 94.44444444444444,
+        "availability": 100,
+        "expectedMinutes": 95,
         "recentForm": 50,
-        "opponentContext": 82.8,
+        "opponentContext": 85.19999999999999,
         "bonusPotential": 35,
         "setPieces": 50,
         "homeAwayContext": 60,
-        "tacticalOpportunity": 37.66823529411765,
+        "tacticalOpportunity": 38.213602550478214,
         "unavailable": false,
         "majorDoubt": false
       }
@@ -2206,7 +2206,7 @@
         "availability": 72,
         "expectedMinutes": 80.07936507936508,
         "recentForm": 50,
-        "opponentContext": 82.8,
+        "opponentContext": 85.19999999999999,
         "bonusPotential": 44.633300297324084,
         "setPieces": 50,
         "homeAwayContext": 60,
@@ -2261,16 +2261,16 @@
       "club": "Cagliari",
       "teamId": "serie-a::Football_Team::25aecd0eda3e4453aabd9a9d5e7fba0d",
       "fixtureId": "serie-a::Football_Match::895901f93a8746ecbd13b62b718e2974",
-      "sampleGames": 14,
+      "sampleGames": 15,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 100,
+        "availability": 100,
+        "expectedMinutes": 95,
         "recentForm": 50,
-        "opponentContext": 82.8,
-        "bonusPotential": 45.60046189376443,
+        "opponentContext": 85.19999999999999,
+        "bonusPotential": 44.9207492795389,
         "setPieces": 50,
         "homeAwayContext": 60,
-        "tacticalOpportunity": 39.65588914549654,
+        "tacticalOpportunity": 39.357348703170025,
         "unavailable": false,
         "majorDoubt": false
       }
@@ -2281,12 +2281,12 @@
       "club": "Cagliari",
       "teamId": "serie-a::Football_Team::25aecd0eda3e4453aabd9a9d5e7fba0d",
       "fixtureId": "serie-a::Football_Match::895901f93a8746ecbd13b62b718e2974",
-      "sampleGames": 14,
+      "sampleGames": 15,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 94.92063492063492,
+        "availability": 100,
+        "expectedMinutes": 95,
         "recentForm": 50,
-        "opponentContext": 82.8,
+        "opponentContext": 85.19999999999999,
         "bonusPotential": 35,
         "setPieces": 50,
         "homeAwayContext": 60,
@@ -2386,7 +2386,7 @@
         "availability": 72,
         "expectedMinutes": 24.444444444444443,
         "recentForm": 50,
-        "opponentContext": 82.8,
+        "opponentContext": 85.19999999999999,
         "bonusPotential": 35,
         "setPieces": 50,
         "homeAwayContext": 60,
@@ -2406,7 +2406,7 @@
         "availability": 72,
         "expectedMinutes": 33.33333333333333,
         "recentForm": 50,
-        "opponentContext": 82.8,
+        "opponentContext": 85.19999999999999,
         "bonusPotential": 35,
         "setPieces": 50,
         "homeAwayContext": 60,
@@ -2426,7 +2426,7 @@
         "availability": 72,
         "expectedMinutes": 26.666666666666668,
         "recentForm": 50,
-        "opponentContext": 82.8,
+        "opponentContext": 85.19999999999999,
         "bonusPotential": 35,
         "setPieces": 50,
         "homeAwayContext": 60,
@@ -2646,7 +2646,7 @@
         "availability": 72,
         "expectedMinutes": 10,
         "recentForm": 50,
-        "opponentContext": 82.8,
+        "opponentContext": 85.19999999999999,
         "bonusPotential": 35,
         "setPieces": 50,
         "homeAwayContext": 60,
@@ -2683,16 +2683,16 @@
       "fixtureId": "serie-a::Football_Match::895901f93a8746ecbd13b62b718e2974",
       "sampleGames": 2,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 9.444444444444445,
+        "availability": 70,
+        "expectedMinutes": 35,
         "recentForm": 50,
-        "opponentContext": 82.8,
+        "opponentContext": 85.19999999999999,
         "bonusPotential": 35,
         "setPieces": 50,
         "homeAwayContext": 60,
         "tacticalOpportunity": 35,
         "unavailable": false,
-        "majorDoubt": false
+        "majorDoubt": true
       }
     },
     {
@@ -2713,26 +2713,6 @@
         "tacticalOpportunity": 35.92082825822168,
         "unavailable": false,
         "majorDoubt": false
-      }
-    },
-    {
-      "id": "serie-a::Football_Player::48931447190a4915baacb0c737b5ec04",
-      "name": "Raimondo",
-      "club": "Frosinone",
-      "teamId": "serie-a::Football_Team::b283fcc0aeda401bb081fcd764e290db",
-      "fixtureId": "serie-a::Football_Match::61cd4b4738294b18b749b602dd730730",
-      "sampleGames": 12,
-      "signals": {
-        "availability": 70,
-        "expectedMinutes": 35,
-        "recentForm": 50,
-        "opponentContext": 87.6,
-        "bonusPotential": 72.76223776223776,
-        "setPieces": 50,
-        "homeAwayContext": 50,
-        "tacticalOpportunity": 44.69230769230769,
-        "unavailable": false,
-        "majorDoubt": true
       }
     },
     {
@@ -2776,6 +2756,26 @@
       }
     },
     {
+      "id": "serie-a::Football_Player::48931447190a4915baacb0c737b5ec04",
+      "name": "Raimondo",
+      "club": "Frosinone",
+      "teamId": "serie-a::Football_Team::b283fcc0aeda401bb081fcd764e290db",
+      "fixtureId": "serie-a::Football_Match::61cd4b4738294b18b749b602dd730730",
+      "sampleGames": 12,
+      "signals": {
+        "availability": 70,
+        "expectedMinutes": 35,
+        "recentForm": 50,
+        "opponentContext": 87.6,
+        "bonusPotential": 72.71827706635622,
+        "setPieces": 50,
+        "homeAwayContext": 50,
+        "tacticalOpportunity": 44.68102444703143,
+        "unavailable": false,
+        "majorDoubt": true
+      }
+    },
+    {
       "id": "serie-a::Football_Player::fb3c5ed594354769aa833b934cce5bd4",
       "name": "Calò",
       "club": "Frosinone",
@@ -2787,10 +2787,10 @@
         "expectedMinutes": 95,
         "recentForm": 50,
         "opponentContext": 87.6,
-        "bonusPotential": 56.17452135493373,
+        "bonusPotential": 56.15894039735099,
         "setPieces": 50,
         "homeAwayContext": 50,
-        "tacticalOpportunity": 43.350515463917525,
+        "tacticalOpportunity": 43.34437086092716,
         "unavailable": false,
         "majorDoubt": false
       }
@@ -2827,10 +2827,10 @@
         "expectedMinutes": 95,
         "recentForm": 50,
         "opponentContext": 87.6,
-        "bonusPotential": 39.10334346504559,
+        "bonusPotential": 39.09504550050556,
         "setPieces": 50,
         "homeAwayContext": 50,
-        "tacticalOpportunity": 37.297872340425535,
+        "tacticalOpportunity": 37.29322548028311,
         "unavailable": false,
         "majorDoubt": false
       }
@@ -2927,10 +2927,10 @@
         "expectedMinutes": 95,
         "recentForm": 50,
         "opponentContext": 87.6,
-        "bonusPotential": 54.159869494290376,
+        "bonusPotential": 54.17551020408163,
         "setPieces": 50,
         "homeAwayContext": 50,
-        "tacticalOpportunity": 39.93311582381729,
+        "tacticalOpportunity": 39.93714285714286,
         "unavailable": false,
         "majorDoubt": false
       }
@@ -3070,7 +3070,7 @@
         "bonusPotential": 35,
         "setPieces": 50,
         "homeAwayContext": 50,
-        "tacticalOpportunity": 37.495049504950494,
+        "tacticalOpportunity": 37.48684210526316,
         "unavailable": false,
         "majorDoubt": true
       }
@@ -3087,10 +3087,10 @@
         "expectedMinutes": 95,
         "recentForm": 50,
         "opponentContext": 87.6,
-        "bonusPotential": 41.38090824837813,
+        "bonusPotential": 41.375,
         "setPieces": 50,
         "homeAwayContext": 50,
-        "tacticalOpportunity": 39.20389249304912,
+        "tacticalOpportunity": 39.2,
         "unavailable": false,
         "majorDoubt": false
       }
@@ -3141,16 +3141,16 @@
       "club": "Venezia",
       "teamId": "serie-a::Football_Team::a28236708d214df3a2e2e04ceb7e5c54",
       "fixtureId": "serie-a::Football_Match::895901f93a8746ecbd13b62b718e2974",
-      "sampleGames": 9,
+      "sampleGames": 10,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 70.98765432098764,
+        "availability": 100,
+        "expectedMinutes": 95,
         "recentForm": 50,
         "opponentContext": 70.8,
-        "bonusPotential": 42.04347826086956,
+        "bonusPotential": 41.25,
         "setPieces": 50,
         "homeAwayContext": 50,
-        "tacticalOpportunity": 38.944347826086954,
+        "tacticalOpportunity": 38.5,
         "unavailable": false,
         "majorDoubt": false
       }
@@ -3161,10 +3161,10 @@
       "club": "Venezia",
       "teamId": "serie-a::Football_Team::a28236708d214df3a2e2e04ceb7e5c54",
       "fixtureId": "serie-a::Football_Match::895901f93a8746ecbd13b62b718e2974",
-      "sampleGames": 14,
+      "sampleGames": 15,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 100,
+        "availability": 100,
+        "expectedMinutes": 95,
         "recentForm": 50,
         "opponentContext": 70.8,
         "bonusPotential": 35,
@@ -3181,16 +3181,16 @@
       "club": "Venezia",
       "teamId": "serie-a::Football_Team::a28236708d214df3a2e2e04ceb7e5c54",
       "fixtureId": "serie-a::Football_Match::895901f93a8746ecbd13b62b718e2974",
-      "sampleGames": 14,
+      "sampleGames": 15,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 80.23809523809523,
+        "availability": 100,
+        "expectedMinutes": 95,
         "recentForm": 50,
         "opponentContext": 70.8,
-        "bonusPotential": 39.00593471810089,
+        "bonusPotential": 38.760445682451255,
         "setPieces": 50,
         "homeAwayContext": 50,
-        "tacticalOpportunity": 42.47774480712166,
+        "tacticalOpportunity": 42.721448467966574,
         "unavailable": false,
         "majorDoubt": false
       }
@@ -3201,16 +3201,16 @@
       "club": "Venezia",
       "teamId": "serie-a::Football_Team::a28236708d214df3a2e2e04ceb7e5c54",
       "fixtureId": "serie-a::Football_Match::895901f93a8746ecbd13b62b718e2974",
-      "sampleGames": 9,
+      "sampleGames": 10,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 81.35802469135804,
+        "availability": 100,
+        "expectedMinutes": 95,
         "recentForm": 50,
         "opponentContext": 70.8,
-        "bonusPotential": 43.60394537177542,
+        "bonusPotential": 42.54993342210386,
         "setPieces": 50,
         "homeAwayContext": 50,
-        "tacticalOpportunity": 37.29438543247345,
+        "tacticalOpportunity": 37.013315579227694,
         "unavailable": false,
         "majorDoubt": false
       }
@@ -3221,16 +3221,16 @@
       "club": "Venezia",
       "teamId": "serie-a::Football_Team::a28236708d214df3a2e2e04ceb7e5c54",
       "fixtureId": "serie-a::Football_Match::895901f93a8746ecbd13b62b718e2974",
-      "sampleGames": 14,
+      "sampleGames": 15,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 100,
+        "availability": 100,
+        "expectedMinutes": 95,
         "recentForm": 50,
         "opponentContext": 70.8,
-        "bonusPotential": 47.882079131109386,
+        "bonusPotential": 47.263663220088624,
         "setPieces": 50,
         "homeAwayContext": 50,
-        "tacticalOpportunity": 37.93250581846392,
+        "tacticalOpportunity": 37.791728212703106,
         "unavailable": false,
         "majorDoubt": false
       }
@@ -3241,18 +3241,18 @@
       "club": "Venezia",
       "teamId": "serie-a::Football_Team::a28236708d214df3a2e2e04ceb7e5c54",
       "fixtureId": "serie-a::Football_Match::895901f93a8746ecbd13b62b718e2974",
-      "sampleGames": 14,
+      "sampleGames": 15,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 91.66666666666666,
+        "availability": 70,
+        "expectedMinutes": 35,
         "recentForm": 50,
         "opponentContext": 70.8,
-        "bonusPotential": 38.506493506493506,
+        "bonusPotential": 38.44974446337309,
         "setPieces": 50,
         "homeAwayContext": 50,
-        "tacticalOpportunity": 38.27272727272727,
+        "tacticalOpportunity": 38.21976149914821,
         "unavailable": false,
-        "majorDoubt": false
+        "majorDoubt": true
       }
     },
     {
@@ -3261,12 +3261,12 @@
       "club": "Lecce",
       "teamId": "serie-a::Football_Team::ced7bf0df3a140dfa48138311122133b",
       "fixtureId": "serie-a::Football_Match::9536a1e0c32f4c54918443ffe0ed8dba",
-      "sampleGames": 14,
+      "sampleGames": 15,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 100,
+        "availability": 100,
+        "expectedMinutes": 95,
         "recentForm": 50,
-        "opponentContext": 85.19999999999999,
+        "opponentContext": 82.8,
         "bonusPotential": 35,
         "setPieces": 50,
         "homeAwayContext": 60,
@@ -3281,16 +3281,16 @@
       "club": "Lecce",
       "teamId": "serie-a::Football_Team::ced7bf0df3a140dfa48138311122133b",
       "fixtureId": "serie-a::Football_Match::9536a1e0c32f4c54918443ffe0ed8dba",
-      "sampleGames": 11,
+      "sampleGames": 12,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 94.14141414141415,
+        "availability": 100,
+        "expectedMinutes": 95,
         "recentForm": 50,
-        "opponentContext": 85.19999999999999,
-        "bonusPotential": 46.73283261802575,
+        "opponentContext": 82.8,
+        "bonusPotential": 45.848214285714285,
         "setPieces": 50,
         "homeAwayContext": 60,
-        "tacticalOpportunity": 38.24463519313305,
+        "tacticalOpportunity": 38,
         "unavailable": false,
         "majorDoubt": false
       }
@@ -3301,16 +3301,16 @@
       "club": "Lecce",
       "teamId": "serie-a::Football_Team::ced7bf0df3a140dfa48138311122133b",
       "fixtureId": "serie-a::Football_Match::9536a1e0c32f4c54918443ffe0ed8dba",
-      "sampleGames": 14,
+      "sampleGames": 15,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 63.80952380952382,
+        "availability": 100,
+        "expectedMinutes": 95,
         "recentForm": 50,
-        "opponentContext": 85.19999999999999,
-        "bonusPotential": 40.03731343283582,
+        "opponentContext": 82.8,
+        "bonusPotential": 39.49500554938957,
         "setPieces": 50,
         "homeAwayContext": 60,
-        "tacticalOpportunity": 44.40298507462687,
+        "tacticalOpportunity": 43.3906770255272,
         "unavailable": false,
         "majorDoubt": false
       }
@@ -3323,16 +3323,16 @@
       "fixtureId": "serie-a::Football_Match::9536a1e0c32f4c54918443ffe0ed8dba",
       "sampleGames": 4,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 58.333333333333336,
+        "availability": 70,
+        "expectedMinutes": 35,
         "recentForm": 50,
-        "opponentContext": 85.19999999999999,
+        "opponentContext": 82.8,
         "bonusPotential": 67.78571428571428,
         "setPieces": 50,
         "homeAwayContext": 60,
         "tacticalOpportunity": 42.2,
         "unavailable": false,
-        "majorDoubt": false
+        "majorDoubt": true
       }
     },
     {
@@ -3341,16 +3341,16 @@
       "club": "Lecce",
       "teamId": "serie-a::Football_Team::ced7bf0df3a140dfa48138311122133b",
       "fixtureId": "serie-a::Football_Match::9536a1e0c32f4c54918443ffe0ed8dba",
-      "sampleGames": 14,
+      "sampleGames": 15,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 85.15873015873015,
+        "availability": 100,
+        "expectedMinutes": 95,
         "recentForm": 50,
-        "opponentContext": 85.19999999999999,
-        "bonusPotential": 41.4165890027959,
+        "opponentContext": 82.8,
+        "bonusPotential": 40.88461538461539,
         "setPieces": 50,
         "homeAwayContext": 60,
-        "tacticalOpportunity": 36.409133271202236,
+        "tacticalOpportunity": 36.292307692307695,
         "unavailable": false,
         "majorDoubt": false
       }
@@ -3361,16 +3361,16 @@
       "club": "Lecce",
       "teamId": "serie-a::Football_Team::ced7bf0df3a140dfa48138311122133b",
       "fixtureId": "serie-a::Football_Match::9536a1e0c32f4c54918443ffe0ed8dba",
-      "sampleGames": 13,
+      "sampleGames": 14,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 99.48717948717947,
+        "availability": 100,
+        "expectedMinutes": 95,
         "recentForm": 50,
-        "opponentContext": 85.19999999999999,
-        "bonusPotential": 37.43556701030928,
+        "opponentContext": 82.8,
+        "bonusPotential": 37.24821570182395,
         "setPieces": 50,
         "homeAwayContext": 60,
-        "tacticalOpportunity": 35.649484536082475,
+        "tacticalOpportunity": 35.59952418715305,
         "unavailable": false,
         "majorDoubt": false
       }
@@ -3386,7 +3386,7 @@
         "availability": 72,
         "expectedMinutes": 100,
         "recentForm": 50,
-        "opponentContext": 85.19999999999999,
+        "opponentContext": 82.8,
         "bonusPotential": 39.79857819905213,
         "setPieces": 50,
         "homeAwayContext": 60,
@@ -3406,7 +3406,7 @@
         "availability": 72,
         "expectedMinutes": 74.92063492063492,
         "recentForm": 50,
-        "opponentContext": 85.19999999999999,
+        "opponentContext": 82.8,
         "bonusPotential": 35,
         "setPieces": 50,
         "homeAwayContext": 60,
@@ -3441,16 +3441,16 @@
       "club": "Venezia",
       "teamId": "serie-a::Football_Team::a28236708d214df3a2e2e04ceb7e5c54",
       "fixtureId": "serie-a::Football_Match::895901f93a8746ecbd13b62b718e2974",
-      "sampleGames": 4,
+      "sampleGames": 5,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 63.33333333333333,
+        "availability": 100,
+        "expectedMinutes": 95,
         "recentForm": 50,
         "opponentContext": 70.8,
         "bonusPotential": 35,
         "setPieces": 50,
         "homeAwayContext": 50,
-        "tacticalOpportunity": 35,
+        "tacticalOpportunity": 37.470588235294116,
         "unavailable": false,
         "majorDoubt": false
       }
@@ -3463,8 +3463,8 @@
       "fixtureId": "serie-a::Football_Match::895901f93a8746ecbd13b62b718e2974",
       "sampleGames": 7,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 82.69841269841271,
+        "availability": 70,
+        "expectedMinutes": 35,
         "recentForm": 50,
         "opponentContext": 70.8,
         "bonusPotential": 35,
@@ -3472,7 +3472,7 @@
         "homeAwayContext": 50,
         "tacticalOpportunity": 35,
         "unavailable": false,
-        "majorDoubt": false
+        "majorDoubt": true
       }
     },
     {
@@ -3481,16 +3481,16 @@
       "club": "Venezia",
       "teamId": "serie-a::Football_Team::a28236708d214df3a2e2e04ceb7e5c54",
       "fixtureId": "serie-a::Football_Match::895901f93a8746ecbd13b62b718e2974",
-      "sampleGames": 14,
+      "sampleGames": 15,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 99.36507936507937,
+        "availability": 100,
+        "expectedMinutes": 95,
         "recentForm": 50,
         "opponentContext": 70.8,
-        "bonusPotential": 41.46964856230032,
+        "bonusPotential": 41.03127326880119,
         "setPieces": 50,
         "homeAwayContext": 50,
-        "tacticalOpportunity": 43.453674121405754,
+        "tacticalOpportunity": 42.88086373790022,
         "unavailable": false,
         "majorDoubt": false
       }
@@ -3501,16 +3501,16 @@
       "club": "Lecce",
       "teamId": "serie-a::Football_Team::ced7bf0df3a140dfa48138311122133b",
       "fixtureId": "serie-a::Football_Match::9536a1e0c32f4c54918443ffe0ed8dba",
-      "sampleGames": 14,
+      "sampleGames": 15,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 80.31746031746032,
+        "availability": 100,
+        "expectedMinutes": 95,
         "recentForm": 50,
-        "opponentContext": 85.19999999999999,
+        "opponentContext": 82.8,
         "bonusPotential": 35,
         "setPieces": 50,
         "homeAwayContext": 60,
-        "tacticalOpportunity": 37.98814229249012,
+        "tacticalOpportunity": 37.79224376731302,
         "unavailable": false,
         "majorDoubt": false
       }
@@ -3521,10 +3521,10 @@
       "club": "Venezia",
       "teamId": "serie-a::Football_Team::a28236708d214df3a2e2e04ceb7e5c54",
       "fixtureId": "serie-a::Football_Match::895901f93a8746ecbd13b62b718e2974",
-      "sampleGames": 5,
+      "sampleGames": 6,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 45.77777777777778,
+        "availability": 70,
+        "expectedMinutes": 35,
         "recentForm": 50,
         "opponentContext": 70.8,
         "bonusPotential": 35,
@@ -3532,7 +3532,7 @@
         "homeAwayContext": 50,
         "tacticalOpportunity": 35,
         "unavailable": false,
-        "majorDoubt": false
+        "majorDoubt": true
       }
     },
     {
@@ -3541,13 +3541,13 @@
       "club": "Lecce",
       "teamId": "serie-a::Football_Team::ced7bf0df3a140dfa48138311122133b",
       "fixtureId": "serie-a::Football_Match::9536a1e0c32f4c54918443ffe0ed8dba",
-      "sampleGames": 13,
+      "sampleGames": 14,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 100,
+        "availability": 100,
+        "expectedMinutes": 95,
         "recentForm": 50,
-        "opponentContext": 85.19999999999999,
-        "bonusPotential": 41.723320158102766,
+        "opponentContext": 82.8,
+        "bonusPotential": 41.24449339207048,
         "setPieces": 50,
         "homeAwayContext": 60,
         "tacticalOpportunity": 35,
@@ -3561,16 +3561,16 @@
       "club": "Lecce",
       "teamId": "serie-a::Football_Team::ced7bf0df3a140dfa48138311122133b",
       "fixtureId": "serie-a::Football_Match::9536a1e0c32f4c54918443ffe0ed8dba",
-      "sampleGames": 9,
+      "sampleGames": 10,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 70.37037037037037,
+        "availability": 100,
+        "expectedMinutes": 95,
         "recentForm": 50,
-        "opponentContext": 85.19999999999999,
-        "bonusPotential": 42.10526315789474,
+        "opponentContext": 82.8,
+        "bonusPotential": 41.26934984520124,
         "setPieces": 50,
         "homeAwayContext": 60,
-        "tacticalOpportunity": 41.631578947368425,
+        "tacticalOpportunity": 40.85139318885449,
         "unavailable": false,
         "majorDoubt": false
       }
@@ -3583,16 +3583,16 @@
       "fixtureId": "serie-a::Football_Match::9536a1e0c32f4c54918443ffe0ed8dba",
       "sampleGames": 5,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 62.22222222222222,
+        "availability": 70,
+        "expectedMinutes": 35,
         "recentForm": 50,
-        "opponentContext": 85.19999999999999,
+        "opponentContext": 82.8,
         "bonusPotential": 35,
         "setPieces": 50,
         "homeAwayContext": 60,
         "tacticalOpportunity": 35,
         "unavailable": false,
-        "majorDoubt": false
+        "majorDoubt": true
       }
     },
     {
@@ -3627,10 +3627,10 @@
         "expectedMinutes": 95,
         "recentForm": 50,
         "opponentContext": 87.6,
-        "bonusPotential": 43.87671232876713,
+        "bonusPotential": 43.86861313868613,
         "setPieces": 50,
         "homeAwayContext": 50,
-        "tacticalOpportunity": 36.38082191780822,
+        "tacticalOpportunity": 36.37956204379562,
         "unavailable": false,
         "majorDoubt": false
       }
@@ -3641,16 +3641,16 @@
       "club": "Lecce",
       "teamId": "serie-a::Football_Team::ced7bf0df3a140dfa48138311122133b",
       "fixtureId": "serie-a::Football_Match::9536a1e0c32f4c54918443ffe0ed8dba",
-      "sampleGames": 14,
+      "sampleGames": 15,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 77.06349206349206,
+        "availability": 100,
+        "expectedMinutes": 95,
         "recentForm": 50,
-        "opponentContext": 85.19999999999999,
-        "bonusPotential": 39.170957775489185,
+        "opponentContext": 82.8,
+        "bonusPotential": 38.79213483146067,
         "setPieces": 50,
         "homeAwayContext": 60,
-        "tacticalOpportunity": 36.557157569515965,
+        "tacticalOpportunity": 36.41573033707865,
         "unavailable": false,
         "majorDoubt": false
       }
@@ -3663,8 +3663,8 @@
       "fixtureId": "serie-a::Football_Match::895901f93a8746ecbd13b62b718e2974",
       "sampleGames": 11,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 76.36363636363637,
+        "availability": 70,
+        "expectedMinutes": 35,
         "recentForm": 50,
         "opponentContext": 70.8,
         "bonusPotential": 38.75,
@@ -3672,7 +3672,7 @@
         "homeAwayContext": 50,
         "tacticalOpportunity": 37,
         "unavailable": false,
-        "majorDoubt": false
+        "majorDoubt": true
       }
     },
     {
@@ -3707,10 +3707,10 @@
         "expectedMinutes": 95,
         "recentForm": 50,
         "opponentContext": 87.6,
-        "bonusPotential": 40.49481245011971,
+        "bonusPotential": 40.49043062200957,
         "setPieces": 50,
         "homeAwayContext": 50,
-        "tacticalOpportunity": 38.01675977653631,
+        "tacticalOpportunity": 37.411483253588514,
         "unavailable": false,
         "majorDoubt": false
       }
@@ -3741,10 +3741,10 @@
       "club": "Venezia",
       "teamId": "serie-a::Football_Team::a28236708d214df3a2e2e04ceb7e5c54",
       "fixtureId": "serie-a::Football_Match::895901f93a8746ecbd13b62b718e2974",
-      "sampleGames": 5,
+      "sampleGames": 6,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 32.44444444444444,
+        "availability": 70,
+        "expectedMinutes": 35,
         "recentForm": 50,
         "opponentContext": 70.8,
         "bonusPotential": 35,
@@ -3752,7 +3752,7 @@
         "homeAwayContext": 50,
         "tacticalOpportunity": 35,
         "unavailable": false,
-        "majorDoubt": false
+        "majorDoubt": true
       }
     },
     {
@@ -3801,18 +3801,18 @@
       "club": "Lecce",
       "teamId": "serie-a::Football_Team::ced7bf0df3a140dfa48138311122133b",
       "fixtureId": "serie-a::Football_Match::9536a1e0c32f4c54918443ffe0ed8dba",
-      "sampleGames": 12,
+      "sampleGames": 13,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 49.35185185185185,
+        "availability": 70,
+        "expectedMinutes": 35,
         "recentForm": 50,
-        "opponentContext": 85.19999999999999,
+        "opponentContext": 82.8,
         "bonusPotential": 35,
         "setPieces": 50,
         "homeAwayContext": 60,
-        "tacticalOpportunity": 42.091932457786115,
+        "tacticalOpportunity": 41.82310469314079,
         "unavailable": false,
-        "majorDoubt": false
+        "majorDoubt": true
       }
     },
     {
@@ -3821,16 +3821,16 @@
       "club": "Lecce",
       "teamId": "serie-a::Football_Team::ced7bf0df3a140dfa48138311122133b",
       "fixtureId": "serie-a::Football_Match::9536a1e0c32f4c54918443ffe0ed8dba",
-      "sampleGames": 11,
+      "sampleGames": 12,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 91.4141414141414,
+        "availability": 100,
+        "expectedMinutes": 95,
         "recentForm": 50,
-        "opponentContext": 85.19999999999999,
-        "bonusPotential": 43.950276243093924,
+        "opponentContext": 82.8,
+        "bonusPotential": 43.075772681954135,
         "setPieces": 50,
         "homeAwayContext": 60,
-        "tacticalOpportunity": 36.6707182320442,
+        "tacticalOpportunity": 37.26121635094716,
         "unavailable": false,
         "majorDoubt": false
       }
@@ -3883,8 +3883,8 @@
       "fixtureId": "serie-a::Football_Match::895901f93a8746ecbd13b62b718e2974",
       "sampleGames": 7,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 49.841269841269835,
+        "availability": 70,
+        "expectedMinutes": 35,
         "recentForm": 50,
         "opponentContext": 70.8,
         "bonusPotential": 56.92675159235669,
@@ -3892,7 +3892,7 @@
         "homeAwayContext": 50,
         "tacticalOpportunity": 37.40764331210191,
         "unavailable": false,
-        "majorDoubt": false
+        "majorDoubt": true
       }
     },
     {
@@ -3903,8 +3903,8 @@
       "fixtureId": "serie-a::Football_Match::895901f93a8746ecbd13b62b718e2974",
       "sampleGames": 10,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 21.77777777777778,
+        "availability": 70,
+        "expectedMinutes": 35,
         "recentForm": 50,
         "opponentContext": 70.8,
         "bonusPotential": 35,
@@ -3912,7 +3912,7 @@
         "homeAwayContext": 50,
         "tacticalOpportunity": 42.714285714285715,
         "unavailable": false,
-        "majorDoubt": false
+        "majorDoubt": true
       }
     },
     {
@@ -3946,7 +3946,7 @@
         "availability": 72,
         "expectedMinutes": 30.66666666666667,
         "recentForm": 50,
-        "opponentContext": 85.19999999999999,
+        "opponentContext": 82.8,
         "bonusPotential": 35,
         "setPieces": 50,
         "homeAwayContext": 60,
@@ -4183,8 +4183,8 @@
       "fixtureId": "serie-a::Football_Match::9536a1e0c32f4c54918443ffe0ed8dba",
       "sampleGames": 5,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 49.33333333333333,
+        "availability": 70,
+        "expectedMinutes": 35,
         "recentForm": 50,
         "opponentContext": 78,
         "bonusPotential": 53.24324324324324,
@@ -4192,7 +4192,7 @@
         "homeAwayContext": 50,
         "tacticalOpportunity": 48.62162162162162,
         "unavailable": false,
-        "majorDoubt": false
+        "majorDoubt": true
       }
     },
     {
@@ -4221,18 +4221,18 @@
       "club": "Sassuolo",
       "teamId": "serie-a::Football_Team::b70390ba4e3c4bc2947a37617d53e8a3",
       "fixtureId": "serie-a::Football_Match::9536a1e0c32f4c54918443ffe0ed8dba",
-      "sampleGames": 10,
+      "sampleGames": 11,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 75.88888888888889,
+        "availability": 70,
+        "expectedMinutes": 35,
         "recentForm": 50,
         "opponentContext": 78,
-        "bonusPotential": 43.30161054172767,
+        "bonusPotential": 43.1,
         "setPieces": 50,
         "homeAwayContext": 50,
-        "tacticalOpportunity": 37.21376281112738,
+        "tacticalOpportunity": 37.16,
         "unavailable": false,
-        "majorDoubt": false
+        "majorDoubt": true
       }
     },
     {
@@ -4241,10 +4241,10 @@
       "club": "Sassuolo",
       "teamId": "serie-a::Football_Team::b70390ba4e3c4bc2947a37617d53e8a3",
       "fixtureId": "serie-a::Football_Match::9536a1e0c32f4c54918443ffe0ed8dba",
-      "sampleGames": 11,
+      "sampleGames": 12,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 100,
+        "availability": 100,
+        "expectedMinutes": 95,
         "recentForm": 50,
         "opponentContext": 78,
         "bonusPotential": 35,
@@ -4261,18 +4261,18 @@
       "club": "Sassuolo",
       "teamId": "serie-a::Football_Team::b70390ba4e3c4bc2947a37617d53e8a3",
       "fixtureId": "serie-a::Football_Match::9536a1e0c32f4c54918443ffe0ed8dba",
-      "sampleGames": 14,
+      "sampleGames": 15,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 84.84126984126985,
+        "availability": 70,
+        "expectedMinutes": 35,
         "recentForm": 50,
         "opponentContext": 78,
-        "bonusPotential": 38.78858746492048,
+        "bonusPotential": 38.70879120879121,
         "setPieces": 50,
         "homeAwayContext": 50,
-        "tacticalOpportunity": 35.70720299345182,
+        "tacticalOpportunity": 35.69230769230769,
         "unavailable": false,
-        "majorDoubt": false
+        "majorDoubt": true
       }
     },
     {
@@ -4283,8 +4283,8 @@
       "fixtureId": "serie-a::Football_Match::9536a1e0c32f4c54918443ffe0ed8dba",
       "sampleGames": 4,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 100,
+        "availability": 70,
+        "expectedMinutes": 35,
         "recentForm": 50,
         "opponentContext": 78,
         "bonusPotential": 57.0708446866485,
@@ -4292,7 +4292,7 @@
         "homeAwayContext": 50,
         "tacticalOpportunity": 39.119891008174385,
         "unavailable": false,
-        "majorDoubt": false
+        "majorDoubt": true
       }
     },
     {
@@ -4301,16 +4301,16 @@
       "club": "Sassuolo",
       "teamId": "serie-a::Football_Team::b70390ba4e3c4bc2947a37617d53e8a3",
       "fixtureId": "serie-a::Football_Match::9536a1e0c32f4c54918443ffe0ed8dba",
-      "sampleGames": 14,
+      "sampleGames": 15,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 96.74603174603175,
+        "availability": 100,
+        "expectedMinutes": 95,
         "recentForm": 50,
         "opponentContext": 78,
-        "bonusPotential": 43.970467596390485,
+        "bonusPotential": 43.45707656612529,
         "setPieces": 50,
         "homeAwayContext": 50,
-        "tacticalOpportunity": 41.821985233798195,
+        "tacticalOpportunity": 41.43155452436195,
         "unavailable": false,
         "majorDoubt": false
       }
@@ -4323,8 +4323,8 @@
       "fixtureId": "serie-a::Football_Match::9536a1e0c32f4c54918443ffe0ed8dba",
       "sampleGames": 11,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 79.5959595959596,
+        "availability": 70,
+        "expectedMinutes": 35,
         "recentForm": 50,
         "opponentContext": 78,
         "bonusPotential": 42.19543147208122,
@@ -4332,7 +4332,7 @@
         "homeAwayContext": 50,
         "tacticalOpportunity": 37.878172588832484,
         "unavailable": false,
-        "majorDoubt": false
+        "majorDoubt": true
       }
     },
     {
@@ -4541,16 +4541,16 @@
       "club": "Sassuolo",
       "teamId": "serie-a::Football_Team::b70390ba4e3c4bc2947a37617d53e8a3",
       "fixtureId": "serie-a::Football_Match::9536a1e0c32f4c54918443ffe0ed8dba",
-      "sampleGames": 13,
+      "sampleGames": 14,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 89.65811965811966,
+        "availability": 100,
+        "expectedMinutes": 95,
         "recentForm": 50,
         "opponentContext": 78,
-        "bonusPotential": 40.40514775977121,
+        "bonusPotential": 39.982425307557115,
         "setPieces": 50,
         "homeAwayContext": 50,
-        "tacticalOpportunity": 35.72068636796949,
+        "tacticalOpportunity": 35.66432337434095,
         "unavailable": false,
         "majorDoubt": false
       }
@@ -4941,16 +4941,16 @@
       "club": "Sassuolo",
       "teamId": "serie-a::Football_Team::b70390ba4e3c4bc2947a37617d53e8a3",
       "fixtureId": "serie-a::Football_Match::9536a1e0c32f4c54918443ffe0ed8dba",
-      "sampleGames": 12,
+      "sampleGames": 13,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 65.74074074074073,
+        "availability": 100,
+        "expectedMinutes": 95,
         "recentForm": 50,
         "opponentContext": 78,
-        "bonusPotential": 40.70422535211267,
+        "bonusPotential": 45.03717472118959,
         "setPieces": 50,
         "homeAwayContext": 50,
-        "tacticalOpportunity": 41.388732394366194,
+        "tacticalOpportunity": 41.55762081784387,
         "unavailable": false,
         "majorDoubt": false
       }
@@ -5081,18 +5081,18 @@
       "club": "Sassuolo",
       "teamId": "serie-a::Football_Team::b70390ba4e3c4bc2947a37617d53e8a3",
       "fixtureId": "serie-a::Football_Match::9536a1e0c32f4c54918443ffe0ed8dba",
-      "sampleGames": 9,
+      "sampleGames": 10,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 30.617283950617285,
+        "availability": 70,
+        "expectedMinutes": 35,
         "recentForm": 50,
         "opponentContext": 78,
         "bonusPotential": 35,
         "setPieces": 50,
         "homeAwayContext": 50,
-        "tacticalOpportunity": 38.04838709677419,
+        "tacticalOpportunity": 37.789667896678964,
         "unavailable": false,
-        "majorDoubt": false
+        "majorDoubt": true
       }
     },
     {
@@ -5183,8 +5183,8 @@
       "fixtureId": "serie-a::Football_Match::9536a1e0c32f4c54918443ffe0ed8dba",
       "sampleGames": 2,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 8.333333333333332,
+        "availability": 70,
+        "expectedMinutes": 35,
         "recentForm": 50,
         "opponentContext": 78,
         "bonusPotential": 35,
@@ -5192,7 +5192,7 @@
         "homeAwayContext": 50,
         "tacticalOpportunity": 35,
         "unavailable": false,
-        "majorDoubt": false
+        "majorDoubt": true
       }
     },
     {
@@ -5223,16 +5223,16 @@
       "fixtureId": "serie-a::Football_Match::895901f93a8746ecbd13b62b718e2974",
       "sampleGames": 2,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 16.11111111111111,
+        "availability": 70,
+        "expectedMinutes": 35,
         "recentForm": 50,
-        "opponentContext": 82.8,
+        "opponentContext": 85.19999999999999,
         "bonusPotential": 35,
         "setPieces": 50,
         "homeAwayContext": 60,
         "tacticalOpportunity": 35,
         "unavailable": false,
-        "majorDoubt": false
+        "majorDoubt": true
       }
     },
     {
@@ -5241,16 +5241,16 @@
       "club": "Bologna",
       "teamId": "serie-a::Football_Team::4af71b35aab34ad5a7d06148abe66ad6",
       "fixtureId": "serie-a::Football_Match::b163589825fa4344940bd2c74e7eee29",
-      "sampleGames": 14,
+      "sampleGames": 15,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 84.20634920634922,
+        "availability": 100,
+        "expectedMinutes": 95,
         "recentForm": 50,
         "opponentContext": 54,
-        "bonusPotential": 43.01602262016965,
+        "bonusPotential": 42.36363636363636,
         "setPieces": 50,
         "homeAwayContext": 50,
-        "tacticalOpportunity": 37.85014137606032,
+        "tacticalOpportunity": 37.61818181818182,
         "unavailable": false,
         "majorDoubt": false
       }
@@ -5261,16 +5261,16 @@
       "club": "Bologna",
       "teamId": "serie-a::Football_Team::4af71b35aab34ad5a7d06148abe66ad6",
       "fixtureId": "serie-a::Football_Match::b163589825fa4344940bd2c74e7eee29",
-      "sampleGames": 11,
+      "sampleGames": 12,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 83.43434343434343,
+        "availability": 100,
+        "expectedMinutes": 95,
         "recentForm": 50,
         "opponentContext": 54,
-        "bonusPotential": 52.16101694915254,
+        "bonusPotential": 53.96321070234113,
         "setPieces": 50,
         "homeAwayContext": 50,
-        "tacticalOpportunity": 36.83050847457627,
+        "tacticalOpportunity": 37.52842809364549,
         "unavailable": false,
         "majorDoubt": false
       }
@@ -5283,8 +5283,8 @@
       "fixtureId": "serie-a::Football_Match::b163589825fa4344940bd2c74e7eee29",
       "sampleGames": 11,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 58.78787878787879,
+        "availability": 70,
+        "expectedMinutes": 35,
         "recentForm": 50,
         "opponentContext": 54,
         "bonusPotential": 41.95876288659794,
@@ -5292,7 +5292,7 @@
         "homeAwayContext": 50,
         "tacticalOpportunity": 38.896907216494846,
         "unavailable": false,
-        "majorDoubt": false
+        "majorDoubt": true
       }
     },
     {
@@ -5301,18 +5301,18 @@
       "club": "Bologna",
       "teamId": "serie-a::Football_Team::4af71b35aab34ad5a7d06148abe66ad6",
       "fixtureId": "serie-a::Football_Match::b163589825fa4344940bd2c74e7eee29",
-      "sampleGames": 14,
+      "sampleGames": 15,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 79.6031746031746,
+        "availability": 70,
+        "expectedMinutes": 35,
         "recentForm": 50,
         "opponentContext": 54,
-        "bonusPotential": 47.11365902293121,
+        "bonusPotential": 46.727799227799224,
         "setPieces": 50,
         "homeAwayContext": 50,
-        "tacticalOpportunity": 44.79860418743769,
+        "tacticalOpportunity": 44.486486486486484,
         "unavailable": false,
-        "majorDoubt": false
+        "majorDoubt": true
       }
     },
     {
@@ -5321,16 +5321,16 @@
       "club": "Bologna",
       "teamId": "serie-a::Football_Team::4af71b35aab34ad5a7d06148abe66ad6",
       "fixtureId": "serie-a::Football_Match::b163589825fa4344940bd2c74e7eee29",
-      "sampleGames": 12,
+      "sampleGames": 13,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 88.33333333333333,
+        "availability": 100,
+        "expectedMinutes": 95,
         "recentForm": 50,
         "opponentContext": 54,
-        "bonusPotential": 42.216981132075475,
+        "bonusPotential": 41.56965648854962,
         "setPieces": 50,
         "homeAwayContext": 50,
-        "tacticalOpportunity": 38.16981132075472,
+        "tacticalOpportunity": 37.88549618320611,
         "unavailable": false,
         "majorDoubt": false
       }
@@ -5341,16 +5341,16 @@
       "club": "Bologna",
       "teamId": "serie-a::Football_Team::4af71b35aab34ad5a7d06148abe66ad6",
       "fixtureId": "serie-a::Football_Match::b163589825fa4344940bd2c74e7eee29",
-      "sampleGames": 8,
+      "sampleGames": 9,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 56.111111111111114,
+        "availability": 100,
+        "expectedMinutes": 95,
         "recentForm": 50,
         "opponentContext": 54,
-        "bonusPotential": 55.04950495049505,
+        "bonusPotential": 52.45689655172414,
         "setPieces": 50,
         "homeAwayContext": 50,
-        "tacticalOpportunity": 38.742574257425744,
+        "tacticalOpportunity": 39.88793103448276,
         "unavailable": false,
         "majorDoubt": false
       }
@@ -5361,10 +5361,10 @@
       "club": "Bologna",
       "teamId": "serie-a::Football_Team::4af71b35aab34ad5a7d06148abe66ad6",
       "fixtureId": "serie-a::Football_Match::b163589825fa4344940bd2c74e7eee29",
-      "sampleGames": 12,
+      "sampleGames": 13,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 100,
+        "availability": 100,
+        "expectedMinutes": 95,
         "recentForm": 50,
         "opponentContext": 54,
         "bonusPotential": 35,
@@ -5383,8 +5383,8 @@
       "fixtureId": "serie-a::Football_Match::b163589825fa4344940bd2c74e7eee29",
       "sampleGames": 8,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 86.66666666666667,
+        "availability": 70,
+        "expectedMinutes": 35,
         "recentForm": 50,
         "opponentContext": 54,
         "bonusPotential": 35,
@@ -5392,7 +5392,7 @@
         "homeAwayContext": 50,
         "tacticalOpportunity": 35,
         "unavailable": false,
-        "majorDoubt": false
+        "majorDoubt": true
       }
     },
     {
@@ -5403,8 +5403,8 @@
       "fixtureId": "serie-a::Football_Match::b163589825fa4344940bd2c74e7eee29",
       "sampleGames": 3,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 51.48148148148148,
+        "availability": 70,
+        "expectedMinutes": 35,
         "recentForm": 50,
         "opponentContext": 54,
         "bonusPotential": 35,
@@ -5412,7 +5412,7 @@
         "homeAwayContext": 50,
         "tacticalOpportunity": 40.43884892086331,
         "unavailable": false,
-        "majorDoubt": false
+        "majorDoubt": true
       }
     },
     {
@@ -5421,16 +5421,16 @@
       "club": "Bologna",
       "teamId": "serie-a::Football_Team::4af71b35aab34ad5a7d06148abe66ad6",
       "fixtureId": "serie-a::Football_Match::b163589825fa4344940bd2c74e7eee29",
-      "sampleGames": 14,
+      "sampleGames": 15,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 100,
+        "availability": 100,
+        "expectedMinutes": 95,
         "recentForm": 50,
         "opponentContext": 54,
-        "bonusPotential": 35,
+        "bonusPotential": 37.80082987551867,
         "setPieces": 50,
         "homeAwayContext": 50,
-        "tacticalOpportunity": 37.218635363169476,
+        "tacticalOpportunity": 37.614107883817425,
         "unavailable": false,
         "majorDoubt": false
       }
@@ -5461,18 +5461,18 @@
       "club": "Bologna",
       "teamId": "serie-a::Football_Team::4af71b35aab34ad5a7d06148abe66ad6",
       "fixtureId": "serie-a::Football_Match::b163589825fa4344940bd2c74e7eee29",
-      "sampleGames": 8,
+      "sampleGames": 9,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 55.41666666666667,
+        "availability": 70,
+        "expectedMinutes": 35,
         "recentForm": 50,
         "opponentContext": 54,
         "bonusPotential": 35,
         "setPieces": 50,
         "homeAwayContext": 50,
-        "tacticalOpportunity": 38.78947368421053,
+        "tacticalOpportunity": 38.5,
         "unavailable": false,
-        "majorDoubt": false
+        "majorDoubt": true
       }
     },
     {
@@ -5681,16 +5681,16 @@
       "club": "Bologna",
       "teamId": "serie-a::Football_Team::4af71b35aab34ad5a7d06148abe66ad6",
       "fixtureId": "serie-a::Football_Match::b163589825fa4344940bd2c74e7eee29",
-      "sampleGames": 12,
+      "sampleGames": 13,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 75.0925925925926,
+        "availability": 100,
+        "expectedMinutes": 95,
         "recentForm": 50,
         "opponentContext": 54,
-        "bonusPotential": 38.495684340320594,
+        "bonusPotential": 38.13606194690266,
         "setPieces": 50,
         "homeAwayContext": 50,
-        "tacticalOpportunity": 40.59309494451295,
+        "tacticalOpportunity": 40.017699115044245,
         "unavailable": false,
         "majorDoubt": false
       }
@@ -5763,8 +5763,8 @@
       "fixtureId": "serie-a::Football_Match::b163589825fa4344940bd2c74e7eee29",
       "sampleGames": 5,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 30.44444444444444,
+        "availability": 70,
+        "expectedMinutes": 35,
         "recentForm": 50,
         "opponentContext": 54,
         "bonusPotential": 64.56204379562044,
@@ -5772,7 +5772,7 @@
         "homeAwayContext": 50,
         "tacticalOpportunity": 40.51824817518248,
         "unavailable": false,
-        "majorDoubt": false
+        "majorDoubt": true
       }
     },
     {
@@ -5863,8 +5863,8 @@
       "fixtureId": "serie-a::Football_Match::b163589825fa4344940bd2c74e7eee29",
       "sampleGames": 6,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 28.703703703703702,
+        "availability": 70,
+        "expectedMinutes": 35,
         "recentForm": 50,
         "opponentContext": 54,
         "bonusPotential": 35,
@@ -5872,7 +5872,7 @@
         "homeAwayContext": 50,
         "tacticalOpportunity": 35,
         "unavailable": false,
-        "majorDoubt": false
+        "majorDoubt": true
       }
     },
     {
@@ -6076,26 +6076,6 @@
       }
     },
     {
-      "id": "serie-a::Football_Player::c590f7d118754da79d5abc5618322b51",
-      "name": "Dodô",
-      "club": "Fiorentina",
-      "teamId": "serie-a::Football_Team::5bce12d5bd864c2297695d970f92576d",
-      "fixtureId": "serie-a::Football_Match::71c7ba04910a4056ba7ac216d5721ef2",
-      "sampleGames": 4,
-      "signals": {
-        "availability": 72,
-        "expectedMinutes": 45,
-        "recentForm": 50,
-        "opponentContext": 90,
-        "bonusPotential": 35,
-        "setPieces": 50,
-        "homeAwayContext": 50,
-        "tacticalOpportunity": 35,
-        "unavailable": false,
-        "majorDoubt": false
-      }
-    },
-    {
       "id": "serie-a::Football_Player::e7c5f1fc7dab402bbdfbc2d47096fb30",
       "name": "Fagioli",
       "club": "Fiorentina",
@@ -6111,6 +6091,26 @@
         "setPieces": 50,
         "homeAwayContext": 50,
         "tacticalOpportunity": 38.24463519313305,
+        "unavailable": false,
+        "majorDoubt": false
+      }
+    },
+    {
+      "id": "serie-a::Football_Player::c590f7d118754da79d5abc5618322b51",
+      "name": "Dodô",
+      "club": "Fiorentina",
+      "teamId": "serie-a::Football_Team::5bce12d5bd864c2297695d970f92576d",
+      "fixtureId": "serie-a::Football_Match::71c7ba04910a4056ba7ac216d5721ef2",
+      "sampleGames": 4,
+      "signals": {
+        "availability": 72,
+        "expectedMinutes": 45,
+        "recentForm": 50,
+        "opponentContext": 90,
+        "bonusPotential": 35,
+        "setPieces": 50,
+        "homeAwayContext": 50,
+        "tacticalOpportunity": 35,
         "unavailable": false,
         "majorDoubt": false
       }
@@ -6521,16 +6521,16 @@
       "club": "Venezia",
       "teamId": "serie-a::Football_Team::a28236708d214df3a2e2e04ceb7e5c54",
       "fixtureId": "serie-a::Football_Match::895901f93a8746ecbd13b62b718e2974",
-      "sampleGames": 11,
+      "sampleGames": 12,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 100,
+        "availability": 100,
+        "expectedMinutes": 95,
         "recentForm": 50,
         "opponentContext": 70.8,
         "bonusPotential": 35,
         "setPieces": 50,
         "homeAwayContext": 50,
-        "tacticalOpportunity": 36.47945205479452,
+        "tacticalOpportunity": 36.35849056603774,
         "unavailable": false,
         "majorDoubt": false
       }
@@ -6541,16 +6541,16 @@
       "club": "Venezia",
       "teamId": "serie-a::Football_Team::a28236708d214df3a2e2e04ceb7e5c54",
       "fixtureId": "serie-a::Football_Match::895901f93a8746ecbd13b62b718e2974",
-      "sampleGames": 13,
+      "sampleGames": 14,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 83.93162393162392,
+        "availability": 100,
+        "expectedMinutes": 95,
         "recentForm": 50,
         "opponentContext": 70.8,
-        "bonusPotential": 37.88696537678208,
+        "bonusPotential": 37.76046738072054,
         "setPieces": 50,
         "homeAwayContext": 50,
-        "tacticalOpportunity": 35.76985743380855,
+        "tacticalOpportunity": 35.73612463485881,
         "unavailable": false,
         "majorDoubt": false
       }
@@ -6563,8 +6563,8 @@
       "fixtureId": "serie-a::Football_Match::895901f93a8746ecbd13b62b718e2974",
       "sampleGames": 10,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 33.88888888888889,
+        "availability": 70,
+        "expectedMinutes": 35,
         "recentForm": 50,
         "opponentContext": 70.8,
         "bonusPotential": 35,
@@ -6572,7 +6572,7 @@
         "homeAwayContext": 50,
         "tacticalOpportunity": 39.95737704918033,
         "unavailable": false,
-        "majorDoubt": false
+        "majorDoubt": true
       }
     },
     {
@@ -6601,10 +6601,10 @@
       "club": "Sassuolo",
       "teamId": "serie-a::Football_Team::b70390ba4e3c4bc2947a37617d53e8a3",
       "fixtureId": "serie-a::Football_Match::9536a1e0c32f4c54918443ffe0ed8dba",
-      "sampleGames": 8,
+      "sampleGames": 9,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 100,
+        "availability": 100,
+        "expectedMinutes": 95,
         "recentForm": 50,
         "opponentContext": 78,
         "bonusPotential": 35,
@@ -6741,16 +6741,16 @@
       "club": "Sassuolo",
       "teamId": "serie-a::Football_Team::b70390ba4e3c4bc2947a37617d53e8a3",
       "fixtureId": "serie-a::Football_Match::9536a1e0c32f4c54918443ffe0ed8dba",
-      "sampleGames": 8,
+      "sampleGames": 9,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 40.833333333333336,
+        "availability": 100,
+        "expectedMinutes": 95,
         "recentForm": 50,
         "opponentContext": 78,
         "bonusPotential": 35,
         "setPieces": 50,
         "homeAwayContext": 50,
-        "tacticalOpportunity": 37.57142857142857,
+        "tacticalOpportunity": 37.05434782608695,
         "unavailable": false,
         "majorDoubt": false
       }
@@ -6821,16 +6821,16 @@
       "club": "Sassuolo",
       "teamId": "serie-a::Football_Team::b70390ba4e3c4bc2947a37617d53e8a3",
       "fixtureId": "serie-a::Football_Match::9536a1e0c32f4c54918443ffe0ed8dba",
-      "sampleGames": 12,
+      "sampleGames": 13,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 88.98148148148147,
+        "availability": 100,
+        "expectedMinutes": 95,
         "recentForm": 50,
         "opponentContext": 78,
-        "bonusPotential": 46.37877211238293,
+        "bonusPotential": 45.494241842610364,
         "setPieces": 50,
         "homeAwayContext": 50,
-        "tacticalOpportunity": 44.44016649323621,
+        "tacticalOpportunity": 43.706333973128594,
         "unavailable": false,
         "majorDoubt": false
       }
@@ -6910,7 +6910,7 @@
         "bonusPotential": 35,
         "setPieces": 50,
         "homeAwayContext": 60,
-        "tacticalOpportunity": 39.5,
+        "tacticalOpportunity": 39.44705882352941,
         "unavailable": false,
         "majorDoubt": true
       }
@@ -6921,10 +6921,10 @@
       "club": "Sassuolo",
       "teamId": "serie-a::Football_Team::b70390ba4e3c4bc2947a37617d53e8a3",
       "fixtureId": "serie-a::Football_Match::9536a1e0c32f4c54918443ffe0ed8dba",
-      "sampleGames": 9,
+      "sampleGames": 10,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 44.07407407407407,
+        "availability": 70,
+        "expectedMinutes": 35,
         "recentForm": 50,
         "opponentContext": 78,
         "bonusPotential": 35,
@@ -6932,7 +6932,7 @@
         "homeAwayContext": 50,
         "tacticalOpportunity": 35,
         "unavailable": false,
-        "majorDoubt": false
+        "majorDoubt": true
       }
     },
     {
@@ -7101,16 +7101,16 @@
       "club": "Como",
       "teamId": "serie-a::Football_Team::367e70bf50b346209f8a0f16429850cb",
       "fixtureId": "serie-a::Football_Match::b163589825fa4344940bd2c74e7eee29",
-      "sampleGames": 10,
+      "sampleGames": 11,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 82.22222222222221,
+        "availability": 100,
+        "expectedMinutes": 95,
         "recentForm": 50,
         "opponentContext": 61.2,
         "bonusPotential": 35,
         "setPieces": 50,
         "homeAwayContext": 60,
-        "tacticalOpportunity": 36.02162162162162,
+        "tacticalOpportunity": 36.81294964028777,
         "unavailable": false,
         "majorDoubt": false
       }
@@ -7141,16 +7141,16 @@
       "club": "Como",
       "teamId": "serie-a::Football_Team::367e70bf50b346209f8a0f16429850cb",
       "fixtureId": "serie-a::Football_Match::b163589825fa4344940bd2c74e7eee29",
-      "sampleGames": 12,
+      "sampleGames": 13,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 64.44444444444444,
+        "availability": 100,
+        "expectedMinutes": 95,
         "recentForm": 50,
         "opponentContext": 61.2,
-        "bonusPotential": 44.89224137931035,
+        "bonusPotential": 44.27897574123989,
         "setPieces": 50,
         "homeAwayContext": 60,
-        "tacticalOpportunity": 37.172413793103445,
+        "tacticalOpportunity": 37.0377358490566,
         "unavailable": false,
         "majorDoubt": false
       }
@@ -7201,18 +7201,18 @@
       "club": "Cagliari",
       "teamId": "serie-a::Football_Team::25aecd0eda3e4453aabd9a9d5e7fba0d",
       "fixtureId": "serie-a::Football_Match::895901f93a8746ecbd13b62b718e2974",
-      "sampleGames": 12,
+      "sampleGames": 13,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 37.96296296296296,
+        "availability": 70,
+        "expectedMinutes": 35,
         "recentForm": 50,
-        "opponentContext": 82.8,
-        "bonusPotential": 41.91463414634146,
+        "opponentContext": 85.19999999999999,
+        "bonusPotential": 41.86440677966102,
         "setPieces": 50,
         "homeAwayContext": 60,
-        "tacticalOpportunity": 38.68780487804878,
+        "tacticalOpportunity": 38.66101694915254,
         "unavailable": false,
-        "majorDoubt": false
+        "majorDoubt": true
       }
     },
     {
@@ -7223,16 +7223,16 @@
       "fixtureId": "serie-a::Football_Match::895901f93a8746ecbd13b62b718e2974",
       "sampleGames": 7,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 60.63492063492063,
+        "availability": 70,
+        "expectedMinutes": 35,
         "recentForm": 50,
-        "opponentContext": 82.8,
+        "opponentContext": 85.19999999999999,
         "bonusPotential": 35,
         "setPieces": 50,
         "homeAwayContext": 60,
         "tacticalOpportunity": 35,
         "unavailable": false,
-        "majorDoubt": false
+        "majorDoubt": true
       }
     },
     {
@@ -7241,18 +7241,18 @@
       "club": "Cagliari",
       "teamId": "serie-a::Football_Team::25aecd0eda3e4453aabd9a9d5e7fba0d",
       "fixtureId": "serie-a::Football_Match::895901f93a8746ecbd13b62b718e2974",
-      "sampleGames": 8,
+      "sampleGames": 9,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 26.38888888888889,
+        "availability": 70,
+        "expectedMinutes": 35,
         "recentForm": 50,
-        "opponentContext": 82.8,
+        "opponentContext": 85.19999999999999,
         "bonusPotential": 35,
         "setPieces": 50,
         "homeAwayContext": 60,
-        "tacticalOpportunity": 42.95789473684211,
+        "tacticalOpportunity": 42.875,
         "unavailable": false,
-        "majorDoubt": false
+        "majorDoubt": true
       }
     },
     {
@@ -7406,7 +7406,7 @@
         "availability": 72,
         "expectedMinutes": 58.88888888888889,
         "recentForm": 50,
-        "opponentContext": 85.19999999999999,
+        "opponentContext": 82.8,
         "bonusPotential": 56.39622641509433,
         "setPieces": 50,
         "homeAwayContext": 60,
@@ -7421,18 +7421,18 @@
       "club": "Lecce",
       "teamId": "serie-a::Football_Team::ced7bf0df3a140dfa48138311122133b",
       "fixtureId": "serie-a::Football_Match::9536a1e0c32f4c54918443ffe0ed8dba",
-      "sampleGames": 12,
+      "sampleGames": 13,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 57.49999999999999,
+        "availability": 70,
+        "expectedMinutes": 35,
         "recentForm": 50,
-        "opponentContext": 85.19999999999999,
-        "bonusPotential": 41.52173913043478,
+        "opponentContext": 82.8,
+        "bonusPotential": 41.03576751117735,
         "setPieces": 50,
         "homeAwayContext": 60,
-        "tacticalOpportunity": 39.869565217391305,
+        "tacticalOpportunity": 40.63338301043219,
         "unavailable": false,
-        "majorDoubt": false
+        "majorDoubt": true
       }
     },
     {
@@ -7461,16 +7461,16 @@
       "club": "Bologna",
       "teamId": "serie-a::Football_Team::4af71b35aab34ad5a7d06148abe66ad6",
       "fixtureId": "serie-a::Football_Match::b163589825fa4344940bd2c74e7eee29",
-      "sampleGames": 13,
+      "sampleGames": 14,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 89.65811965811966,
+        "availability": 100,
+        "expectedMinutes": 95,
         "recentForm": 50,
         "opponentContext": 54,
-        "bonusPotential": 46.58245948522402,
+        "bonusPotential": 45.848214285714285,
         "setPieces": 50,
         "homeAwayContext": 50,
-        "tacticalOpportunity": 40.76549094375596,
+        "tacticalOpportunity": 40.4,
         "unavailable": false,
         "majorDoubt": false
       }
@@ -7481,18 +7481,18 @@
       "club": "Bologna",
       "teamId": "serie-a::Football_Team::4af71b35aab34ad5a7d06148abe66ad6",
       "fixtureId": "serie-a::Football_Match::b163589825fa4344940bd2c74e7eee29",
-      "sampleGames": 8,
+      "sampleGames": 9,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 57.638888888888886,
+        "availability": 70,
+        "expectedMinutes": 35,
         "recentForm": 50,
         "opponentContext": 54,
         "bonusPotential": 35,
         "setPieces": 50,
         "homeAwayContext": 50,
-        "tacticalOpportunity": 36.82168674698795,
+        "tacticalOpportunity": 36.726027397260275,
         "unavailable": false,
-        "majorDoubt": false
+        "majorDoubt": true
       }
     },
     {
@@ -7521,10 +7521,10 @@
       "club": "Bologna",
       "teamId": "serie-a::Football_Team::4af71b35aab34ad5a7d06148abe66ad6",
       "fixtureId": "serie-a::Football_Match::b163589825fa4344940bd2c74e7eee29",
-      "sampleGames": 5,
+      "sampleGames": 6,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 30,
+        "availability": 70,
+        "expectedMinutes": 35,
         "recentForm": 50,
         "opponentContext": 54,
         "bonusPotential": 35,
@@ -7532,7 +7532,7 @@
         "homeAwayContext": 50,
         "tacticalOpportunity": 35,
         "unavailable": false,
-        "majorDoubt": false
+        "majorDoubt": true
       }
     },
     {
@@ -7581,16 +7581,16 @@
       "club": "Como",
       "teamId": "serie-a::Football_Team::367e70bf50b346209f8a0f16429850cb",
       "fixtureId": "serie-a::Football_Match::b163589825fa4344940bd2c74e7eee29",
-      "sampleGames": 11,
+      "sampleGames": 12,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 48.38383838383839,
+        "availability": 100,
+        "expectedMinutes": 95,
         "recentForm": 50,
         "opponentContext": 61.2,
         "bonusPotential": 35,
         "setPieces": 50,
         "homeAwayContext": 60,
-        "tacticalOpportunity": 36.578288100208766,
+        "tacticalOpportunity": 36.392265193370164,
         "unavailable": false,
         "majorDoubt": false
       }
@@ -7943,8 +7943,8 @@
       "fixtureId": "serie-a::Football_Match::895901f93a8746ecbd13b62b718e2974",
       "sampleGames": 4,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 28.333333333333332,
+        "availability": 70,
+        "expectedMinutes": 35,
         "recentForm": 50,
         "opponentContext": 70.8,
         "bonusPotential": 35,
@@ -7952,7 +7952,7 @@
         "homeAwayContext": 50,
         "tacticalOpportunity": 35,
         "unavailable": false,
-        "majorDoubt": false
+        "majorDoubt": true
       }
     },
     {
@@ -8001,10 +8001,10 @@
       "club": "Venezia",
       "teamId": "serie-a::Football_Team::a28236708d214df3a2e2e04ceb7e5c54",
       "fixtureId": "serie-a::Football_Match::895901f93a8746ecbd13b62b718e2974",
-      "sampleGames": 12,
+      "sampleGames": 13,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 88.14814814814814,
+        "availability": 70,
+        "expectedMinutes": 35,
         "recentForm": 50,
         "opponentContext": 70.8,
         "bonusPotential": 35,
@@ -8012,7 +8012,7 @@
         "homeAwayContext": 50,
         "tacticalOpportunity": 35,
         "unavailable": false,
-        "majorDoubt": false
+        "majorDoubt": true
       }
     },
     {
@@ -8061,16 +8061,16 @@
       "club": "Bologna",
       "teamId": "serie-a::Football_Team::4af71b35aab34ad5a7d06148abe66ad6",
       "fixtureId": "serie-a::Football_Match::b163589825fa4344940bd2c74e7eee29",
-      "sampleGames": 11,
+      "sampleGames": 12,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 97.07070707070706,
+        "availability": 100,
+        "expectedMinutes": 95,
         "recentForm": 50,
         "opponentContext": 54,
-        "bonusPotential": 39.21436004162331,
+        "bonusPotential": 38.838862559241704,
         "setPieces": 50,
         "homeAwayContext": 50,
-        "tacticalOpportunity": 38.14672216441207,
+        "tacticalOpportunity": 37.86635071090048,
         "unavailable": false,
         "majorDoubt": false
       }
@@ -8081,18 +8081,18 @@
       "club": "Bologna",
       "teamId": "serie-a::Football_Team::4af71b35aab34ad5a7d06148abe66ad6",
       "fixtureId": "serie-a::Football_Match::b163589825fa4344940bd2c74e7eee29",
-      "sampleGames": 4,
+      "sampleGames": 5,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 31.38888888888889,
+        "availability": 70,
+        "expectedMinutes": 35,
         "recentForm": 50,
         "opponentContext": 54,
         "bonusPotential": 35,
         "setPieces": 50,
         "homeAwayContext": 50,
-        "tacticalOpportunity": 48.38053097345133,
+        "tacticalOpportunity": 47.29268292682927,
         "unavailable": false,
-        "majorDoubt": false
+        "majorDoubt": true
       }
     },
     {
@@ -8101,13 +8101,13 @@
       "club": "Sassuolo",
       "teamId": "serie-a::Football_Team::b70390ba4e3c4bc2947a37617d53e8a3",
       "fixtureId": "serie-a::Football_Match::9536a1e0c32f4c54918443ffe0ed8dba",
-      "sampleGames": 7,
+      "sampleGames": 8,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 58.88888888888889,
+        "availability": 100,
+        "expectedMinutes": 95,
         "recentForm": 50,
         "opponentContext": 78,
-        "bonusPotential": 35,
+        "bonusPotential": 41.04477611940298,
         "setPieces": 50,
         "homeAwayContext": 50,
         "tacticalOpportunity": 35,
@@ -8123,8 +8123,8 @@
       "fixtureId": "serie-a::Football_Match::9536a1e0c32f4c54918443ffe0ed8dba",
       "sampleGames": 2,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 21.666666666666668,
+        "availability": 70,
+        "expectedMinutes": 35,
         "recentForm": 50,
         "opponentContext": 78,
         "bonusPotential": 35,
@@ -8132,7 +8132,7 @@
         "homeAwayContext": 50,
         "tacticalOpportunity": 35,
         "unavailable": false,
-        "majorDoubt": false
+        "majorDoubt": true
       }
     },
     {
@@ -8143,8 +8143,8 @@
       "fixtureId": "serie-a::Football_Match::b163589825fa4344940bd2c74e7eee29",
       "sampleGames": 8,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 42.36111111111111,
+        "availability": 70,
+        "expectedMinutes": 35,
         "recentForm": 50,
         "opponentContext": 54,
         "bonusPotential": 74.8360655737705,
@@ -8152,7 +8152,7 @@
         "homeAwayContext": 50,
         "tacticalOpportunity": 47.39344262295082,
         "unavailable": false,
-        "majorDoubt": false
+        "majorDoubt": true
       }
     },
     {
@@ -8241,16 +8241,16 @@
       "club": "Lecce",
       "teamId": "serie-a::Football_Team::ced7bf0df3a140dfa48138311122133b",
       "fixtureId": "serie-a::Football_Match::9536a1e0c32f4c54918443ffe0ed8dba",
-      "sampleGames": 11,
+      "sampleGames": 12,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 56.262626262626256,
+        "availability": 100,
+        "expectedMinutes": 95,
         "recentForm": 50,
-        "opponentContext": 85.19999999999999,
-        "bonusPotential": 42.27109515260323,
+        "opponentContext": 82.8,
+        "bonusPotential": 41.69421487603306,
         "setPieces": 50,
         "homeAwayContext": 60,
-        "tacticalOpportunity": 39.07181328545781,
+        "tacticalOpportunity": 39.998347107438015,
         "unavailable": false,
         "majorDoubt": false
       }
@@ -8263,16 +8263,16 @@
       "fixtureId": "serie-a::Football_Match::895901f93a8746ecbd13b62b718e2974",
       "sampleGames": 4,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 26.38888888888889,
+        "availability": 70,
+        "expectedMinutes": 35,
         "recentForm": 50,
-        "opponentContext": 82.8,
+        "opponentContext": 85.19999999999999,
         "bonusPotential": 35,
         "setPieces": 50,
         "homeAwayContext": 60,
         "tacticalOpportunity": 35,
         "unavailable": false,
-        "majorDoubt": false
+        "majorDoubt": true
       }
     },
     {
@@ -8281,18 +8281,18 @@
       "club": "Cagliari",
       "teamId": "serie-a::Football_Team::25aecd0eda3e4453aabd9a9d5e7fba0d",
       "fixtureId": "serie-a::Football_Match::895901f93a8746ecbd13b62b718e2974",
-      "sampleGames": 2,
+      "sampleGames": 3,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 51.11111111111111,
+        "availability": 70,
+        "expectedMinutes": 35,
         "recentForm": 50,
-        "opponentContext": 82.8,
+        "opponentContext": 85.19999999999999,
         "bonusPotential": 35,
         "setPieces": 50,
         "homeAwayContext": 60,
-        "tacticalOpportunity": 43.21739130434783,
+        "tacticalOpportunity": 42.33980582524272,
         "unavailable": false,
-        "majorDoubt": false
+        "majorDoubt": true
       }
     },
     {
@@ -8306,7 +8306,7 @@
         "availability": 72,
         "expectedMinutes": 40,
         "recentForm": 50,
-        "opponentContext": 85.19999999999999,
+        "opponentContext": 82.8,
         "bonusPotential": 72.5,
         "setPieces": 50,
         "homeAwayContext": 60,
@@ -8343,8 +8343,8 @@
       "fixtureId": "serie-a::Football_Match::895901f93a8746ecbd13b62b718e2974",
       "sampleGames": 8,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 49.44444444444444,
+        "availability": 70,
+        "expectedMinutes": 35,
         "recentForm": 50,
         "opponentContext": 70.8,
         "bonusPotential": 35,
@@ -8352,7 +8352,7 @@
         "homeAwayContext": 50,
         "tacticalOpportunity": 39.247191011235955,
         "unavailable": false,
-        "majorDoubt": false
+        "majorDoubt": true
       }
     },
     {
@@ -8361,16 +8361,16 @@
       "club": "Venezia",
       "teamId": "serie-a::Football_Team::a28236708d214df3a2e2e04ceb7e5c54",
       "fixtureId": "serie-a::Football_Match::895901f93a8746ecbd13b62b718e2974",
-      "sampleGames": 11,
+      "sampleGames": 12,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 99.8989898989899,
+        "availability": 100,
+        "expectedMinutes": 95,
         "recentForm": 50,
         "opponentContext": 70.8,
         "bonusPotential": 35,
         "setPieces": 50,
         "homeAwayContext": 50,
-        "tacticalOpportunity": 35.7644084934277,
+        "tacticalOpportunity": 35.69935245143386,
         "unavailable": false,
         "majorDoubt": false
       }
@@ -8521,12 +8521,12 @@
       "club": "Cagliari",
       "teamId": "serie-a::Football_Team::25aecd0eda3e4453aabd9a9d5e7fba0d",
       "fixtureId": "serie-a::Football_Match::895901f93a8746ecbd13b62b718e2974",
-      "sampleGames": 6,
+      "sampleGames": 7,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 47.03703703703704,
+        "availability": 100,
+        "expectedMinutes": 95,
         "recentForm": 50,
-        "opponentContext": 82.8,
+        "opponentContext": 85.19999999999999,
         "bonusPotential": 35,
         "setPieces": 50,
         "homeAwayContext": 60,
@@ -8561,18 +8561,18 @@
       "club": "Lecce",
       "teamId": "serie-a::Football_Team::ced7bf0df3a140dfa48138311122133b",
       "fixtureId": "serie-a::Football_Match::9536a1e0c32f4c54918443ffe0ed8dba",
-      "sampleGames": 8,
+      "sampleGames": 9,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 40.97222222222222,
+        "availability": 70,
+        "expectedMinutes": 35,
         "recentForm": 50,
-        "opponentContext": 85.19999999999999,
+        "opponentContext": 82.8,
         "bonusPotential": 35,
         "setPieces": 50,
         "homeAwayContext": 60,
-        "tacticalOpportunity": 42.68813559322034,
+        "tacticalOpportunity": 42.177215189873415,
         "unavailable": false,
-        "majorDoubt": false
+        "majorDoubt": true
       }
     },
     {
@@ -8583,16 +8583,16 @@
       "fixtureId": "serie-a::Football_Match::9536a1e0c32f4c54918443ffe0ed8dba",
       "sampleGames": 8,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 44.44444444444444,
+        "availability": 70,
+        "expectedMinutes": 35,
         "recentForm": 50,
-        "opponentContext": 85.19999999999999,
+        "opponentContext": 82.8,
         "bonusPotential": 35,
         "setPieces": 50,
         "homeAwayContext": 60,
         "tacticalOpportunity": 37.3625,
         "unavailable": false,
-        "majorDoubt": false
+        "majorDoubt": true
       }
     },
     {
@@ -8623,8 +8623,8 @@
       "fixtureId": "serie-a::Football_Match::b163589825fa4344940bd2c74e7eee29",
       "sampleGames": 2,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 100,
+        "availability": 70,
+        "expectedMinutes": 35,
         "recentForm": 50,
         "opponentContext": 54,
         "bonusPotential": 35,
@@ -8632,7 +8632,7 @@
         "homeAwayContext": 50,
         "tacticalOpportunity": 35,
         "unavailable": false,
-        "majorDoubt": false
+        "majorDoubt": true
       }
     },
     {
@@ -8681,16 +8681,16 @@
       "club": "Sassuolo",
       "teamId": "serie-a::Football_Team::b70390ba4e3c4bc2947a37617d53e8a3",
       "fixtureId": "serie-a::Football_Match::9536a1e0c32f4c54918443ffe0ed8dba",
-      "sampleGames": 11,
+      "sampleGames": 12,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 62.02020202020202,
+        "availability": 100,
+        "expectedMinutes": 95,
         "recentForm": 50,
         "opponentContext": 78,
-        "bonusPotential": 57.42671009771987,
+        "bonusPotential": 54.36708860759494,
         "setPieces": 50,
         "homeAwayContext": 50,
-        "tacticalOpportunity": 38.693811074918564,
+        "tacticalOpportunity": 39.25316455696203,
         "unavailable": false,
         "majorDoubt": false
       }
@@ -8721,16 +8721,16 @@
       "club": "Sassuolo",
       "teamId": "serie-a::Football_Team::b70390ba4e3c4bc2947a37617d53e8a3",
       "fixtureId": "serie-a::Football_Match::9536a1e0c32f4c54918443ffe0ed8dba",
-      "sampleGames": 9,
+      "sampleGames": 10,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 96.41975308641975,
+        "availability": 100,
+        "expectedMinutes": 95,
         "recentForm": 50,
         "opponentContext": 78,
         "bonusPotential": 35,
         "setPieces": 50,
         "homeAwayContext": 50,
-        "tacticalOpportunity": 35.967989756722154,
+        "tacticalOpportunity": 35.86104783599089,
         "unavailable": false,
         "majorDoubt": false
       }
@@ -8763,8 +8763,8 @@
       "fixtureId": "serie-a::Football_Match::b163589825fa4344940bd2c74e7eee29",
       "sampleGames": 3,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 100,
+        "availability": 70,
+        "expectedMinutes": 35,
         "recentForm": 50,
         "opponentContext": 61.2,
         "bonusPotential": 35,
@@ -8772,7 +8772,7 @@
         "homeAwayContext": 60,
         "tacticalOpportunity": 35,
         "unavailable": false,
-        "majorDoubt": false
+        "majorDoubt": true
       }
     },
     {
@@ -8867,10 +8867,10 @@
         "expectedMinutes": 95,
         "recentForm": 50,
         "opponentContext": 56.4,
-        "bonusPotential": 47.125748502994014,
+        "bonusPotential": 47.16216216216216,
         "setPieces": 50,
         "homeAwayContext": 60,
-        "tacticalOpportunity": 39.52694610778443,
+        "tacticalOpportunity": 39.54054054054054,
         "unavailable": false,
         "majorDoubt": false
       }
@@ -8903,8 +8903,8 @@
       "fixtureId": "serie-a::Football_Match::9536a1e0c32f4c54918443ffe0ed8dba",
       "sampleGames": 1,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 15.555555555555555,
+        "availability": 70,
+        "expectedMinutes": 35,
         "recentForm": 50,
         "opponentContext": 78,
         "bonusPotential": 35,
@@ -8912,7 +8912,7 @@
         "homeAwayContext": 50,
         "tacticalOpportunity": 35,
         "unavailable": false,
-        "majorDoubt": false
+        "majorDoubt": true
       }
     },
     {
@@ -8926,7 +8926,7 @@
         "availability": 72,
         "expectedMinutes": 100,
         "recentForm": 50,
-        "opponentContext": 82.8,
+        "opponentContext": 85.19999999999999,
         "bonusPotential": 35,
         "setPieces": 50,
         "homeAwayContext": 60,
@@ -8943,8 +8943,8 @@
       "fixtureId": "serie-a::Football_Match::b163589825fa4344940bd2c74e7eee29",
       "sampleGames": 1,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 42.22222222222222,
+        "availability": 70,
+        "expectedMinutes": 35,
         "recentForm": 50,
         "opponentContext": 54,
         "bonusPotential": 35,
@@ -8952,7 +8952,7 @@
         "homeAwayContext": 50,
         "tacticalOpportunity": 35,
         "unavailable": false,
-        "majorDoubt": false
+        "majorDoubt": true
       }
     },
     {
@@ -9003,8 +9003,8 @@
       "fixtureId": "serie-a::Football_Match::895901f93a8746ecbd13b62b718e2974",
       "sampleGames": 3,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 15.925925925925927,
+        "availability": 70,
+        "expectedMinutes": 35,
         "recentForm": 50,
         "opponentContext": 70.8,
         "bonusPotential": 35,
@@ -9012,7 +9012,7 @@
         "homeAwayContext": 50,
         "tacticalOpportunity": 35,
         "unavailable": false,
-        "majorDoubt": false
+        "majorDoubt": true
       }
     },
     {
@@ -9221,16 +9221,16 @@
       "club": "Como",
       "teamId": "serie-a::Football_Team::367e70bf50b346209f8a0f16429850cb",
       "fixtureId": "serie-a::Football_Match::b163589825fa4344940bd2c74e7eee29",
-      "sampleGames": 4,
+      "sampleGames": 5,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 28.888888888888886,
+        "availability": 100,
+        "expectedMinutes": 95,
         "recentForm": 50,
         "opponentContext": 61.2,
         "bonusPotential": 35,
         "setPieces": 50,
         "homeAwayContext": 60,
-        "tacticalOpportunity": 42.269230769230774,
+        "tacticalOpportunity": 39.78481012658228,
         "unavailable": false,
         "majorDoubt": false
       }
@@ -9261,16 +9261,16 @@
       "club": "Bologna",
       "teamId": "serie-a::Football_Team::4af71b35aab34ad5a7d06148abe66ad6",
       "fixtureId": "serie-a::Football_Match::b163589825fa4344940bd2c74e7eee29",
-      "sampleGames": 9,
+      "sampleGames": 10,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 100,
+        "availability": 100,
+        "expectedMinutes": 95,
         "recentForm": 50,
         "opponentContext": 54,
-        "bonusPotential": 39.969325153374236,
+        "bonusPotential": 39.628571428571426,
         "setPieces": 50,
         "homeAwayContext": 50,
-        "tacticalOpportunity": 38.71042944785276,
+        "tacticalOpportunity": 38.456,
         "unavailable": false,
         "majorDoubt": false
       }
@@ -9281,10 +9281,10 @@
       "club": "Bologna",
       "teamId": "serie-a::Football_Team::4af71b35aab34ad5a7d06148abe66ad6",
       "fixtureId": "serie-a::Football_Match::b163589825fa4344940bd2c74e7eee29",
-      "sampleGames": 9,
+      "sampleGames": 10,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 84.07407407407408,
+        "availability": 100,
+        "expectedMinutes": 95,
         "recentForm": 50,
         "opponentContext": 54,
         "bonusPotential": 35,
@@ -9321,10 +9321,10 @@
       "club": "Sassuolo",
       "teamId": "serie-a::Football_Team::b70390ba4e3c4bc2947a37617d53e8a3",
       "fixtureId": "serie-a::Football_Match::9536a1e0c32f4c54918443ffe0ed8dba",
-      "sampleGames": 6,
+      "sampleGames": 7,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 84.44444444444444,
+        "availability": 100,
+        "expectedMinutes": 95,
         "recentForm": 50,
         "opponentContext": 78,
         "bonusPotential": 35,
@@ -9341,18 +9341,18 @@
       "club": "Cagliari",
       "teamId": "serie-a::Football_Team::25aecd0eda3e4453aabd9a9d5e7fba0d",
       "fixtureId": "serie-a::Football_Match::895901f93a8746ecbd13b62b718e2974",
-      "sampleGames": 4,
+      "sampleGames": 5,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 46.38888888888889,
+        "availability": 70,
+        "expectedMinutes": 35,
         "recentForm": 50,
-        "opponentContext": 82.8,
+        "opponentContext": 85.19999999999999,
         "bonusPotential": 35,
         "setPieces": 50,
         "homeAwayContext": 60,
         "tacticalOpportunity": 35,
         "unavailable": false,
-        "majorDoubt": false
+        "majorDoubt": true
       }
     },
     {
@@ -9361,16 +9361,16 @@
       "club": "Cagliari",
       "teamId": "serie-a::Football_Team::25aecd0eda3e4453aabd9a9d5e7fba0d",
       "fixtureId": "serie-a::Football_Match::895901f93a8746ecbd13b62b718e2974",
-      "sampleGames": 6,
+      "sampleGames": 7,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 47.96296296296296,
+        "availability": 100,
+        "expectedMinutes": 95,
         "recentForm": 50,
-        "opponentContext": 82.8,
-        "bonusPotential": 66.27413127413128,
+        "opponentContext": 85.19999999999999,
+        "bonusPotential": 58.82352941176471,
         "setPieces": 50,
         "homeAwayContext": 60,
-        "tacticalOpportunity": 43.75675675675676,
+        "tacticalOpportunity": 41.67058823529412,
         "unavailable": false,
         "majorDoubt": false
       }
@@ -9461,13 +9461,13 @@
       "club": "Venezia",
       "teamId": "serie-a::Football_Team::a28236708d214df3a2e2e04ceb7e5c54",
       "fixtureId": "serie-a::Football_Match::895901f93a8746ecbd13b62b718e2974",
-      "sampleGames": 6,
+      "sampleGames": 7,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 57.03703703703704,
+        "availability": 100,
+        "expectedMinutes": 95,
         "recentForm": 50,
         "opponentContext": 70.8,
-        "bonusPotential": 44.20454545454545,
+        "bonusPotential": 42.0875,
         "setPieces": 50,
         "homeAwayContext": 50,
         "tacticalOpportunity": 35,
@@ -9523,8 +9523,8 @@
       "fixtureId": "serie-a::Football_Match::b163589825fa4344940bd2c74e7eee29",
       "sampleGames": 2,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 32.22222222222222,
+        "availability": 70,
+        "expectedMinutes": 35,
         "recentForm": 50,
         "opponentContext": 61.2,
         "bonusPotential": 35,
@@ -9532,7 +9532,7 @@
         "homeAwayContext": 60,
         "tacticalOpportunity": 35,
         "unavailable": false,
-        "majorDoubt": false
+        "majorDoubt": true
       }
     },
     {
@@ -9586,7 +9586,7 @@
         "availability": 72,
         "expectedMinutes": 22.77777777777778,
         "recentForm": 50,
-        "opponentContext": 82.8,
+        "opponentContext": 85.19999999999999,
         "bonusPotential": 35,
         "setPieces": 50,
         "homeAwayContext": 60,
@@ -9603,8 +9603,8 @@
       "fixtureId": "serie-a::Football_Match::9536a1e0c32f4c54918443ffe0ed8dba",
       "sampleGames": 5,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 60.66666666666667,
+        "availability": 70,
+        "expectedMinutes": 35,
         "recentForm": 50,
         "opponentContext": 78,
         "bonusPotential": 35,
@@ -9612,7 +9612,7 @@
         "homeAwayContext": 50,
         "tacticalOpportunity": 37.76923076923077,
         "unavailable": false,
-        "majorDoubt": false
+        "majorDoubt": true
       }
     },
     {
@@ -9663,8 +9663,8 @@
       "fixtureId": "serie-a::Football_Match::b163589825fa4344940bd2c74e7eee29",
       "sampleGames": 2,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 15,
+        "availability": 70,
+        "expectedMinutes": 35,
         "recentForm": 50,
         "opponentContext": 61.2,
         "bonusPotential": 35,
@@ -9672,7 +9672,7 @@
         "homeAwayContext": 60,
         "tacticalOpportunity": 51.8,
         "unavailable": false,
-        "majorDoubt": false
+        "majorDoubt": true
       }
     },
     {
@@ -9843,8 +9843,8 @@
       "fixtureId": "serie-a::Football_Match::9536a1e0c32f4c54918443ffe0ed8dba",
       "sampleGames": 6,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 85.37037037037037,
+        "availability": 70,
+        "expectedMinutes": 35,
         "recentForm": 50,
         "opponentContext": 78,
         "bonusPotential": 35,
@@ -9852,7 +9852,7 @@
         "homeAwayContext": 50,
         "tacticalOpportunity": 35,
         "unavailable": false,
-        "majorDoubt": false
+        "majorDoubt": true
       }
     },
     {
@@ -9863,16 +9863,16 @@
       "fixtureId": "serie-a::Football_Match::895901f93a8746ecbd13b62b718e2974",
       "sampleGames": 5,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 29.333333333333332,
+        "availability": 70,
+        "expectedMinutes": 35,
         "recentForm": 50,
-        "opponentContext": 82.8,
+        "opponentContext": 85.19999999999999,
         "bonusPotential": 35,
         "setPieces": 50,
         "homeAwayContext": 60,
         "tacticalOpportunity": 52.18181818181819,
         "unavailable": false,
-        "majorDoubt": false
+        "majorDoubt": true
       }
     },
     {
@@ -10003,16 +10003,16 @@
       "fixtureId": "serie-a::Football_Match::9536a1e0c32f4c54918443ffe0ed8dba",
       "sampleGames": 3,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 66.66666666666666,
+        "availability": 70,
+        "expectedMinutes": 35,
         "recentForm": 50,
-        "opponentContext": 85.19999999999999,
+        "opponentContext": 82.8,
         "bonusPotential": 35,
         "setPieces": 50,
         "homeAwayContext": 60,
         "tacticalOpportunity": 35,
         "unavailable": false,
-        "majorDoubt": false
+        "majorDoubt": true
       }
     },
     {
@@ -10061,16 +10061,16 @@
       "club": "Cagliari",
       "teamId": "serie-a::Football_Team::25aecd0eda3e4453aabd9a9d5e7fba0d",
       "fixtureId": "serie-a::Football_Match::895901f93a8746ecbd13b62b718e2974",
-      "sampleGames": 4,
+      "sampleGames": 5,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 64.44444444444444,
+        "availability": 100,
+        "expectedMinutes": 95,
         "recentForm": 50,
-        "opponentContext": 82.8,
+        "opponentContext": 85.19999999999999,
         "bonusPotential": 35,
         "setPieces": 50,
         "homeAwayContext": 60,
-        "tacticalOpportunity": 35,
+        "tacticalOpportunity": 39.725,
         "unavailable": false,
         "majorDoubt": false
       }
@@ -10081,18 +10081,18 @@
       "club": "Lecce",
       "teamId": "serie-a::Football_Team::ced7bf0df3a140dfa48138311122133b",
       "fixtureId": "serie-a::Football_Match::9536a1e0c32f4c54918443ffe0ed8dba",
-      "sampleGames": 3,
+      "sampleGames": 4,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 31.11111111111111,
+        "availability": 70,
+        "expectedMinutes": 35,
         "recentForm": 50,
-        "opponentContext": 85.19999999999999,
+        "opponentContext": 82.8,
         "bonusPotential": 35,
         "setPieces": 50,
         "homeAwayContext": 60,
         "tacticalOpportunity": 35,
         "unavailable": false,
-        "majorDoubt": false
+        "majorDoubt": true
       }
     },
     {
@@ -10323,8 +10323,8 @@
       "fixtureId": "serie-a::Football_Match::b163589825fa4344940bd2c74e7eee29",
       "sampleGames": 1,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 10,
+        "availability": 70,
+        "expectedMinutes": 35,
         "recentForm": 50,
         "opponentContext": 61.2,
         "bonusPotential": 35,
@@ -10332,7 +10332,7 @@
         "homeAwayContext": 60,
         "tacticalOpportunity": 35,
         "unavailable": false,
-        "majorDoubt": false
+        "majorDoubt": true
       }
     },
     {
@@ -10343,16 +10343,16 @@
       "fixtureId": "serie-a::Football_Match::9536a1e0c32f4c54918443ffe0ed8dba",
       "sampleGames": 1,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 12.222222222222221,
+        "availability": 70,
+        "expectedMinutes": 35,
         "recentForm": 50,
-        "opponentContext": 85.19999999999999,
+        "opponentContext": 82.8,
         "bonusPotential": 35,
         "setPieces": 50,
         "homeAwayContext": 60,
         "tacticalOpportunity": 35,
         "unavailable": false,
-        "majorDoubt": false
+        "majorDoubt": true
       }
     },
     {
@@ -10361,10 +10361,10 @@
       "club": "Venezia",
       "teamId": "serie-a::Football_Team::a28236708d214df3a2e2e04ceb7e5c54",
       "fixtureId": "serie-a::Football_Match::895901f93a8746ecbd13b62b718e2974",
-      "sampleGames": 1,
+      "sampleGames": 2,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 58.88888888888889,
+        "availability": 70,
+        "expectedMinutes": 35,
         "recentForm": 50,
         "opponentContext": 70.8,
         "bonusPotential": 100,
@@ -10372,7 +10372,7 @@
         "homeAwayContext": 50,
         "tacticalOpportunity": 60.199999999999996,
         "unavailable": false,
-        "majorDoubt": false
+        "majorDoubt": true
       }
     },
     {
@@ -10383,16 +10383,16 @@
       "fixtureId": "serie-a::Football_Match::895901f93a8746ecbd13b62b718e2974",
       "sampleGames": 1,
       "signals": {
-        "availability": 72,
-        "expectedMinutes": 35.55555555555556,
+        "availability": 70,
+        "expectedMinutes": 35,
         "recentForm": 50,
-        "opponentContext": 82.8,
+        "opponentContext": 85.19999999999999,
         "bonusPotential": 35,
         "setPieces": 50,
         "homeAwayContext": 60,
         "tacticalOpportunity": 35,
         "unavailable": false,
-        "majorDoubt": false
+        "majorDoubt": true
       }
     }
   ],
@@ -10400,13 +10400,13 @@
     {
       "name": "Lega Serie A SDP",
       "url": "https://api-sdp.legaseriea.it/v1/serie-a/football",
-      "retrievedAt": "2026-12-12T03:34:43.726Z",
+      "retrievedAt": "2026-12-13T08:04:08.554Z",
       "status": "ok"
     },
     {
       "name": "Lega Serie A lineups",
       "url": "https://api-sdp.legaseriea.it/v1/serie-a/football",
-      "retrievedAt": "2026-12-12T03:34:43.726Z",
+      "retrievedAt": "2026-12-13T08:04:08.554Z",
       "status": "ok"
     }
   ]
