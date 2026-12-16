@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T11:07:58.142Z",
+  "generatedAt": "2026-12-16T16:12:06.128Z",
   "season": "2026/2027",
   "matchday": 16,
   "fixtures": [
@@ -2024,13 +2024,13 @@
       "sampleGames": 9,
       "signals": {
         "availability": 72,
-        "expectedMinutes": 65.55555555555556,
+        "expectedMinutes": 65.4320987654321,
         "recentForm": 50,
         "opponentContext": 90,
-        "bonusPotential": 53.30508474576271,
+        "bonusPotential": 53.339622641509436,
         "setPieces": 50,
         "homeAwayContext": 60,
-        "tacticalOpportunity": 37.847457627118644,
+        "tacticalOpportunity": 37.85283018867924,
         "unavailable": false,
         "majorDoubt": false
       }
@@ -2484,7 +2484,7 @@
       "sampleGames": 10,
       "signals": {
         "availability": 72,
-        "expectedMinutes": 19.222222222222225,
+        "expectedMinutes": 19.333333333333332,
         "recentForm": 50,
         "opponentContext": 90,
         "bonusPotential": 35,
@@ -2716,26 +2716,6 @@
       }
     },
     {
-      "id": "serie-a::Football_Player::48931447190a4915baacb0c737b5ec04",
-      "name": "Raimondo",
-      "club": "Frosinone",
-      "teamId": "serie-a::Football_Team::b283fcc0aeda401bb081fcd764e290db",
-      "fixtureId": "serie-a::Football_Match::9e96f6cc22cb460287ceb9dff6065c30",
-      "sampleGames": 12,
-      "signals": {
-        "availability": 72,
-        "expectedMinutes": 79.53703703703702,
-        "recentForm": 50,
-        "opponentContext": 44.4,
-        "bonusPotential": 72.71827706635622,
-        "setPieces": 50,
-        "homeAwayContext": 60,
-        "tacticalOpportunity": 44.68102444703143,
-        "unavailable": false,
-        "majorDoubt": false
-      }
-    },
-    {
       "id": "serie-a::Football_Player::b629fb0c40f34d83864423c077fc8e9a",
       "name": "Calvani",
       "club": "Frosinone",
@@ -2771,6 +2751,26 @@
         "setPieces": 50,
         "homeAwayContext": 60,
         "tacticalOpportunity": 35,
+        "unavailable": false,
+        "majorDoubt": false
+      }
+    },
+    {
+      "id": "serie-a::Football_Player::48931447190a4915baacb0c737b5ec04",
+      "name": "Raimondo",
+      "club": "Frosinone",
+      "teamId": "serie-a::Football_Team::b283fcc0aeda401bb081fcd764e290db",
+      "fixtureId": "serie-a::Football_Match::9e96f6cc22cb460287ceb9dff6065c30",
+      "sampleGames": 12,
+      "signals": {
+        "availability": 72,
+        "expectedMinutes": 79.53703703703702,
+        "recentForm": 50,
+        "opponentContext": 44.4,
+        "bonusPotential": 72.71827706635622,
+        "setPieces": 50,
+        "homeAwayContext": 60,
+        "tacticalOpportunity": 44.68102444703143,
         "unavailable": false,
         "majorDoubt": false
       }
@@ -4904,13 +4904,13 @@
       "sampleGames": 10,
       "signals": {
         "availability": 72,
-        "expectedMinutes": 49,
+        "expectedMinutes": 49.111111111111114,
         "recentForm": 50,
         "opponentContext": 66,
-        "bonusPotential": 44.183673469387756,
+        "bonusPotential": 44.16289592760181,
         "setPieces": 50,
         "homeAwayContext": 60,
-        "tacticalOpportunity": 36.714285714285715,
+        "tacticalOpportunity": 36.710407239819006,
         "unavailable": false,
         "majorDoubt": false
       }
@@ -4924,13 +4924,13 @@
       "sampleGames": 15,
       "signals": {
         "availability": 72,
-        "expectedMinutes": 84.88888888888889,
+        "expectedMinutes": 84.81481481481481,
         "recentForm": 50,
         "opponentContext": 66,
-        "bonusPotential": 75.28795811518324,
+        "bonusPotential": 75.3231441048035,
         "setPieces": 50,
         "homeAwayContext": 60,
-        "tacticalOpportunity": 50.83246073298429,
+        "tacticalOpportunity": 50.84628820960698,
         "unavailable": false,
         "majorDoubt": false
       }
@@ -5144,13 +5144,13 @@
       "sampleGames": 13,
       "signals": {
         "availability": 72,
-        "expectedMinutes": 70.08547008547009,
+        "expectedMinutes": 70,
         "recentForm": 50,
         "opponentContext": 66,
-        "bonusPotential": 58.213414634146346,
+        "bonusPotential": 58.24175824175825,
         "setPieces": 50,
         "homeAwayContext": 60,
-        "tacticalOpportunity": 40.53170731707317,
+        "tacticalOpportunity": 40.53846153846154,
         "unavailable": false,
         "majorDoubt": false
       }
@@ -6076,26 +6076,6 @@
       }
     },
     {
-      "id": "serie-a::Football_Player::e7c5f1fc7dab402bbdfbc2d47096fb30",
-      "name": "Fagioli",
-      "club": "Fiorentina",
-      "teamId": "serie-a::Football_Team::5bce12d5bd864c2297695d970f92576d",
-      "fixtureId": "serie-a::Football_Match::6159cd08ca144f4eab5069f1be14bd37",
-      "sampleGames": 12,
-      "signals": {
-        "availability": 72,
-        "expectedMinutes": 86.2962962962963,
-        "recentForm": 50,
-        "opponentContext": 61.2,
-        "bonusPotential": 41.08369098712446,
-        "setPieces": 50,
-        "homeAwayContext": 60,
-        "tacticalOpportunity": 38.24463519313305,
-        "unavailable": false,
-        "majorDoubt": false
-      }
-    },
-    {
       "id": "serie-a::Football_Player::c590f7d118754da79d5abc5618322b51",
       "name": "Dodô",
       "club": "Fiorentina",
@@ -6111,6 +6091,26 @@
         "setPieces": 50,
         "homeAwayContext": 60,
         "tacticalOpportunity": 35,
+        "unavailable": false,
+        "majorDoubt": false
+      }
+    },
+    {
+      "id": "serie-a::Football_Player::e7c5f1fc7dab402bbdfbc2d47096fb30",
+      "name": "Fagioli",
+      "club": "Fiorentina",
+      "teamId": "serie-a::Football_Team::5bce12d5bd864c2297695d970f92576d",
+      "fixtureId": "serie-a::Football_Match::6159cd08ca144f4eab5069f1be14bd37",
+      "sampleGames": 12,
+      "signals": {
+        "availability": 72,
+        "expectedMinutes": 86.2962962962963,
+        "recentForm": 50,
+        "opponentContext": 61.2,
+        "bonusPotential": 41.08369098712446,
+        "setPieces": 50,
+        "homeAwayContext": 60,
+        "tacticalOpportunity": 38.24463519313305,
         "unavailable": false,
         "majorDoubt": false
       }
@@ -6627,7 +6627,7 @@
         "expectedMinutes": 100,
         "recentForm": 50,
         "opponentContext": 87.6,
-        "bonusPotential": 41,
+        "bonusPotential": 35,
         "setPieces": 50,
         "homeAwayContext": 50,
         "tacticalOpportunity": 35,
@@ -6704,10 +6704,10 @@
       "sampleGames": 11,
       "signals": {
         "availability": 72,
-        "expectedMinutes": 75.85858585858585,
+        "expectedMinutes": 75.75757575757576,
         "recentForm": 50,
         "opponentContext": 87.6,
-        "bonusPotential": 38.77496671105193,
+        "bonusPotential": 38.78,
         "setPieces": 50,
         "homeAwayContext": 50,
         "tacticalOpportunity": 35,
@@ -7824,13 +7824,13 @@
       "sampleGames": 9,
       "signals": {
         "availability": 72,
-        "expectedMinutes": 76.17283950617283,
+        "expectedMinutes": 76.04938271604938,
         "recentForm": 50,
         "opponentContext": 66,
-        "bonusPotential": 54.692058346839545,
+        "bonusPotential": 54.72402597402598,
         "setPieces": 50,
         "homeAwayContext": 60,
-        "tacticalOpportunity": 42.3517017828201,
+        "tacticalOpportunity": 42.36363636363636,
         "unavailable": false,
         "majorDoubt": false
       }
@@ -10264,7 +10264,7 @@
       "sampleGames": 3,
       "signals": {
         "availability": 72,
-        "expectedMinutes": 21.48148148148148,
+        "expectedMinutes": 21.85185185185185,
         "recentForm": 50,
         "opponentContext": 90,
         "bonusPotential": 35,
@@ -10400,13 +10400,13 @@
     {
       "name": "Lega Serie A SDP",
       "url": "https://api-sdp.legaseriea.it/v1/serie-a/football",
-      "retrievedAt": "2026-12-15T11:07:58.142Z",
+      "retrievedAt": "2026-12-16T16:12:06.128Z",
       "status": "ok"
     },
     {
       "name": "Lega Serie A lineups",
       "url": "https://api-sdp.legaseriea.it/v1/serie-a/football",
-      "retrievedAt": "2026-12-15T11:07:58.142Z",
+      "retrievedAt": "2026-12-16T16:12:06.128Z",
       "status": "not-yet-available"
     }
   ]
