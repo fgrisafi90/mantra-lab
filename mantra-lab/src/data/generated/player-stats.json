@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T17:39:42.625Z",
+  "generatedAt": "2026-12-19T21:23:25.756Z",
   "season": "2026/2027",
   "players": [
     {
@@ -328,7 +328,7 @@
         "ratedMatches": 12,
         "averageRating": 6.42,
         "fantasyAverage": 7.92,
-        "goals": 6,
+        "goals": 7,
         "assists": 1,
         "yellowCards": 2,
         "redCards": 0,
@@ -496,7 +496,7 @@
         "ratedMatches": 14,
         "averageRating": 6.36,
         "fantasyAverage": 7.54,
-        "goals": 4,
+        "goals": 5,
         "assists": 5,
         "yellowCards": 1,
         "redCards": 0,
@@ -2072,7 +2072,7 @@
         "averageRating": 6.4,
         "fantasyAverage": 6.6,
         "goals": 0,
-        "assists": 1,
+        "assists": 2,
         "yellowCards": 0,
         "redCards": 0,
         "ownGoals": null,
@@ -3689,7 +3689,7 @@
         "averageRating": 6,
         "fantasyAverage": 6.21,
         "goals": 0,
-        "assists": 4,
+        "assists": 5,
         "yellowCards": 2,
         "redCards": 0,
         "ownGoals": null,
