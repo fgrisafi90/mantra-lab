@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T22:05:59.700Z",
+  "generatedAt": "2026-12-21T23:59:58.164Z",
   "season": "2026/2027",
   "matchday": 17,
   "fixtures": [
@@ -484,13 +484,13 @@
       "sampleGames": 13,
       "signals": {
         "availability": 72,
-        "expectedMinutes": 71.53846153846153,
+        "expectedMinutes": 71.45299145299145,
         "recentForm": 50,
         "opponentContext": 80.4,
-        "bonusPotential": 46.61290322580645,
+        "bonusPotential": 46.6267942583732,
         "setPieces": 50,
         "homeAwayContext": 60,
-        "tacticalOpportunity": 36.806451612903224,
+        "tacticalOpportunity": 36.80861244019139,
         "unavailable": false,
         "majorDoubt": false
       }
@@ -1744,7 +1744,7 @@
       "sampleGames": 12,
       "signals": {
         "availability": 72,
-        "expectedMinutes": 47.03703703703704,
+        "expectedMinutes": 47.129629629629626,
         "recentForm": 50,
         "opponentContext": 66,
         "bonusPotential": 35,
@@ -3996,26 +3996,6 @@
       }
     },
     {
-      "id": "serie-a::Football_Player::3c5522df52c945a19b271eb0aeb3d56b",
-      "name": "Bernasconi",
-      "club": "Atalanta",
-      "teamId": "serie-a::Football_Team::b5846a2413804c2e8cab8b773b18370a",
-      "fixtureId": "serie-a::Football_Match::cb851a5dd7374a919f61792871e0ecea",
-      "sampleGames": 10,
-      "signals": {
-        "availability": 72,
-        "expectedMinutes": 73.66666666666666,
-        "recentForm": 50,
-        "opponentContext": 85.19999999999999,
-        "bonusPotential": 35,
-        "setPieces": 50,
-        "homeAwayContext": 50,
-        "tacticalOpportunity": 37.28054298642534,
-        "unavailable": false,
-        "majorDoubt": false
-      }
-    },
-    {
       "id": "serie-a::Football_Player::adfb707431614df5aeec9b486a888815",
       "name": "Carnesecchi",
       "club": "Atalanta",
@@ -4031,6 +4011,26 @@
         "setPieces": 50,
         "homeAwayContext": 50,
         "tacticalOpportunity": 35,
+        "unavailable": false,
+        "majorDoubt": false
+      }
+    },
+    {
+      "id": "serie-a::Football_Player::3c5522df52c945a19b271eb0aeb3d56b",
+      "name": "Bernasconi",
+      "club": "Atalanta",
+      "teamId": "serie-a::Football_Team::b5846a2413804c2e8cab8b773b18370a",
+      "fixtureId": "serie-a::Football_Match::cb851a5dd7374a919f61792871e0ecea",
+      "sampleGames": 10,
+      "signals": {
+        "availability": 72,
+        "expectedMinutes": 73.66666666666666,
+        "recentForm": 50,
+        "opponentContext": 85.19999999999999,
+        "bonusPotential": 35,
+        "setPieces": 50,
+        "homeAwayContext": 50,
+        "tacticalOpportunity": 37.28054298642534,
         "unavailable": false,
         "majorDoubt": false
       }
@@ -4247,7 +4247,7 @@
         "expectedMinutes": 100,
         "recentForm": 50,
         "opponentContext": 46.8,
-        "bonusPotential": 38.194006309148264,
+        "bonusPotential": 35,
         "setPieces": 50,
         "homeAwayContext": 50,
         "tacticalOpportunity": 35,
@@ -4324,13 +4324,13 @@
       "sampleGames": 12,
       "signals": {
         "availability": 72,
-        "expectedMinutes": 74.16666666666667,
+        "expectedMinutes": 74.25925925925925,
         "recentForm": 50,
         "opponentContext": 46.8,
-        "bonusPotential": 42.07865168539326,
+        "bonusPotential": 42.069825436408976,
         "setPieces": 50,
         "homeAwayContext": 50,
-        "tacticalOpportunity": 37.831460674157306,
+        "tacticalOpportunity": 37.82793017456359,
         "unavailable": false,
         "majorDoubt": false
       }
@@ -4544,13 +4544,13 @@
       "sampleGames": 15,
       "signals": {
         "availability": 72,
-        "expectedMinutes": 90.74074074074075,
+        "expectedMinutes": 90.66666666666666,
         "recentForm": 50,
         "opponentContext": 46.8,
-        "bonusPotential": 39.628571428571426,
+        "bonusPotential": 39.63235294117647,
         "setPieces": 50,
         "homeAwayContext": 50,
-        "tacticalOpportunity": 35.61714285714286,
+        "tacticalOpportunity": 35.61764705882353,
         "unavailable": false,
         "majorDoubt": false
       }
@@ -4584,13 +4584,13 @@
       "sampleGames": 14,
       "signals": {
         "availability": 72,
-        "expectedMinutes": 44.76190476190476,
+        "expectedMinutes": 44.841269841269835,
         "recentForm": 50,
         "opponentContext": 70.8,
-        "bonusPotential": 49.361702127659576,
+        "bonusPotential": 49.336283185840706,
         "setPieces": 50,
         "homeAwayContext": 50,
-        "tacticalOpportunity": 43.04255319148936,
+        "tacticalOpportunity": 43.028318584070796,
         "unavailable": false,
         "majorDoubt": false
       }
@@ -4687,10 +4687,10 @@
         "expectedMinutes": 100,
         "recentForm": 50,
         "opponentContext": 70.8,
-        "bonusPotential": 47.16382252559727,
+        "bonusPotential": 47.17213114754098,
         "setPieces": 50,
         "homeAwayContext": 50,
-        "tacticalOpportunity": 41.192491467576794,
+        "tacticalOpportunity": 41.19672131147541,
         "unavailable": false,
         "majorDoubt": false
       }
@@ -4984,7 +4984,7 @@
       "sampleGames": 10,
       "signals": {
         "availability": 72,
-        "expectedMinutes": 55.77777777777778,
+        "expectedMinutes": 55.666666666666664,
         "recentForm": 50,
         "opponentContext": 70.8,
         "bonusPotential": 35,
@@ -5276,26 +5276,6 @@
       }
     },
     {
-      "id": "serie-a::Football_Player::d9a23c8a0b9c4865b2397dc66bca78ff",
-      "name": "Piccoli",
-      "club": "Bologna",
-      "teamId": "serie-a::Football_Team::4af71b35aab34ad5a7d06148abe66ad6",
-      "fixtureId": "serie-a::Football_Match::bfeee5e5facf42b496bcd9ce386d869d",
-      "sampleGames": 12,
-      "signals": {
-        "availability": 72,
-        "expectedMinutes": 58.51851851851851,
-        "recentForm": 50,
-        "opponentContext": 56.4,
-        "bonusPotential": 47.81645569620253,
-        "setPieces": 50,
-        "homeAwayContext": 60,
-        "tacticalOpportunity": 39.78481012658228,
-        "unavailable": false,
-        "majorDoubt": false
-      }
-    },
-    {
       "id": "serie-a::Football_Player::d3dc2a33059d45cf93bf965b8610b46b",
       "name": "Bernardeschi",
       "club": "Bologna",
@@ -5311,6 +5291,26 @@
         "setPieces": 50,
         "homeAwayContext": 60,
         "tacticalOpportunity": 44.333333333333336,
+        "unavailable": false,
+        "majorDoubt": false
+      }
+    },
+    {
+      "id": "serie-a::Football_Player::d9a23c8a0b9c4865b2397dc66bca78ff",
+      "name": "Piccoli",
+      "club": "Bologna",
+      "teamId": "serie-a::Football_Team::4af71b35aab34ad5a7d06148abe66ad6",
+      "fixtureId": "serie-a::Football_Match::bfeee5e5facf42b496bcd9ce386d869d",
+      "sampleGames": 12,
+      "signals": {
+        "availability": 72,
+        "expectedMinutes": 58.51851851851851,
+        "recentForm": 50,
+        "opponentContext": 56.4,
+        "bonusPotential": 47.81645569620253,
+        "setPieces": 50,
+        "homeAwayContext": 60,
+        "tacticalOpportunity": 39.78481012658228,
         "unavailable": false,
         "majorDoubt": false
       }
@@ -6076,26 +6076,6 @@
       }
     },
     {
-      "id": "serie-a::Football_Player::e7c5f1fc7dab402bbdfbc2d47096fb30",
-      "name": "Fagioli",
-      "club": "Fiorentina",
-      "teamId": "serie-a::Football_Team::5bce12d5bd864c2297695d970f92576d",
-      "fixtureId": "serie-a::Football_Match::deb7bd8691ca41e79848f51671888b46",
-      "sampleGames": 13,
-      "signals": {
-        "availability": 72,
-        "expectedMinutes": 81.53846153846153,
-        "recentForm": 50,
-        "opponentContext": 44.4,
-        "bonusPotential": 40.943396226415096,
-        "setPieces": 50,
-        "homeAwayContext": 60,
-        "tacticalOpportunity": 38.16981132075472,
-        "unavailable": false,
-        "majorDoubt": false
-      }
-    },
-    {
       "id": "serie-a::Football_Player::c590f7d118754da79d5abc5618322b51",
       "name": "Dodô",
       "club": "Fiorentina",
@@ -6111,6 +6091,26 @@
         "setPieces": 50,
         "homeAwayContext": 60,
         "tacticalOpportunity": 35,
+        "unavailable": false,
+        "majorDoubt": false
+      }
+    },
+    {
+      "id": "serie-a::Football_Player::e7c5f1fc7dab402bbdfbc2d47096fb30",
+      "name": "Fagioli",
+      "club": "Fiorentina",
+      "teamId": "serie-a::Football_Team::5bce12d5bd864c2297695d970f92576d",
+      "fixtureId": "serie-a::Football_Match::deb7bd8691ca41e79848f51671888b46",
+      "sampleGames": 13,
+      "signals": {
+        "availability": 72,
+        "expectedMinutes": 81.53846153846153,
+        "recentForm": 50,
+        "opponentContext": 44.4,
+        "bonusPotential": 40.943396226415096,
+        "setPieces": 50,
+        "homeAwayContext": 60,
+        "tacticalOpportunity": 38.16981132075472,
         "unavailable": false,
         "majorDoubt": false
       }
@@ -8224,13 +8224,13 @@
       "sampleGames": 10,
       "signals": {
         "availability": 72,
-        "expectedMinutes": 33.55555555555556,
+        "expectedMinutes": 33.44444444444444,
         "recentForm": 50,
         "opponentContext": 61.2,
-        "bonusPotential": 57.798013245033104,
+        "bonusPotential": 57.87375415282392,
         "setPieces": 50,
         "homeAwayContext": 50,
-        "tacticalOpportunity": 40.00662251655629,
+        "tacticalOpportunity": 40.02325581395349,
         "unavailable": false,
         "majorDoubt": false
       }
@@ -8504,7 +8504,7 @@
       "sampleGames": 6,
       "signals": {
         "availability": 72,
-        "expectedMinutes": 13.518518518518519,
+        "expectedMinutes": 13.703703703703704,
         "recentForm": 50,
         "opponentContext": 70.8,
         "bonusPotential": 35,
@@ -8704,13 +8704,13 @@
       "sampleGames": 10,
       "signals": {
         "availability": 72,
-        "expectedMinutes": 52.44444444444445,
+        "expectedMinutes": 52.33333333333333,
         "recentForm": 50,
         "opponentContext": 61.2,
         "bonusPotential": 35,
         "setPieces": 50,
         "homeAwayContext": 50,
-        "tacticalOpportunity": 36.601694915254235,
+        "tacticalOpportunity": 36.605095541401276,
         "unavailable": false,
         "majorDoubt": false
       }
@@ -10420,13 +10420,13 @@
     {
       "name": "Lega Serie A SDP",
       "url": "https://api-sdp.legaseriea.it/v1/serie-a/football",
-      "retrievedAt": "2026-12-20T22:05:59.700Z",
+      "retrievedAt": "2026-12-21T23:59:58.164Z",
       "status": "ok"
     },
     {
       "name": "Lega Serie A lineups",
       "url": "https://api-sdp.legaseriea.it/v1/serie-a/football",
-      "retrievedAt": "2026-12-20T22:05:59.700Z",
+      "retrievedAt": "2026-12-21T23:59:58.164Z",
       "status": "not-yet-available"
     }
   ]
