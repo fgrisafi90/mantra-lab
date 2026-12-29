@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T18:29:18.709Z",
+  "generatedAt": "2026-12-29T23:01:35.372Z",
   "season": "2026/2027",
   "matchday": 17,
   "fixtures": [
@@ -2716,26 +2716,6 @@
       }
     },
     {
-      "id": "serie-a::Football_Player::48931447190a4915baacb0c737b5ec04",
-      "name": "Raimondo",
-      "club": "Frosinone",
-      "teamId": "serie-a::Football_Team::b283fcc0aeda401bb081fcd764e290db",
-      "fixtureId": "serie-a::Football_Match::133592ea27854f8eb9f45019dadef6ea",
-      "sampleGames": 13,
-      "signals": {
-        "availability": 72,
-        "expectedMinutes": 76.58119658119658,
-        "recentForm": 50,
-        "opponentContext": 51.6,
-        "bonusPotential": 75.68080357142857,
-        "setPieces": 50,
-        "homeAwayContext": 50,
-        "tacticalOpportunity": 45.125,
-        "unavailable": false,
-        "majorDoubt": false
-      }
-    },
-    {
       "id": "serie-a::Football_Player::b629fb0c40f34d83864423c077fc8e9a",
       "name": "Calvani",
       "club": "Frosinone",
@@ -2771,6 +2751,26 @@
         "setPieces": 50,
         "homeAwayContext": 50,
         "tacticalOpportunity": 35,
+        "unavailable": false,
+        "majorDoubt": false
+      }
+    },
+    {
+      "id": "serie-a::Football_Player::48931447190a4915baacb0c737b5ec04",
+      "name": "Raimondo",
+      "club": "Frosinone",
+      "teamId": "serie-a::Football_Team::b283fcc0aeda401bb081fcd764e290db",
+      "fixtureId": "serie-a::Football_Match::133592ea27854f8eb9f45019dadef6ea",
+      "sampleGames": 13,
+      "signals": {
+        "availability": 72,
+        "expectedMinutes": 76.58119658119658,
+        "recentForm": 50,
+        "opponentContext": 51.6,
+        "bonusPotential": 75.68080357142857,
+        "setPieces": 50,
+        "homeAwayContext": 50,
+        "tacticalOpportunity": 45.125,
         "unavailable": false,
         "majorDoubt": false
       }
@@ -10420,13 +10420,13 @@
     {
       "name": "Lega Serie A SDP",
       "url": "https://api-sdp.legaseriea.it/v1/serie-a/football",
-      "retrievedAt": "2026-12-28T18:29:18.709Z",
+      "retrievedAt": "2026-12-29T23:01:35.372Z",
       "status": "ok"
     },
     {
       "name": "Lega Serie A lineups",
       "url": "https://api-sdp.legaseriea.it/v1/serie-a/football",
-      "retrievedAt": "2026-12-28T18:29:18.709Z",
+      "retrievedAt": "2026-12-29T23:01:35.372Z",
       "status": "not-yet-available"
     }
   ]
