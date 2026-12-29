@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T11:05:46.632Z",
+  "generatedAt": "2026-12-29T18:52:43.915Z",
   "season": "2026/2027",
   "players": [
     {
@@ -12753,6 +12753,27 @@
       "sourceId": null,
       "name": "Sonzogni",
       "club": "ATA",
+      "profileUrl": null,
+      "avatarUrl": null,
+      "seasonStats": {
+        "appearances": 0,
+        "ratedMatches": 0,
+        "averageRating": 0,
+        "fantasyAverage": 0,
+        "goals": 0,
+        "assists": 0,
+        "yellowCards": 0,
+        "redCards": 0,
+        "ownGoals": null,
+        "penaltiesScored": 0,
+        "penaltiesTotal": 0
+      },
+      "matchdays": []
+    },
+    {
+      "sourceId": null,
+      "name": "Abraham P.",
+      "club": "FRO",
       "profileUrl": null,
       "avatarUrl": null,
       "seasonStats": {
