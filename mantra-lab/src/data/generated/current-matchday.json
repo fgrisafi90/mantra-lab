@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T23:01:35.372Z",
+  "generatedAt": "2026-12-31T00:23:53.258Z",
   "season": "2026/2027",
   "matchday": 17,
   "fixtures": [
@@ -5276,26 +5276,6 @@
       }
     },
     {
-      "id": "serie-a::Football_Player::d3dc2a33059d45cf93bf965b8610b46b",
-      "name": "Bernardeschi",
-      "club": "Bologna",
-      "teamId": "serie-a::Football_Team::4af71b35aab34ad5a7d06148abe66ad6",
-      "fixtureId": "serie-a::Football_Match::bfeee5e5facf42b496bcd9ce386d869d",
-      "sampleGames": 16,
-      "signals": {
-        "availability": 72,
-        "expectedMinutes": 73.05555555555556,
-        "recentForm": 50,
-        "opponentContext": 56.4,
-        "bonusPotential": 46.549429657794676,
-        "setPieces": 50,
-        "homeAwayContext": 60,
-        "tacticalOpportunity": 44.342205323193916,
-        "unavailable": false,
-        "majorDoubt": false
-      }
-    },
-    {
       "id": "serie-a::Football_Player::d9a23c8a0b9c4865b2397dc66bca78ff",
       "name": "Piccoli",
       "club": "Bologna",
@@ -5311,6 +5291,26 @@
         "setPieces": 50,
         "homeAwayContext": 60,
         "tacticalOpportunity": 39.78481012658228,
+        "unavailable": false,
+        "majorDoubt": false
+      }
+    },
+    {
+      "id": "serie-a::Football_Player::d3dc2a33059d45cf93bf965b8610b46b",
+      "name": "Bernardeschi",
+      "club": "Bologna",
+      "teamId": "serie-a::Football_Team::4af71b35aab34ad5a7d06148abe66ad6",
+      "fixtureId": "serie-a::Football_Match::bfeee5e5facf42b496bcd9ce386d869d",
+      "sampleGames": 16,
+      "signals": {
+        "availability": 72,
+        "expectedMinutes": 73.05555555555556,
+        "recentForm": 50,
+        "opponentContext": 56.4,
+        "bonusPotential": 46.549429657794676,
+        "setPieces": 50,
+        "homeAwayContext": 60,
+        "tacticalOpportunity": 44.342205323193916,
         "unavailable": false,
         "majorDoubt": false
       }
@@ -6076,26 +6076,6 @@
       }
     },
     {
-      "id": "serie-a::Football_Player::c590f7d118754da79d5abc5618322b51",
-      "name": "Dodô",
-      "club": "Fiorentina",
-      "teamId": "serie-a::Football_Team::5bce12d5bd864c2297695d970f92576d",
-      "fixtureId": "serie-a::Football_Match::deb7bd8691ca41e79848f51671888b46",
-      "sampleGames": 6,
-      "signals": {
-        "availability": 72,
-        "expectedMinutes": 53.70370370370371,
-        "recentForm": 50,
-        "opponentContext": 44.4,
-        "bonusPotential": 35,
-        "setPieces": 50,
-        "homeAwayContext": 60,
-        "tacticalOpportunity": 35,
-        "unavailable": false,
-        "majorDoubt": false
-      }
-    },
-    {
       "id": "serie-a::Football_Player::e7c5f1fc7dab402bbdfbc2d47096fb30",
       "name": "Fagioli",
       "club": "Fiorentina",
@@ -6111,6 +6091,26 @@
         "setPieces": 50,
         "homeAwayContext": 60,
         "tacticalOpportunity": 38.17313746065058,
+        "unavailable": false,
+        "majorDoubt": false
+      }
+    },
+    {
+      "id": "serie-a::Football_Player::c590f7d118754da79d5abc5618322b51",
+      "name": "Dodô",
+      "club": "Fiorentina",
+      "teamId": "serie-a::Football_Team::5bce12d5bd864c2297695d970f92576d",
+      "fixtureId": "serie-a::Football_Match::deb7bd8691ca41e79848f51671888b46",
+      "sampleGames": 6,
+      "signals": {
+        "availability": 72,
+        "expectedMinutes": 53.70370370370371,
+        "recentForm": 50,
+        "opponentContext": 44.4,
+        "bonusPotential": 35,
+        "setPieces": 50,
+        "homeAwayContext": 60,
+        "tacticalOpportunity": 35,
         "unavailable": false,
         "majorDoubt": false
       }
@@ -10420,13 +10420,13 @@
     {
       "name": "Lega Serie A SDP",
       "url": "https://api-sdp.legaseriea.it/v1/serie-a/football",
-      "retrievedAt": "2026-12-29T23:01:35.372Z",
+      "retrievedAt": "2026-12-31T00:23:53.258Z",
       "status": "ok"
     },
     {
       "name": "Lega Serie A lineups",
       "url": "https://api-sdp.legaseriea.it/v1/serie-a/football",
-      "retrievedAt": "2026-12-29T23:01:35.372Z",
+      "retrievedAt": "2026-12-31T00:23:53.258Z",
       "status": "not-yet-available"
     }
   ]
