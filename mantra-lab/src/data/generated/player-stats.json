@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T11:03:02.995Z",
+  "generatedAt": "2026-12-31T18:49:42.225Z",
   "season": "2026/2027",
   "players": [
     {
@@ -12774,6 +12774,27 @@
       "sourceId": null,
       "name": "Abraham P.",
       "club": "FRO",
+      "profileUrl": null,
+      "avatarUrl": null,
+      "seasonStats": {
+        "appearances": 0,
+        "ratedMatches": 0,
+        "averageRating": 0,
+        "fantasyAverage": 0,
+        "goals": 0,
+        "assists": 0,
+        "yellowCards": 0,
+        "redCards": 0,
+        "ownGoals": null,
+        "penaltiesScored": 0,
+        "penaltiesTotal": 0
+      },
+      "matchdays": []
+    },
+    {
+      "sourceId": null,
+      "name": "Andr&#xE8;",
+      "club": "NAP",
       "profileUrl": null,
       "avatarUrl": null,
       "seasonStats": {
